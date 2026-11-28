@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ПрофиСервис Борисов — инженерный ремонт телефонов, ноутбуков и техники | ул. Гагарина, 109</title>
+  <meta name="description" content="Сервисный центр ПрофиСервис в Борисове (ул. Гагарина, 109). Калькулятор ремонта в BYN, пайка плат под микроскопом, замена экранов за 1 час, гарантия до 12 месяцев." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ПрофиСервис Борисов — ремонт телефонов, ноутбуков и техники" />
+  <meta property="og:description" content="Рассчитайте цену ремонта в BYN онлайн. Диагностика от 15 мин, ул. Гагарина, 109." />
+  <meta property="og:image" content="./assets/hero.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <div class="spec-strip">
+    <div class="container spec-strip-inner">
+      <span>[ БОРИСОВ · УЛ. ГАГАРИНА, 109 ]</span>
+      <span>ПН–ПТ 09:00–19:00 · СБ 10:00–17:00</span>
+      <span>ЯНДЕКС.КАРТЫ: 4.8 ★</span>
+    </div>
+  </div>
+
+  <header class="grid-header">
+    <div class="container header-bar">
+      <a class="brand" href="#top">
+        <span class="brand-code">PS // 01</span>
+        <span class="brand-name">ПрофиСервис</span>
+      </a>
+      <nav class="nav-links" aria-label="Разделы">
+        <a href="#lab">Мастерская</a>
+        <a href="#matrix">Матрица цен</a>
+        <a href="#receipts">Отзывы</a>
+        <a href="#booking">Запись</a>
+      </nav>
+      <div class="header-actions">
+        <a class="tel-mono" href="tel:+375298882575">+375 (29) 888-25-75</a>
+        <a class="btn-sharp btn-emerald" href="#booking">Сдать в ремонт</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-grid-section">
+      <div class="container hero-swiss-grid">
+        <div class="hero-left gs-hero">
+          <div class="mono-tag">СЕРВИСНЫЙ ЦЕНТР · КОМПОНЕНТНЫЙ РЕМОНТ</div>
+          <h1 class="hero-title">Ремонт телефонов, ноутбуков и бытовой техники в Борисове</h1>
+          <p class="hero-copy">
+            Чиним то, что в других точках предлагают выбросить: замена экранов за час, пайка контроллеров под микроскопом
+            и восстановление электронных плат с честной сметой в BYN.
+          </p>
+
+          <div class="hero-links">
+            <a class="btn-sharp btn-dark" href="https://t.me/+375298882575" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
+            <a class="btn-sharp btn-outline" href="viber://chat?number=%2B375298882575">Написать в Viber</a>
+            <a class="btn-sharp btn-outline" href="https://yandex.by/maps/org/profiservis/194062882100/" target="_blank" rel="noopener noreferrer">Карта проезда ↗</a>
+          </div>
+
+          <div class="telemetry-row">
+            <div>
+              <strong>15 мин</strong>
+              <span>Экспресс-диагностика</span>
+            </div>
+            <div>
+              <strong>0 BYN</strong>
+              <span>Проверка при ремонте</span>
+            </div>
+            <div>
+              <strong>до 12 мес.</strong>
+              <span>Гарантия на узел</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="estimator-panel gs-hero" aria-label="Калькулятор стоимости ремонта">
+          <div class="estimator-head">
+            <span>КАЛЬКУЛЯТОР СМЕТЫ</span>
+            <span class="live-dot">ONLINE</span>
+          </div>
+
+          <div class="est-step">
+            <div class="est-label">1. Выберите тип техники:</div>
+            <div class="est-tabs" id="est-devices"></div>
+          </div>
+
+          <div class="est-step">
+            <div class="est-label">2. Выберите симптом:</div>
+            <div class="est-faults" id="est-faults"></div>
+          </div>
+
+          <div class="est-result">
+            <div>
+              <span class="est-res-label">ОРИЕНТИР ЦЕНЫ И СРОКА</span>
+              <div class="est-res-price" id="est-price">—</div>
+              <div class="est-res-time" id="est-time">—</div>
+            </div>
+            <button type="button" class="btn-sharp btn-emerald" id="est-lock-btn">Зафиксировать →</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="lab-section" id="lab">
+      <div class="container">
+        <div class="lab-grid">
+          <figure class="lab-frame lab-wide gs-reveal">
+            <img class="parallax-img" src="./assets/hero.jpg" alt="Инженер ПрофиСервис под микроскопом на ул. Гагарина, 109" />
+            <figcaption>
+              <span>FIG 01. РАБОЧЕЕ МЕСТО МИКРОПАЙКИ</span>
+              <span>Восстановление шлейфов, BGA и цепей питания</span>
+            </figcaption>
+          </figure>
+          <figure class="lab-frame gs-reveal">
+            <img src="./assets/service-laptop.jpg" alt="Диагностика материнской платы ноутбука" loading="lazy" />
+            <figcaption>
+              <span>FIG 02. НОУТБУКИ И ПК</span>
+              <span>Чистка, SSD, ремонт после залития</span>
+            </figcaption>
+          </figure>
+          <figure class="lab-frame gs-reveal">
+            <img src="./assets/service-appliance.jpg" alt="Проверка платы бытовой техники мультиметром" loading="lazy" />
+            <figcaption>
+              <span>FIG 03. БЫТОВАЯ ЭЛЕКТРОНИКА</span>
+              <span>Кофемашины, ТВ, модули СМА</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="matrix-section" id="matrix">
+      <div class="container">
+        <div class="matrix-top gs-reveal">
+          <div>
+            <h2>Прайс-матрица в BYN</h2>
+            <p>Фильтруйте по категории или введите поломку (например: «экран», «батарея», «кофемашина»).</p>
+          </div>
+          <div class="matrix-controls">
+            <input type="search" id="price-search" class="search-input" placeholder="Поиск по услуге..." aria-label="Поиск по прайсу" />
+            <div class="filter-pills" id="price-filters"></div>
+          </div>
+        </div>
+
+        <div class="swiss-table" id="swiss-table"></div>
+      </div>
+    </section>
+
+    <section class="standards-section">
+      <div class="container standards-grid gs-reveal">
+        <div class="std-cell">
+          <span class="mono-tag">PROTOCOL / 01</span>
+          <h3>Фиксация цены до старта</h3>
+          <p>Мастер озвучивает точную сумму в BYN после стендовой диагностики. Без вашего согласия платный ремонт не начинается.</p>
+        </div>
+        <div class="std-cell">
+          <span class="mono-tag">PROTOCOL / 02</span>
+          <h3>Пайка вместо дорогой замены</h3>
+          <p>Меняем сгоревшие контроллеры и разъёмы компонентно, что в среднем в 2 раза выгоднее замены всей платы целиком.</p>
+        </div>
+        <div class="std-cell">
+          <span class="mono-tag">PROTOCOL / 03</span>
+          <h3>Оценка по фото в Telegram</h3>
+          <p>Не тратьте время на поездку зря — пришлите фото или модель устройства, чтобы узнать наличие запчастей заранее.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="receipts-section" id="receipts">
+      <div class="container">
+        <div class="matrix-top gs-reveal">
+          <div>
+            <h2>Проверенные отзывы (4.8 ★)</h2>
+            <p>Реальные кейсы клиентов ПрофиСервис из Борисова на Яндекс.Картах.</p>
+          </div>
+          <a class="btn-sharp btn-outline" href="https://yandex.by/maps/org/profiservis/194062882100/" target="_blank" rel="noopener noreferrer">Яндекс.Карты ↗</a>
+        </div>
+
+        <div class="receipts-grid" id="receipts-grid"></div>
+
+        <div class="faq-box gs-reveal">
+          <h3>Технические ответы на частые вопросы</h3>
+          <div class="faq-rows" id="faq-rows"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-meta gs-reveal">
+          <div class="mono-tag">ПРИЁМНАЯ МАСТЕРСКОЙ</div>
+          <h2>Борисов, ул. Гагарина, 109</h2>
+          <p>Принимаем технику лично в сервисе или предварительно консультируем в Telegram / Viber.</p>
+          <ul class="meta-list">
+            <li><span>Телефон:</span> <a href="tel:+375298882575">+375 (29) 888-25-75</a></li>
+            <li><span>График:</span> <span>Пн–Пт 09:00–19:00 · Сб 10:00–17:00</span></li>
+            <li><span>Мессенджеры:</span> <span>Telegram / Viber по номеру</span></li>
+          </ul>
+          <div class="hero-links">
+            <a class="btn-sharp btn-dark" href="https://t.me/+375298882575" target="_blank" rel="noopener noreferrer">Telegram</a>
+            <a class="btn-sharp btn-outline" href="viber://chat?number=%2B375298882575">Viber</a>
+          </div>
+        </div>
+
+        <div class="booking-box gs-reveal">
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input class="ws-input" id="lead-name" name="name" type="text" placeholder="Например, Максим" required minlength="2" autocomplete="name" />
+            </div>
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+              <input class="ws-input" id="lead-phone" name="phone" type="tel" inputmode="tel" data-phone-rb placeholder="+375 (29) 123-45-67" required autocomplete="tel" />
+            </div>
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Устройство и неисправность</label>
+              <input class="ws-input" id="lead-service" name="service" type="text" placeholder="Например, Xiaomi Redmi — замена разъёма" />
+            </div>
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input class="ws-checkbox" id="lead-consent" name="consent" type="checkbox" value="1" required />
+                <span>
+                  Даю согласие на обработку персональных данных согласно
+                  <button type="button" class="ws-link-btn" data-open-privacy>Политике конфиденциальности</button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+            <button class="ws-submit-btn" type="submit">Отправить заявку на расчёт</button>
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>Демо-концепт сайта (не является публичной офертой)</span>
+      <span>ПрофиСервис • г. Борисов, ул. Гагарина, 109</span>
+    </div>
+  </footer>
+
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>Настоящая Политика разработана согласно Закону Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных».</p>
+        <h3>1. Оператор</h3>
+        <p>Демо-концепт сайта мастерской «ПрофиСервис» (г. Борисов, ул. Гагарина, 109). Перед боевым запуском здесь размещаются реквизиты и УНП владельца.</p>
+        <h3>2. Данные и цели</h3>
+        <p>Имя, номер телефона (+375) и модель устройства обрабатываются исключительно для расчёта стоимости и записи на ремонт.</p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="ws-mobile-bar" aria-label="Быстрая связь">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375298882575">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-tg" href="https://t.me/+375298882575" target="_blank" rel="noopener noreferrer">Telegram</a>
+    <a class="ws-mobile-action ws-mobile-viber" href="viber://chat?number=%2B375298882575">Viber</a>
+  </nav>
+
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

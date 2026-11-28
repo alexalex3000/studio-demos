@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Телеателье — Борисов, ул. III Интернационала, 15 | Ремонт ТВ, СВЧ и аудио в BYN</title>
+  <meta name="description" content="Мастерская «Телеателье» в центре Борисова (ул. III Интернационала, 15). Опытные мастера по ремонту телевизоров, микроволновых печей, аудиосистем и бытовой техники." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Телеателье — мастерская в центре Борисова" />
+  <meta property="og:description" content="Честная диагностика и ремонт телевизоров, кухонной техники и аудиосистем в BYN. Городской +375 (17) 797-60-00 и обратный звонок." />
+  <meta property="og:image" content="./assets/hero.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="container masthead-grid">
+      <div class="masthead-left">г. Борисов · ул. III Интернационала, 15</div>
+      <a class="masthead-logo" href="#top">Телеателье</a>
+      <div class="masthead-right">
+        <a href="tel:+375177976000">+375 (17) 797-60-00</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="editorial-hero">
+      <div class="container hero-centered">
+        <p class="hero-note gs-hero">Пн–Пт 09:00–18:00 · Сб 09:00–15:00 · Яндекс.Карты 4.4 ★</p>
+        <h1 class="serif-display gs-hero">
+          Чиним технику <em>на совесть</em> —<br />с честной сметой в BYN
+        </h1>
+        <p class="hero-deck gs-hero">
+          Стационарный цех в центре Борисова с осциллографом и проверочными стендами:
+          телевизоры, СВЧ-печи, кухонные приборы, усилители и блоки питания.
+        </p>
+        <div class="hero-cta-row gs-hero">
+          <a class="btn-forest" href="#booking">Заказать обратный звонок</a>
+          <a class="btn-line" href="#menu">Открыть прейскурант</a>
+        </div>
+      </div>
+
+      <div class="container panorama-wrap gs-hero">
+        <img class="parallax-img" src="./assets/hero.jpg" alt="Мастер Телеателье с осциллографом проверяет электронику" />
+      </div>
+    </section>
+
+    <section class="story-section">
+      <div class="container story-grid">
+        <div class="story-photo gs-reveal">
+          <img src="./assets/service-appliances.jpg" alt="Диагностика микроволновой печи и кухонной техники" loading="lazy" />
+        </div>
+        <div class="story-copy gs-reveal">
+          <h2 class="serif-h2">Не меняем узлы наугад — находим точную неисправность</h2>
+          <p class="story-lead">
+            Во многих точках сразу предлагают дорогостоящую замену всего блока. Наши мастера проверяют цепи на приборах
+            и называют точную сумму в белорусских рублях (BYN) по звонку до начала платного ремонта.
+          </p>
+          <ul class="craft-list">
+            <li><strong>Диагностика 0 BYN</strong> — при согласии на ремонт в мастерской.</li>
+            <li><strong>Белорусские и зарубежные марки</strong> — Витязь, Horizont, Атлант, Samsung, LG, Bosch, Sony.</li>
+            <li><strong>Оплата по результату</strong> — рассчитываетесь после проверки исправного прибора.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="container">
+        <div class="menu-head gs-reveal">
+          <div>
+            <h2 class="serif-h2">Прейскурант мастерской</h2>
+            <p class="muted">Выберите раздел или нажмите на услугу, чтобы сразу оформить обратный звонок.</p>
+          </div>
+          <div class="menu-tabs" id="menu-tabs"></div>
+        </div>
+
+        <div class="menu-ledger gs-reveal" id="menu-ledger"></div>
+      </div>
+    </section>
+
+    <section class="audio-showcase">
+      <div class="container story-grid story-reverse">
+        <div class="story-photo gs-reveal">
+          <img src="./assets/service-audio.jpg" alt="Ремонт аудиоусилителей и импульсных блоков питания" loading="lazy" />
+        </div>
+        <div class="story-copy gs-reveal">
+          <h2 class="serif-h2">Отдельное направление — аудиоусилители и блоки питания</h2>
+          <p class="story-lead">
+            Восстанавливаем музыкальные центры, ресиверы, винтажные усилители и импульсные блоки питания с заменой
+            высохших конденсаторов и настройкой под нагрузкой.
+          </p>
+          <a class="btn-line" href="https://yandex.by/maps/org/teleatelye/21652059648/" target="_blank" rel="noopener noreferrer">
+            Смотреть адрес на Яндекс.Картах ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quotes-section" id="reviews">
+      <div class="container">
+        <h2 class="serif-h2 gs-reveal">Слово жителей Борисова</h2>
+        <div class="editorial-quotes" id="editorial-quotes"></div>
+
+        <div class="faq-atelier gs-reveal">
+          <h3 class="serif-h3">Частые вопросы перед визитом</h3>
+          <div id="faq-atelier"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="callback-section" id="booking">
+      <div class="container callback-grid">
+        <div class="callback-info gs-reveal">
+          <h2 class="serif-h2">Оставьте номер — дежурный мастер сам перезвонит</h2>
+          <p class="story-lead">
+            Приезжайте в рабочие часы на ул. III Интернационала, 15 или закажите звонок, чтобы уточнить очередь и ориентир цены в BYN.
+          </p>
+          <div class="callback-facts">
+            <div><span>Адрес:</span><strong>г. Борисов, ул. III Интернационала, 15</strong></div>
+            <div><span>Городской телефон:</span><a href="tel:+375177976000">+375 (17) 797-60-00</a></div>
+            <div><span>Режим работы:</span><strong>Пн–Пт 09:00–18:00 · Сб 09:00–15:00</strong></div>
+          </div>
+        </div>
+
+        <div class="callback-card gs-reveal">
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Как к вам обращаться <span class="ws-required">*</span></label>
+              <input class="ws-input" id="lead-name" name="name" type="text" placeholder="Например, Галина" required minlength="2" autocomplete="name" />
+            </div>
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон для звонка (РБ) <span class="ws-required">*</span></label>
+              <input class="ws-input" id="lead-phone" name="phone" type="tel" inputmode="tel" data-phone-rb placeholder="+375 (29) 123-45-67" required autocomplete="tel" />
+            </div>
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Какой прибор нужно починить</label>
+              <input class="ws-input" id="lead-service" name="service" type="text" placeholder="Например, микроволновка не греет" />
+            </div>
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input class="ws-checkbox" id="lead-consent" name="consent" type="checkbox" value="1" required />
+                <span>
+                  Согласен на обработку персональных данных согласно
+                  <button type="button" class="ws-link-btn" data-open-privacy>Политике конфиденциальности</button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+            <button class="ws-submit-btn" type="submit">Заказать обратный звонок</button>
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="atelier-footer">
+    <div class="container footer-flex">
+      <span>Демо-концепт сайта (не является публичной офертой)</span>
+      <span>Телеателье • Борисов, ул. III Интернационала, 15 • +375 (17) 797-60-00</span>
+    </div>
+  </footer>
+
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>Составлена согласно Закону Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных».</p>
+        <h3>1. Оператор</h3>
+        <p>Демо-концепт сайта мастерской «Телеателье» (г. Борисов, ул. III Интернационала, 15). В продакшене указываются реквизиты и УНП.</p>
+        <h3>2. Цель обработки</h3>
+        <p>Имя, телефон (+375) и описание поломки обрабатываются только для обратного звонка и записи на приёмку техники.</p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="ws-mobile-bar" aria-label="Быстрая связь">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375177976000">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-callback" href="#booking">Перезвонить</a>
+    <a class="ws-mobile-action ws-mobile-map" href="https://yandex.by/maps/org/teleatelye/21652059648/" target="_blank" rel="noopener noreferrer">Карта</a>
+  </nav>
+
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

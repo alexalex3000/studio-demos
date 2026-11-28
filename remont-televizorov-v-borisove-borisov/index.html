@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ремонт телевизоров в Борисове — ул. Люси Чаловской, 39 | Диагностика и цены в BYN</title>
+  <meta name="description" content="Мастерская по ремонту телевизоров в Борисове (ул. Люси Чаловской, 39). Замена LED-подсветки, ремонт блоков питания и плат Smart TV. Рейтинг 5.0, цены в BYN." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ремонт телевизоров в Борисове — ул. Люси Чаловской, 39" />
+  <meta property="og:description" content="Интерактивная проверка поломки ТВ и цены в BYN для диагоналей 32–55+. Запись по телефону и в Telegram." />
+  <meta property="og:image" content="./assets/hero.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <div class="split-shell">
+    <aside class="sticky-rail">
+      <div class="rail-top">
+        <a class="rail-brand" href="#top">
+          <span class="rail-dot" aria-hidden="true"></span>
+          <span>ТВ-МАСТЕРСКАЯ · БОРИСОВ</span>
+        </a>
+        <div class="rail-rating">★ 5.0 на Яндекс.Картах</div>
+        <h2 class="rail-title">Ремонт телевизоров на Люси Чаловской, 39</h2>
+        <p class="rail-sub">LED · QLED · OLED · Smart TV. Приёмка в мастерской и выезд по городу и району.</p>
+
+        <nav class="rail-nav" aria-label="Навигация по странице">
+          <a href="#diagnose">Проверка по симптому</a>
+          <a href="#workshop">Мастерская и цены</a>
+          <a href="#reviews">Отзывы клиентов</a>
+          <a href="#booking">Записаться на ремонт</a>
+        </nav>
+      </div>
+
+      <div class="rail-bottom">
+        <div class="rail-hours">Пн–Сб 09:00–20:00 · Вс по записи</div>
+        <a class="rail-phone" href="tel:+375296699650">+375 (29) 669-96-50</a>
+        <div class="rail-buttons">
+          <a class="btn-rail btn-crimson" href="#booking">Вызвать / Записаться</a>
+          <a class="btn-rail btn-tg" href="https://t.me/+375296699650" target="_blank" rel="noopener noreferrer">Telegram</a>
+        </div>
+      </div>
+    </aside>
+
+    <main class="scroll-stage" id="top">
+      <section class="stage-hero">
+        <div class="stage-kicker gs-hero">ПРИЁМ БЕЗ ВЫХОДНЫХ ПО ЗАПИСИ · ДИАГНОСТИКА 0 BYN ПРИ РЕМОНТЕ</div>
+        <h1 class="stage-h1 gs-hero">ВОССТАНОВИМ ВАШ ТЕЛЕВИЗОР ЗА 1–2 ДНЯ С ГАРАНТИЕЙ ДО 12 МЕСЯЦЕВ</h1>
+
+        <div class="stage-hero-media gs-hero">
+          <img class="parallax-img" src="./assets/hero.jpg" alt="Мастер проверяет изображение современного телевизора на стенде в Борисове" />
+          <div class="media-bar">
+            <span>Samsung · LG · Sony · Philips · Xiaomi · Витязь · Horizont</span>
+            <a href="https://yandex.by/maps/org/remont_televizorov_v_borisove/84435380684/" target="_blank" rel="noopener noreferrer">Маршрут на карте ↗</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="stage-block" id="diagnose">
+        <div class="block-head gs-reveal">
+          <div>
+            <h2 class="stage-h2">Что случилось с телевизором?</h2>
+            <p class="stage-muted">Выберите симптом и диагональ, чтобы сразу увидеть причину и ориентир цены в BYN.</p>
+          </div>
+          <div class="diag-size-switch" id="diag-size-switch" role="tablist" aria-label="Диагональ ТВ">
+            <button type="button" class="size-btn is-active" data-diag-size="small">32–43"</button>
+            <button type="button" class="size-btn" data-diag-size="large">49–55+"</button>
+          </div>
+        </div>
+
+        <div class="symptom-tabs" id="symptom-tabs"></div>
+        <div class="symptom-card gs-reveal" id="symptom-card" aria-live="polite"></div>
+      </section>
+
+      <section class="stage-block stage-tint" id="workshop">
+        <h2 class="stage-h2 gs-reveal">Оборудованный цех и понятная смета</h2>
+        <div class="photo-duo gs-reveal">
+          <figure class="duo-item">
+            <img src="./assets/service-backlight.jpg" alt="Замена светодиодных линеек подсветки ТВ" loading="lazy" />
+            <figcaption>
+              <strong>Замена LED-подсветки комплектом</strong>
+              <span>Новые планки на алюминиевой основе + снижение тока драйвера</span>
+            </figcaption>
+          </figure>
+          <figure class="duo-item">
+            <img src="./assets/service-board.jpg" alt="Компонентная пайка материнской платы ТВ" loading="lazy" />
+            <figcaption>
+              <strong>Пайка блоков питания и Main-плат</strong>
+              <span>Меняем контроллеры и память без переплаты за всю плату целиком</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="ledger-wrap gs-reveal" id="price-ledger"></div>
+      </section>
+
+      <section class="stage-block" id="reviews">
+        <h2 class="stage-h2 gs-reveal">Отзывы жителей Борисова (5.0 ★)</h2>
+        <div class="reviews-stream" id="reviews-stream"></div>
+
+        <div class="faq-stack gs-reveal">
+          <h3 class="stage-h3">Ответы на частые вопросы</h3>
+          <div id="faq-list"></div>
+        </div>
+      </section>
+
+      <section class="stage-block stage-booking" id="booking">
+        <div class="booking-intro gs-reveal">
+          <h2 class="stage-h2">Оставьте заявку или привозите ТВ на ул. Люси Чаловской, 39</h2>
+          <p class="stage-muted">Подскажем по стоимости в BYN и согласуем удобное время приёма или выезда мастера.</p>
+        </div>
+
+        <form class="ws-form gs-reveal" id="lead-form" action="send.php" method="POST" novalidate>
+          <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <div class="form-row-2">
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input class="ws-input" id="lead-name" name="name" type="text" placeholder="Например, Андрей" required minlength="2" autocomplete="name" />
+            </div>
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+              <input class="ws-input" id="lead-phone" name="phone" type="tel" inputmode="tel" data-phone-rb placeholder="+375 (29) 123-45-67" required autocomplete="tel" />
+            </div>
+          </div>
+          <div class="ws-field">
+            <label class="ws-label" for="lead-service">Модель ТВ и неисправность</label>
+            <input class="ws-input" id="lead-service" name="service" type="text" placeholder="Например, Samsung 50 — нет изображения, звук есть" />
+          </div>
+          <div class="ws-consent">
+            <label class="ws-checkbox-label">
+              <input class="ws-checkbox" id="lead-consent" name="consent" type="checkbox" value="1" required />
+              <span>
+                Согласен на обработку персональных данных согласно
+                <button type="button" class="ws-link-btn" data-open-privacy>Политике конфиденциальности</button>
+                (Закон РБ № 99-З).
+              </span>
+            </label>
+          </div>
+          <button class="ws-submit-btn" type="submit">Записаться на диагностику</button>
+          <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <footer class="stage-footer">
+        <span>Демо-концепт сайта (не является публичной офертой)</span>
+        <span>Борисов, ул. Люси Чаловской, 39 · +375 (29) 669-96-50</span>
+      </footer>
+    </main>
+  </div>
+
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>Составлена в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных».</p>
+        <h3>1. Оператор</h3>
+        <p>Демо-концепт мастерской по ремонту ТВ (г. Борисов, ул. Люси Чаловской, 39). В продакшн-версии указываются наименование юрлица/ИП, УНП и e-mail.</p>
+        <h3>2. Цель обработки</h3>
+        <p>Имя, телефон (+375) и модель телевизора используются только для обратной связи и согласования диагностики.</p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="ws-mobile-bar" aria-label="Быстрая связь">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375296699650">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-tg" href="https://t.me/+375296699650" target="_blank" rel="noopener noreferrer">Telegram</a>
+    <a class="ws-mobile-action ws-mobile-book" href="#booking">Запись</a>
+  </nav>
+
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -2,6 +2,7 @@
   'use strict';
 
   var cfg = window.SITE_CONFIG || {};
+  var activeClass = (cfg.vehicleClasses && cfg.vehicleClasses[0]) || { id: 'sedan', label: 'Седан', factor: 1 };
 
   function escapeHtml(str) {
     return String(str || '')
@@ -11,158 +12,130 @@
       .replace(/"/g, '&quot;');
   }
 
-  function renderServices() {
-    var container = document.getElementById('services-grid');
-    if (!container || !Array.isArray(cfg.services)) return;
+  function calcPrice(baseByn, factor) {
+    return Math.round((baseByn * factor) / 1) + ' BYN';
+  }
 
-    container.innerHTML = cfg.services
-      .map(function (item) {
+  function renderSwitcher() {
+    var box = document.getElementById('class-switcher');
+    if (!box || !Array.isArray(cfg.vehicleClasses)) return;
+
+    box.innerHTML = cfg.vehicleClasses
+      .map(function (cls) {
+        var active = cls.id === activeClass.id ? ' is-active' : '';
         return (
-          '<article class="service-card">' +
-          '  <div class="service-thumb">' +
-          '    <img src="' + escapeHtml(item.image) + '" alt="' + escapeHtml(item.alt) + '" loading="lazy" />' +
-          '    <span class="service-tag">' + escapeHtml(item.tag) + '</span>' +
-          '  </div>' +
-          '  <div class="service-body">' +
-          '    <div class="service-top">' +
-          '      <h3 class="service-title">' + escapeHtml(item.title) + '</h3>' +
-          '      <span class="service-price">' + escapeHtml(item.price) + '</span>' +
-          '    </div>' +
-          '    <div class="service-meta">' +
-          '      <span>Время: ' + escapeHtml(item.time) + '</span>' +
-          '      <span>• ' + escapeHtml(item.oldNote) + '</span>' +
-          '    </div>' +
-          '    <p class="service-desc">' + escapeHtml(item.desc) + '</p>' +
-          '    <button type="button" class="btn btn-primary service-btn" data-select-service="' + escapeHtml(item.title) + '">' +
-          '      Записаться' +
-          '    </button>' +
-          '  </div>' +
-          '</article>'
+          '<button type="button" class="class-btn' + active + '" role="tab" aria-selected="' +
+          (cls.id === activeClass.id ? 'true' : 'false') + '" data-class-id="' + escapeHtml(cls.id) + '">' +
+          escapeHtml(cls.label) +
+          '</button>'
         );
       })
       .join('');
   }
 
-  function renderPriceList() {
-    var container = document.getElementById('extra-price-list');
-    if (!container || !Array.isArray(cfg.extraPriceList)) return;
+  function renderPriceMatrix() {
+    var container = document.getElementById('price-matrix');
+    if (!container || !Array.isArray(cfg.priceItems)) return;
 
-    container.innerHTML = cfg.extraPriceList
-      .map(function (row) {
+    container.innerHTML = cfg.priceItems
+      .map(function (item) {
+        var priceText = 'от ' + calcPrice(item.baseByn, activeClass.factor);
         return (
-          '<div class="price-row">' +
-          '  <span class="price-row-name">' + escapeHtml(row.name) + '</span>' +
-          '  <span class="price-row-right">' +
-          '    <span class="price-row-time">' + escapeHtml(row.duration) + '</span>' +
-          '    <span class="price-row-cost">' + escapeHtml(row.price) + '</span>' +
-          '  </span>' +
+          '<div class="matrix-row">' +
+          '  <div>' +
+          '    <div class="matrix-title">' + escapeHtml(item.name) + '</div>' +
+          '    <div class="matrix-desc">' + escapeHtml(item.desc) + '</div>' +
+          '  </div>' +
+          '  <span class="matrix-time">' + escapeHtml(item.duration) + '</span>' +
+          '  <span class="matrix-price">' + escapeHtml(priceText) + '</span>' +
+          '  <button type="button" class="matrix-book" data-pick-service="' + escapeHtml(item.name) + ' (' + escapeHtml(activeClass.label) + ', ' + escapeHtml(priceText) + ')">Выбрать</button>' +
           '</div>'
         );
       })
       .join('');
   }
 
-  function renderReviews() {
-    var container = document.getElementById('reviews-grid');
-    if (!container || !Array.isArray(cfg.reviews)) return;
+  function renderReviewsAndFaq() {
+    var qEl = document.getElementById('quotes-stream');
+    if (qEl && Array.isArray(cfg.reviews)) {
+      qEl.innerHTML = cfg.reviews
+        .map(function (r) {
+          return (
+            '<blockquote class="quote-item">' +
+            '  <p>«' + escapeHtml(r.text) + '»</p>' +
+            '  <div class="quote-author">' + escapeHtml(r.author) + '</div>' +
+            '  <div class="quote-tag">' + escapeHtml(r.tag) + '</div>' +
+            '</blockquote>'
+          );
+        })
+        .join('');
+    }
 
-    container.innerHTML = cfg.reviews
-      .map(function (rev) {
-        return (
-          '<article class="review-card">' +
-          '  <div class="review-head">' +
-          '    <div>' +
-          '      <div class="review-author">' + escapeHtml(rev.author) + '</div>' +
-          '      <div class="review-meta">' + escapeHtml(rev.meta) + '</div>' +
-          '    </div>' +
-          '    <span class="review-score" aria-label="Оценка ' + escapeHtml(rev.rating) + '">' +
-          '      ★ ' + escapeHtml(rev.rating) +
-          '    </span>' +
-          '  </div>' +
-          '  <p class="review-text">' + escapeHtml(rev.text) + '</p>' +
-          '</article>'
-        );
-      })
-      .join('');
+    var fEl = document.getElementById('faq-accordion');
+    if (fEl && Array.isArray(cfg.faqs)) {
+      fEl.innerHTML = cfg.faqs
+        .map(function (f, i) {
+          return (
+            '<details' + (i === 0 ? ' open' : '') + '>' +
+            '  <summary>' + escapeHtml(f.q) + '</summary>' +
+            '  <p>' + escapeHtml(f.a) + '</p>' +
+            '</details>'
+          );
+        })
+        .join('');
+    }
   }
 
-  function renderFaq() {
-    var container = document.getElementById('faq-list');
-    if (!container || !Array.isArray(cfg.faqs)) return;
+  function initInteractiveCalculator() {
+    document.addEventListener('click', function (event) {
+      var clsBtn = event.target.closest('[data-class-id]');
+      if (clsBtn && Array.isArray(cfg.vehicleClasses)) {
+        var id = clsBtn.getAttribute('data-class-id');
+        var found = cfg.vehicleClasses.find(function (c) { return c.id === id; });
+        if (found) {
+          activeClass = found;
+          renderSwitcher();
+          renderPriceMatrix();
+        }
+        return;
+      }
 
-    container.innerHTML = cfg.faqs
-      .map(function (faq, idx) {
-        return (
-          '<details class="faq-item"' + (idx === 0 ? ' open' : '') + '>' +
-          '  <summary>' + escapeHtml(faq.q) + '</summary>' +
-          '  <p class="faq-answer">' + escapeHtml(faq.a) + '</p>' +
-          '</details>'
-        );
-      })
-      .join('');
+      var pickBtn = event.target.closest('[data-pick-service]');
+      if (pickBtn) {
+        var serviceInput = document.getElementById('lead-service');
+        var booking = document.getElementById('booking');
+        if (serviceInput) serviceInput.value = pickBtn.getAttribute('data-pick-service');
+        if (booking) booking.scrollIntoView({ behavior: 'smooth' });
+        var nameInput = document.getElementById('lead-name');
+        if (nameInput) setTimeout(function () { nameInput.focus(); }, 300);
+      }
+    });
   }
 
   function formatRbPhone(rawValue) {
     var digits = String(rawValue || '').replace(/\D/g, '');
     if (!digits) return '';
-
-    if (digits.indexOf('80') === 0 && digits.length >= 10) {
-      digits = '375' + digits.slice(2);
-    } else if (digits.indexOf('375') !== 0) {
-      if (digits.indexOf('37') !== 0 && digits.indexOf('3') !== 0) {
-        digits = '375' + digits;
-      }
-    }
+    if (digits.indexOf('80') === 0 && digits.length >= 10) digits = '375' + digits.slice(2);
+    else if (digits.indexOf('375') !== 0 && digits.indexOf('37') !== 0 && digits.indexOf('3') !== 0) digits = '375' + digits;
 
     digits = digits.slice(0, 12);
     var rest = digits.indexOf('375') === 0 ? digits.slice(3) : digits;
     var out = '+375';
-
     if (rest.length > 0) out += ' (' + rest.slice(0, 2);
     if (rest.length >= 2) out += ')';
     if (rest.length > 2) out += ' ' + rest.slice(2, 5);
     if (rest.length > 5) out += '-' + rest.slice(5, 7);
     if (rest.length > 7) out += '-' + rest.slice(7, 9);
-
     return out;
   }
 
-  function isValidRbPhone(value) {
-    var digits = String(value || '').replace(/\D/g, '');
-    return /^375\d{9}$/.test(digits);
-  }
-
-  function initServiceSelectButtons() {
-    document.addEventListener('click', function (event) {
-      var btn = event.target.closest('[data-select-service]');
-      if (!btn) return;
-      var serviceName = btn.getAttribute('data-select-service');
-      var serviceInput = document.getElementById('lead-service');
-      var bookingSection = document.getElementById('booking');
-      if (serviceInput) {
-        serviceInput.value = serviceName;
-      }
-      if (bookingSection) {
-        bookingSection.scrollIntoView({ behavior: 'smooth' });
-      }
-      var nameInput = document.getElementById('lead-name');
-      if (nameInput) {
-        setTimeout(function () {
-          nameInput.focus();
-        }, 350);
-      }
-    });
-  }
-
   function initPhoneMask() {
-    var inputs = document.querySelectorAll('[data-phone-rb]');
-    inputs.forEach(function (input) {
+    document.querySelectorAll('[data-phone-rb]').forEach(function (input) {
       input.addEventListener('focus', function () {
         if (!input.value) input.value = '+375 (';
       });
       input.addEventListener('blur', function () {
-        var digits = input.value.replace(/\D/g, '');
-        if (digits.length <= 3) input.value = '';
+        if (input.value.replace(/\D/g, '').length <= 3) input.value = '';
       });
       input.addEventListener('input', function () {
         input.value = formatRbPhone(input.value);
@@ -173,30 +146,11 @@
   function initPrivacyModal() {
     var modal = document.getElementById('privacy-modal');
     if (!modal) return;
-
-    function openModal() {
-      modal.hidden = false;
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeModal() {
-      modal.hidden = true;
-      document.body.style.overflow = '';
-    }
-
-    document.querySelectorAll('[data-open-privacy]').forEach(function (btn) {
-      btn.addEventListener('click', openModal);
-    });
-
-    modal.querySelectorAll('[data-close-privacy]').forEach(function (btn) {
-      btn.addEventListener('click', closeModal);
-    });
-
-    document.addEventListener('keydown', function (event) {
-      if (event.key === 'Escape' && !modal.hidden) {
-        closeModal();
-      }
-    });
+    function openModal() { modal.hidden = false; document.body.style.overflow = 'hidden'; }
+    function closeModal() { modal.hidden = true; document.body.style.overflow = ''; }
+    document.querySelectorAll('[data-open-privacy]').forEach(function (b) { b.addEventListener('click', openModal); });
+    modal.querySelectorAll('[data-close-privacy]').forEach(function (b) { b.addEventListener('click', closeModal); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !modal.hidden) closeModal(); });
   }
 
   function initLeadForm() {
@@ -213,29 +167,23 @@
 
     form.addEventListener('submit', function (event) {
       event.preventDefault();
-
-      var honeypot = form.querySelector('[name="website"]');
-      if (honeypot && honeypot.value.trim() !== '') return;
+      var hp = form.querySelector('[name="website"]');
+      if (hp && hp.value.trim() !== '') return;
 
       var nameInput = form.querySelector('[name="name"]');
       var phoneInput = form.querySelector('[name="phone"]');
       var consentInput = form.querySelector('[name="consent"]');
 
-      var nameVal = nameInput ? nameInput.value.trim() : '';
-      var phoneVal = phoneInput ? phoneInput.value.trim() : '';
-
-      if (nameVal.length < 2) {
+      if (!nameInput || nameInput.value.trim().length < 2) {
         setStatus('Укажите ваше имя (минимум 2 символа).', 'error');
         if (nameInput) nameInput.focus();
         return;
       }
-
-      if (!isValidRbPhone(phoneVal)) {
-        setStatus('Введите корректный номер РБ в формате +375 (XX) XXX-XX-XX.', 'error');
+      if (!phoneInput || !/^375\d{9}$/.test(phoneInput.value.replace(/\D/g, ''))) {
+        setStatus('Введите номер в формате +375 (XX) XXX-XX-XX.', 'error');
         if (phoneInput) phoneInput.focus();
         return;
       }
-
       if (consentInput && !consentInput.checked) {
         setStatus('Подтвердите согласие на обработку персональных данных.', 'error');
         consentInput.focus();
@@ -243,24 +191,66 @@
       }
 
       if (isDemo) {
-        setStatus(
-          'Заявка проверена (демо-режим)! После запуска сайта на хостинге она мгновенно придёт администратору мойки в Telegram.',
-          'success'
-        );
+        setStatus('Заявка проверена (демо-режим)! В рабочей версии она сразу приходит администратору в Telegram.', 'success');
         form.reset();
-        return;
       }
     });
   }
 
+  function initAnimations() {
+    var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced || !window.gsap) return;
+
+    if (window.ScrollTrigger) {
+      window.gsap.registerPlugin(window.ScrollTrigger);
+    }
+
+    window.gsap.from('.gs-hero', {
+      y: 26,
+      opacity: 0,
+      duration: 0.85,
+      stagger: 0.12,
+      ease: 'power3.out',
+      clearProps: 'transform,opacity'
+    });
+
+    if (window.ScrollTrigger) {
+      window.gsap.utils.toArray('.gs-reveal').forEach(function (el) {
+        window.gsap.from(el, {
+          y: 28,
+          opacity: 0,
+          duration: 0.65,
+          ease: 'power2.out',
+          clearProps: 'transform,opacity',
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 86%',
+            once: true
+          }
+        });
+      });
+
+      window.gsap.utils.toArray('.parallax-img').forEach(function (img) {
+        window.gsap.to(img, {
+          yPercent: -7,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: img.parentElement,
+            scrub: 0.6
+          }
+        });
+      });
+    }
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
-    renderServices();
-    renderPriceList();
-    renderReviews();
-    renderFaq();
-    initServiceSelectButtons();
+    renderSwitcher();
+    renderPriceMatrix();
+    renderReviewsAndFaq();
+    initInteractiveCalculator();
     initPhoneMask();
     initPrivacyModal();
     initLeadForm();
+    initAnimations();
   });
 })();
