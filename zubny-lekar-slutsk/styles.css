@@ -1,0 +1,1071 @@
+/* Зубны Лекар (Слуцк) — Warm Tactile / Split-Showcase Clinical Ledger */
+:root {
+  --bg: #faf8f4;
+  --surface: #f2efe9;
+  --card: #ffffff;
+  --ink: #1a2322;
+  --muted: #52605d;
+  --teal: #135d58;
+  --teal-deep: #0c4440;
+  --teal-soft: #e3eeec;
+  --ochre: #b58957;
+  --line: #dad4c9;
+  --danger: #b42318;
+  --success: #0f684b;
+  --font-display: 'Lora', Georgia, serif;
+  --font-sans: 'Onest', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --ws-accent: #135d58;
+  --ws-accent-hover: #0c4440;
+  --ws-text: #1a2322;
+  --ws-muted: #52605d;
+  --ws-bg: #ffffff;
+  --ws-border: #cfc8bc;
+  --ws-danger: #b42318;
+  --ws-success: #0f684b;
+  --ws-radius: 8px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+.container {
+  width: min(1220px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Header */
+.clinic-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(250, 248, 244, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 0;
+}
+
+.brand-mark {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.brand-emblem {
+  width: 38px;
+  height: 38px;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  display: block;
+  line-height: 1.1;
+}
+
+.brand-sub {
+  font-size: 0.78rem;
+  color: var(--muted);
+  display: block;
+}
+
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  font-size: 0.92rem;
+}
+
+.header-nav a {
+  text-decoration: none;
+  color: var(--muted);
+  transition: color 0.18s ease;
+}
+
+.header-nav a:hover {
+  color: var(--teal);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.header-phone {
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.header-phone:hover {
+  color: var(--teal);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.18s ease;
+}
+
+.btn-primary {
+  background: var(--teal);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background: var(--teal-deep);
+}
+
+.btn-outline {
+  background: transparent;
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+.btn-outline:hover {
+  background: var(--teal-soft);
+}
+
+.btn-sm {
+  padding: 9px 15px;
+  font-size: 0.88rem;
+}
+
+/* Editorial Hero */
+.hero-section {
+  padding: 44px 0 56px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 44px;
+  align-items: center;
+}
+
+.hero-kicker {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.hero-kicker-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ochre);
+}
+
+.hero-title {
+  margin: 0 0 18px;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 4.3vw, 4rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.hero-title em {
+  font-style: italic;
+  color: var(--teal);
+  font-weight: 500;
+}
+
+.hero-lead {
+  margin: 0 0 28px;
+  max-width: 54ch;
+  font-size: 1.08rem;
+  color: var(--muted);
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.hero-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  gap: 18px;
+}
+
+.hero-fact-val {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.hero-fact-label {
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.hero-media {
+  position: relative;
+}
+
+.hero-photo-frame {
+  border: 1px solid var(--line);
+  background: var(--card);
+  padding: 12px;
+  border-radius: 10px;
+}
+
+.hero-photo-frame img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.hero-photo-caption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding-top: 10px;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.hero-floating-card {
+  margin-top: -36px;
+  margin-left: auto;
+  margin-right: 18px;
+  position: relative;
+  z-index: 2;
+  max-width: 340px;
+  background: var(--teal);
+  color: #ffffff;
+  padding: 16px 18px;
+  border-radius: 8px;
+  box-shadow: 0 14px 30px rgba(19, 93, 88, 0.18);
+}
+
+.hero-floating-card strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+.hero-floating-card span {
+  font-size: 0.86rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+/* Split-Showcase: Sticky Clinical Index + Estimator & Ledger */
+.split-section {
+  padding: 64px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.split-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.36fr) minmax(0, 0.64fr);
+  gap: 48px;
+  align-items: start;
+}
+
+.sticky-rail {
+  position: sticky;
+  top: 86px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 24px;
+}
+
+.section-heading {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 2.8vw, 2.35rem);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.sticky-rail p {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.rail-list {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.rail-list li {
+  border-bottom: 1px solid var(--line);
+}
+
+.rail-list a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 0;
+  text-decoration: none;
+  font-size: 0.94rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.rail-list a:hover {
+  color: var(--teal);
+}
+
+.rail-note {
+  padding: 14px;
+  background: var(--card);
+  border-left: 3px solid var(--ochre);
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+/* Interactive Dental Estimator */
+.estimator-box {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 26px;
+  margin-bottom: 36px;
+}
+
+.estimator-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.estimator-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+}
+
+.estimator-tabs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.est-tab {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.18s ease;
+}
+
+.est-tab.is-active {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #ffffff;
+}
+
+.symptom-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.symptom-chip {
+  padding: 7px 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 0.86rem;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.symptom-chip.is-active {
+  background: var(--teal-soft);
+  border-color: var(--teal);
+  color: var(--teal-deep);
+  font-weight: 600;
+}
+
+.estimator-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 18px 20px;
+  background: var(--surface);
+  border-radius: 8px;
+  border: 1px solid var(--line);
+}
+
+.est-summary-title {
+  display: block;
+  font-weight: 600;
+  font-size: 1.02rem;
+  margin-bottom: 4px;
+}
+
+.est-summary-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+  max-width: 46ch;
+}
+
+.est-price-block {
+  text-align: right;
+}
+
+.est-price-val {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--teal);
+}
+
+.est-duration {
+  display: block;
+  font-size: 0.84rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+/* Price Ledger */
+.ledger-group {
+  margin-bottom: 32px;
+}
+
+.ledger-group-title {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ledger-table {
+  border-top: 1px solid var(--ink);
+}
+
+.ledger-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 18px;
+  align-items: baseline;
+  padding: 14px 4px;
+  border-bottom: 1px solid var(--line);
+}
+
+.ledger-name {
+  font-weight: 500;
+  display: block;
+}
+
+.ledger-note {
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.ledger-cost {
+  font-weight: 600;
+  color: var(--teal-deep);
+  white-space: nowrap;
+}
+
+/* Clinical Protocol Strip (Horizontal narrative, not numbered cards) */
+.protocol-section {
+  padding: 58px 0;
+  background: var(--surface);
+  border-bottom: 1px solid var(--line);
+}
+
+.protocol-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.34fr) minmax(0, 0.66fr);
+  gap: 40px;
+  align-items: center;
+}
+
+.protocol-seal {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 24px;
+  text-align: left;
+}
+
+.protocol-seal svg {
+  width: 52px;
+  height: 52px;
+  margin-bottom: 12px;
+}
+
+.protocol-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.protocol-step {
+  padding-top: 14px;
+  border-top: 2px solid var(--teal);
+}
+
+.protocol-step h3 {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+}
+
+.protocol-step p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+/* Reviews + FAQ Asymmetric Spread */
+.trust-section {
+  padding: 64px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.trust-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 48px;
+  align-items: start;
+}
+
+.review-list {
+  display: grid;
+  gap: 18px;
+}
+
+.review-item {
+  padding: 20px 22px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.review-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+.review-item blockquote {
+  margin: 0;
+  font-size: 0.96rem;
+  line-height: 1.55;
+}
+
+.faq-list {
+  border-top: 1px solid var(--ink);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-item summary {
+  list-style: none;
+  padding: 15px 0;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  font-size: 1.25rem;
+  color: var(--teal);
+  font-weight: 400;
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+}
+
+.faq-item p {
+  margin: 0 0 16px;
+  font-size: 0.92rem;
+  color: var(--muted);
+}
+
+/* Appointment & Contact Section */
+.appointment-section {
+  padding: 64px 0;
+}
+
+.appointment-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  gap: 44px;
+  align-items: start;
+}
+
+.contact-card {
+  background: var(--teal-deep);
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 30px;
+}
+
+.contact-card .section-heading {
+  color: #ffffff;
+}
+
+.contact-card p {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.contact-rows {
+  margin: 22px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.contact-row {
+  padding: 12px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 0.94rem;
+}
+
+.contact-row span {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.contact-row a {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.contact-row a:hover {
+  text-decoration: underline;
+}
+
+.map-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 8px;
+  background: #ffffff;
+  color: var(--teal-deep);
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.form-panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 28px;
+}
+
+.form-panel h3 {
+  margin: 0 0 6px;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+}
+
+.form-panel-sub {
+  margin: 0 0 20px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+/* Base-modules Form + Modal + Mobile Bar integration */
+.ws-honeypot {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ws-form {
+  display: grid;
+  gap: 14px;
+  width: 100%;
+}
+
+.ws-field {
+  display: grid;
+  gap: 6px;
+}
+
+.ws-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+}
+
+.ws-required {
+  color: var(--ws-danger);
+}
+
+.ws-input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--ws-border);
+  border-radius: var(--ws-radius);
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  color: var(--ws-text);
+  background: var(--bg);
+}
+
+.ws-input:focus {
+  outline: none;
+  border-color: var(--ws-accent);
+  box-shadow: 0 0 0 3px rgba(19, 93, 88, 0.14);
+}
+
+.ws-consent {
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--ws-muted);
+}
+
+.ws-checkbox-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.ws-checkbox {
+  margin-top: 3px;
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: var(--ws-accent);
+}
+
+.ws-link-btn {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ws-accent);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.ws-submit-btn {
+  width: 100%;
+  padding: 14px 20px;
+  border: 0;
+  border-radius: var(--ws-radius);
+  background: var(--ws-accent);
+  color: #ffffff;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.ws-submit-btn:hover {
+  background: var(--ws-accent-hover);
+}
+
+.ws-form-status {
+  min-height: 1.25em;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.ws-form-status.is-error {
+  color: var(--ws-danger);
+}
+
+.ws-form-status.is-success {
+  color: var(--ws-success);
+}
+
+.ws-modal[hidden] {
+  display: none;
+}
+
+.ws-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+.ws-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(26, 35, 34, 0.62);
+  backdrop-filter: blur(2px);
+}
+
+.ws-modal-dialog {
+  position: relative;
+  z-index: 1;
+  width: min(620px, 100%);
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 24px;
+  border-radius: 12px;
+  background: var(--ws-bg);
+  color: var(--ws-text);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+}
+
+.ws-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 1.35rem;
+  cursor: pointer;
+}
+
+.ws-modal-title {
+  margin: 0 36px 14px 0;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+}
+
+.ws-modal-body {
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.ws-modal-body h3 {
+  margin: 14px 0 6px;
+  font-size: 1rem;
+  color: var(--ink);
+}
+
+.ws-modal-footer {
+  margin-top: 18px;
+}
+
+/* Footer */
+.clinic-footer {
+  border-top: 1px solid var(--line);
+  padding: 26px 0 34px;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Mobile quick bar (landline clinic: Позвонить / Запись / Карта) */
+.ws-mobile-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 900;
+  display: none;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+  background: rgba(250, 248, 244, 0.97);
+  border-top: 1px solid var(--line);
+  backdrop-filter: blur(8px);
+}
+
+.ws-mobile-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 6px;
+  border-radius: 8px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: #ffffff;
+  text-align: center;
+}
+
+.ws-mobile-call {
+  background: var(--teal);
+}
+
+.ws-mobile-book {
+  background: var(--ink);
+}
+
+.ws-mobile-map {
+  background: var(--ochre);
+}
+
+/* Responsive */
+@media (max-width: 960px) {
+  .header-nav {
+    display: none;
+  }
+
+  .hero-layout,
+  .split-grid,
+  .protocol-layout,
+  .trust-grid,
+  .appointment-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .sticky-rail {
+    position: static;
+  }
+
+  .estimator-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .protocol-steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .header-phone {
+    display: none;
+  }
+
+  .hero-section {
+    padding: 28px 0 38px;
+  }
+
+  .hero-facts {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .hero-floating-card {
+    margin: 12px 0 0;
+    max-width: none;
+  }
+
+  .est-price-block {
+    text-align: left;
+  }
+
+  .ws-mobile-bar {
+    display: grid;
+  }
+
+  body {
+    padding-bottom: 72px;
+  }
+}
