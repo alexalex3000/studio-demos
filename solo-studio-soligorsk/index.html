@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solo Studio — фотостудия с естественным светом в Солигорске</title>
+  <meta
+    name="description"
+    content="Фотостудия Solo Studio в Солигорске (ул. Строителей, 39). Портретная, семейная и бренд-съёмка, аренда светлого зала с циклорамой. Рейтинг 4.9 на Яндекс Картах."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Solo Studio — фотостудия в Солигорске" />
+  <meta
+    property="og:description"
+    content="Светлый зал с панорамными окнами, циклорама, портретные и коммерческие съёмки в Солигорске. Расчёт стоимости в BYN и запись онлайн."
+  />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Onest:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top">
+        <span class="brand-word">SOLO STUDIO</span>
+        <span class="brand-city">Солигорск · Строителей, 39</span>
+      </a>
+      <nav class="main-nav" aria-label="Разделы сайта">
+        <a href="#lookbook">Атмосфера</a>
+        <a href="#calculator">Калькулятор</a>
+        <a href="#services">Прайс в BYN</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#booking">Запись</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375291845995">+375 (29) 184-59-95</a>
+        <a class="btn-outline-sm" href="http://www.instagram.com/solo_studio.by" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Editorial Hero -->
+    <section class="hero-editorial">
+      <div class="container hero-layout">
+        <div class="hero-copy gsap-reveal">
+          <div class="hero-meta">
+            <span>Фотопространство в Солигорске</span>
+            <span class="meta-dot" aria-hidden="true"></span>
+            <span>Рейтинг 4.9 на Яндекс Картах</span>
+          </div>
+          <h1>Естественный свет,<br /><em>живые кадры</em><br />без лишнего шума</h1>
+          <p class="hero-lead">
+            Зал с высокими окнами, циклорамой и профессиональным импульсным светом на ул. Строителей, 39.
+            Проводим портретные, семейные и контент-съёмки, а также сдаём пространство в почасовую аренду.
+          </p>
+          <div class="hero-cta-row">
+            <a class="btn-primary" href="#booking">Забронировать время</a>
+            <a class="btn-secondary" href="http://www.instagram.com/solo_studio.by" target="_blank" rel="noopener noreferrer">
+              Смотреть портфолио в Instagram
+            </a>
+          </div>
+          <dl class="hero-specs">
+            <div>
+              <dt>Локация</dt>
+              <dd>ул. Строителей, 39</dd>
+            </div>
+            <div>
+              <dt>Аренда зала</dt>
+              <dd>от 65 BYN / час</dd>
+            </div>
+            <div>
+              <dt>Готовые фото</dt>
+              <dd>от 5 дней</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-plate gsap-reveal" aria-label="Архитектурная схема света и пространства Solo Studio">
+          <div class="plate-frame">
+            <svg viewBox="0 0 560 660" class="studio-svg-art" role="img" aria-label="Интерьерная композиция зала Solo Studio с дневным светом и циклорамой">
+              <defs>
+                <linearGradient id="daylightBeam" x1="0%" y1="0%" x2="85%" y2="90%">
+                  <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.95" />
+                  <stop offset="55%" stop-color="#EAE3D8" stop-opacity="0.55" />
+                  <stop offset="100%" stop-color="#D7CCBC" stop-opacity="0.15" />
+                </linearGradient>
+                <linearGradient id="wallGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#EFE9DF" />
+                  <stop offset="100%" stop-color="#DFD5C7" />
+                </linearGradient>
+                <linearGradient id="floorGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#D7C8B6" />
+                  <stop offset="100%" stop-color="#BA9F84" />
+                </linearGradient>
+              </defs>
+              <rect width="560" height="660" fill="#EAE3D8" />
+              <!-- Back studio wall -->
+              <rect x="44" y="44" width="472" height="410" fill="url(#wallGrad)" />
+              <!-- Tall studio window left -->
+              <rect x="64" y="72" width="136" height="310" fill="#F9F7F2" stroke="#1A1715" stroke-width="2" />
+              <line x1="132" y1="72" x2="132" y2="382" stroke="#1A1715" stroke-width="1.5" />
+              <line x1="64" y1="175" x2="200" y2="175" stroke="#1A1715" stroke-width="1.5" />
+              <line x1="64" y1="278" x2="200" y2="278" stroke="#1A1715" stroke-width="1.5" />
+              <!-- Curved cyclorama wall -->
+              <path d="M235 88 H492 V420 Q492 454 452 454 H235 Z" fill="#F7F4EF" stroke="#CBBFAE" stroke-width="1.5" />
+              <!-- Floor perspective -->
+              <polygon points="44,454 516,454 516,616 44,616" fill="url(#floorGrad)" />
+              <!-- Soft sunlight cast across floor -->
+              <polygon points="64,382 200,382 475,585 215,585" fill="url(#daylightBeam)" />
+              <!-- Minimalist arch mirror / backdrop -->
+              <path d="M312 396 V225 A52 52 0 0 1 416 225 V396 Z" fill="#EAE3D8" stroke="#8C5E3C" stroke-width="1.8" />
+              <!-- Boucle armchair silhouette -->
+              <path d="M250 402 C250 375 292 375 292 402 L296 446 H246 Z" fill="#EFEAE1" stroke="#1A1715" stroke-width="1.6" />
+              <rect x="242" y="424" width="58" height="24" rx="8" fill="#DFD6C9" stroke="#1A1715" stroke-width="1.6" />
+              <!-- Studio strobe stand -->
+              <line x1="454" y1="220" x2="454" y2="480" stroke="#1A1715" stroke-width="2" />
+              <line x1="454" y1="480" x2="428" y2="514" stroke="#1A1715" stroke-width="2" />
+              <line x1="454" y1="480" x2="480" y2="514" stroke="#1A1715" stroke-width="2" />
+              <polygon points="424,186 462,210 462,238 424,262" fill="#1A1715" />
+              <line x1="424" y1="186" x2="424" y2="262" stroke="#F7F4EF" stroke-width="2.5" />
+              <!-- Framing marks -->
+              <path d="M28 54 V28 H54 M506 28 H532 V54 M28 606 V632 H54 M506 632 H532 V606" stroke="#8C5E3C" stroke-width="1.5" fill="none" />
+            </svg>
+            <figcaption class="plate-caption">
+              <span>Зал № 1 · Циклорама и панорамный свет</span>
+              <span>f/2.0 · 5600K · 62 м²</span>
+            </figcaption>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Asymmetric Lookbook Strip -->
+    <section class="lookbook-section" id="lookbook">
+      <div class="container">
+        <div class="section-head gsap-reveal">
+          <h2>Четыре сценария света<br />в одном пространстве</h2>
+          <p>Интерьер собран из фактурного текстиля, тёплого дерева и чистой светлой геометрии, чтобы главный акцент в кадре всегда оставался на человеке или продукте.</p>
+        </div>
+
+        <div class="lookbook-asymmetric">
+          <article class="look-card look-wide gsap-reveal">
+            <div class="look-visual">
+              <svg viewBox="0 0 420 260" class="look-svg" aria-hidden="true">
+                <rect width="420" height="260" fill="#F2ECE2" />
+                <circle cx="150" cy="112" r="58" fill="#8C5E3C" fill-opacity="0.18" />
+                <circle cx="150" cy="112" r="38" stroke="#1A1715" stroke-width="1.5" fill="none" />
+                <path d="M110 218 C110 176 190 176 190 218" stroke="#1A1715" stroke-width="1.8" fill="#DFD5C7" />
+                <rect x="246" y="46" width="128" height="168" stroke="#8C5E3C" stroke-width="1.4" fill="#FAF7F1" />
+                <line x1="272" y1="88" x2="348" y2="88" stroke="#1A1715" stroke-width="1.2" />
+                <line x1="272" y1="112" x2="332" y2="112" stroke="#8C5E3C" stroke-width="1.2" />
+                <line x1="272" y1="136" x2="340" y2="136" stroke="#1A1715" stroke-width="1.2" />
+              </svg>
+            </div>
+            <div class="look-meta">
+              <span class="look-tag">Портрет и редакционная съёмка</span>
+              <h3>Глубокий боковой свет от окон</h3>
+              <p>Подходит для деловых портретов, актёрских проб, личного бренда и минималистичных чёрно-белых серий.</p>
+            </div>
+          </article>
+
+          <article class="look-card gsap-reveal">
+            <div class="look-visual">
+              <svg viewBox="0 0 300 220" class="look-svg" aria-hidden="true">
+                <rect width="300" height="220" fill="#E7DFD2" />
+                <path d="M52 178 Q150 55 248 178" fill="#F7F4EF" stroke="#8C5E3C" stroke-width="1.5" />
+                <circle cx="122" cy="116" r="22" fill="#C9A88D" />
+                <circle cx="176" cy="126" r="18" fill="#1A1715" fill-opacity="0.82" />
+              </svg>
+            </div>
+            <div class="look-meta">
+              <span class="look-tag">Семейные истории</span>
+              <h3>Тёплая гостиная зона</h3>
+              <p>Мягкий рассеянный свет без жёстких теней — комфортно для съёмки с детьми и будущих мам.</p>
+            </div>
+          </article>
+
+          <article class="look-card gsap-reveal">
+            <div class="look-visual">
+              <svg viewBox="0 0 300 220" class="look-svg" aria-hidden="true">
+                <rect width="300" height="220" fill="#1A1715" />
+                <rect x="64" y="42" width="172" height="136" fill="none" stroke="#EAE3D8" stroke-width="1.5" />
+                <rect x="108" y="82" width="84" height="62" fill="#8C5E3C" />
+                <circle cx="212" cy="68" r="14" stroke="#EAE3D8" stroke-width="1.5" fill="none" />
+              </svg>
+            </div>
+            <div class="look-meta">
+              <span class="look-tag">Коммерция и маркетплейсы</span>
+              <h3>Бесшовная циклорама</h3>
+              <p>Чистый белый и графитовый фон с двумя импульсными моноблоками и октобоксом 120 см для каталогов одежды и предметки.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Calculator in BYN -->
+    <section class="calculator-section" id="calculator">
+      <div class="container calc-grid">
+        <div class="calc-intro gsap-reveal">
+          <span class="section-label">Прозрачный расчёт в BYN</span>
+          <h2>Соберите формат съёмки<br />или аренды за 20 секунд</h2>
+          <p>
+            Выберите тип сессии, длительность бронирования и дополнительные опции.
+            Итоговая сумма сразу подставится в форму записи — без скрытых доплат за свет или гримёрное место.
+          </p>
+          <ul class="calc-included">
+            <li>Гримёрный стол за 30 минут до начала — включён</li>
+            <li>2 импульсных моноблока и 3 модификатора — включены</li>
+            <li>Помощь администратора с настройкой света — бесплатно</li>
+          </ul>
+        </div>
+
+        <div class="calc-panel gsap-reveal" aria-label="Калькулятор стоимости съёмки">
+          <div class="calc-block">
+            <span class="calc-step-label">1. Формат</span>
+            <div class="calc-pills" role="radiogroup" aria-label="Формат съёмки">
+              <button type="button" class="calc-pill is-active" data-format="Портретная съёмка" data-rate="140">
+                Портретная · 140 BYN/ч
+              </button>
+              <button type="button" class="calc-pill" data-format="Семейная съёмка" data-rate="165">
+                Семейная · 165 BYN/ч
+              </button>
+              <button type="button" class="calc-pill" data-format="Контент для бренда" data-rate="190">
+                Бренд-контент · 190 BYN/ч
+              </button>
+              <button type="button" class="calc-pill" data-format="Аренда зала" data-rate="65">
+                Аренда зала · 65 BYN/ч
+              </button>
+            </div>
+          </div>
+
+          <div class="calc-block">
+            <span class="calc-step-label">2. Длительность</span>
+            <div class="hours-row" role="group" aria-label="Количество часов">
+              <button type="button" class="hour-btn is-active" data-hours="1">1 час</button>
+              <button type="button" class="hour-btn" data-hours="2">2 часа</button>
+              <button type="button" class="hour-btn" data-hours="3">3 часа</button>
+              <button type="button" class="hour-btn" data-hours="4">4 часа</button>
+            </div>
+          </div>
+
+          <div class="calc-block">
+            <span class="calc-step-label">3. Опции (по желанию)</span>
+            <div class="addons-list">
+              <label class="addon-item">
+                <input type="checkbox" class="calc-addon" data-name="Визаж и укладка" data-price="75" />
+                <span>Визаж и укладка перед съёмкой</span>
+                <strong>+75 BYN</strong>
+              </label>
+              <label class="addon-item">
+                <input type="checkbox" class="calc-addon" data-name="Смена бумажных фонов и реквизит" data-price="20" />
+                <span>Смена бумажных фонов и реквизит</span>
+                <strong>+20 BYN</strong>
+              </label>
+              <label class="addon-item">
+                <input type="checkbox" class="calc-addon" data-name="Доп. постоянный свет RGB/биколор" data-price="25" />
+                <span>Доп. постоянный свет биколор</span>
+                <strong>+25 BYN</strong>
+              </label>
+              <label class="addon-item">
+                <input type="checkbox" class="calc-addon" data-name="Экспресс-отдача за 24 часа" data-price="40" />
+                <span>Ускоренная отдача материала (24 ч)</span>
+                <strong>+40 BYN</strong>
+              </label>
+            </div>
+          </div>
+
+          <div class="calc-summary">
+            <div>
+              <span class="summary-caption" id="calc-summary-text">Портретная съёмка · 1 час</span>
+              <div class="summary-price"><span id="calc-total">140</span> BYN</div>
+            </div>
+            <button type="button" class="btn-primary" id="apply-calc-btn">Выбрать этот расчёт</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Price List -->
+    <section class="services-section" id="services">
+      <div class="container">
+        <div class="section-head gsap-reveal">
+          <h2>Тарифы и пакеты Solo Studio</h2>
+          <p>Фиксированные цены в белорусских рублях. При бронировании от 3 часов подряд действует скидка на аренду зала.</p>
+        </div>
+
+        <div class="price-ledger">
+          <div class="ledger-row gsap-reveal">
+            <div class="ledger-name">
+              <h3>Аренда фотозала со светом</h3>
+              <p>Для фотографов, мобильных съёмок и видеороликов. Включены 2 источника света, стойки, отражатель и гримёрное место.</p>
+            </div>
+            <div class="ledger-meta">от 1 часа</div>
+            <div class="ledger-price">65 BYN / ч</div>
+          </div>
+
+          <div class="ledger-row gsap-reveal">
+            <div class="ledger-name">
+              <h3>Индивидуальный портрет «Мини»</h3>
+              <p>Работа фотографа студии + аренда зала. 25 кадров в авторской цветокоррекции и 8 фотографий с деликатной ретушью.</p>
+            </div>
+            <div class="ledger-meta">60 минут</div>
+            <div class="ledger-price">140 BYN</div>
+          </div>
+
+          <div class="ledger-row gsap-reveal">
+            <div class="ledger-name">
+              <h3>Семейная съёмка и Love Story</h3>
+              <p>Подбор образов до съёмки, помощь с позированием, до 5 участников в кадре. Отдача готовой галереи ссылкой за 5–7 дней.</p>
+            </div>
+            <div class="ledger-meta">60–90 минут</div>
+            <div class="ledger-price">165 BYN</div>
+          </div>
+
+          <div class="ledger-row gsap-reveal">
+            <div class="ledger-name">
+              <h3>Контент-съёмка для бренда / каталога</h3>
+              <p>Lookbook одежды, аксессуаров или экспертного блога в Солигорске. До 4 смен образов, адаптация под Instagram и маркетплейсы.</p>
+            </div>
+            <div class="ledger-meta">от 1 часа</div>
+            <div class="ledger-price">от 190 BYN</div>
+          </div>
+
+          <div class="ledger-row gsap-reveal">
+            <div class="ledger-name">
+              <h3>Подарочный сертификат</h3>
+              <p>В плотном дизайнерском конверте или электронном виде в день обращения. Действует 6 месяцев на любой формат съёмки.</p>
+            </div>
+            <div class="ledger-meta">без доплат</div>
+            <div class="ledger-price">от 140 BYN</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews & FAQ -->
+    <section class="social-proof-section" id="reviews">
+      <div class="container split-proof">
+        <div class="reviews-col">
+          <div class="rating-banner gsap-reveal">
+            <span class="rating-score">4.9</span>
+            <div>
+              <strong>Оценка гостей на Яндекс Картах</strong>
+              <p>За светлый интерьер, аккуратную ретушь без «мыла» и комфортную атмосферу на съёмке.</p>
+            </div>
+          </div>
+
+          <div class="review-stack">
+            <blockquote class="review-item gsap-reveal">
+              <p>«Очень светлый и уютный зал в центре Солигорска. Снимали семейную историю с маленьким ребёнком — без суеты, администратор помогла сразу выставить свет».</p>
+              <footer>— Екатерина, семейная фотосессия</footer>
+            </blockquote>
+            <blockquote class="review-item gsap-reveal">
+              <p>«Отличная циклорама для каталога женской одежды. Чистый белый фон, не нужно потом часами вытягивать цвет на обработке».</p>
+              <footer>— Марина, бренд-съёмка</footer>
+            </blockquote>
+            <blockquote class="review-item gsap-reveal">
+              <p>«Приходили за деловым портретом, переживал, что не умею позировать. Через 10 минут стало легко, фото отдали уже на четвёртый день».</p>
+              <footer>— Дмитрий, индивидуальный портрет</footer>
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="faq-col">
+          <h2 class="faq-heading gsap-reveal">Частые вопросы</h2>
+          <div class="faq-list">
+            <details class="faq-item gsap-reveal" open>
+              <summary>Можно ли прийти в студию со своим фотографом?</summary>
+              <p>Да, мы сдаём зал в почасовую аренду (65 BYN/час). Всё студийное оборудование уже входит в стоимость, а администратор поможет со сменой насадок.</p>
+            </details>
+            <details class="faq-item gsap-reveal">
+              <summary>Нужна ли сменная обувь?</summary>
+              <p>Обязательно. Чтобы на циклораме и светлом паркете не оставались следы, возьмите чистую сменную обувь с протёртой подошвой или воспользуйтесь студийными тапочками.</p>
+            </details>
+            <details class="faq-item gsap-reveal">
+              <summary>Как происходит бронь и перенос времени?</summary>
+              <p>Оставьте заявку на сайте или позвоните по номеру +375 (29) 184-59-95. Перенести бронь без потери времени можно не позднее чем за 48 часов до съёмки.</p>
+            </details>
+            <details class="faq-item gsap-reveal">
+              <summary>Где посмотреть свежие серии работ?</summary>
+              <p>Актуальное портфолио и сезонные локации мы регулярно публикуем в нашем официальном Instagram: @solo_studio.by.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking & Contacts -->
+    <section class="booking-section" id="booking">
+      <div class="container booking-grid">
+        <div class="booking-info gsap-reveal">
+          <span class="section-label">Контакты в Солигорске</span>
+          <h2>Запишитесь на удобный день</h2>
+          <p>Уточним свободные окна, подскажем по свету и образам, подберём время для аренды или съёмки под ключ.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Адрес</dt>
+              <dd>г. Солигорск, ул. Строителей, 39</dd>
+            </div>
+            <div>
+              <dt>Телефон</dt>
+              <dd><a href="tel:+375291845995">+375 (29) 184-59-95</a></dd>
+            </div>
+            <div>
+              <dt>Instagram</dt>
+              <dd><a href="http://www.instagram.com/solo_studio.by" target="_blank" rel="noopener noreferrer">@solo_studio.by</a></dd>
+            </div>
+            <div>
+              <dt>Режим работы</dt>
+              <dd>Ежедневно, по предварительной записи (09:00 – 21:00)</dd>
+            </div>
+          </dl>
+
+          <a class="btn-secondary map-link" href="https://yandex.by/maps/org/solo_studio/203508284076/" target="_blank" rel="noopener noreferrer">
+            Открыть маршрут на Яндекс Картах
+          </a>
+        </div>
+
+        <div class="booking-card gsap-reveal">
+          <h3>Заявка на бронирование</h3>
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-name"
+                name="name"
+                type="text"
+                placeholder="Например, Анна"
+                required
+                minlength="2"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                data-phone-rb
+                placeholder="+375 (29) 184-59-95"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Формат и желаемая дата</label>
+              <input
+                class="ws-input"
+                id="lead-service"
+                name="service"
+                type="text"
+                placeholder="Например, Портретная съёмка · 1 час"
+              />
+            </div>
+
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input
+                  class="ws-checkbox"
+                  id="lead-consent"
+                  name="consent"
+                  type="checkbox"
+                  value="1"
+                  required
+                />
+                <span>
+                  Даю согласие на обработку персональных данных в соответствии с
+                  <button type="button" class="ws-link-btn" data-open-privacy>
+                    Политикой конфиденциальности
+                  </button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+
+            <button class="ws-submit-btn" type="submit">Оставить заявку</button>
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Solo Studio</strong> · Фотостудия в г. Солигорск, ул. Строителей, 39
+      </div>
+      <div class="footer-note">
+        Демо-концепт сайта (не является публичной офертой) ·
+        <button type="button" class="ws-link-btn" data-open-privacy>Политика конфиденциальности</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Мобильная панель быстрого контакта (только реальные каналы связи) -->
+  <nav class="ws-mobile-bar" aria-label="Быстрая связь">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375291845995">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-ig" href="http://www.instagram.com/solo_studio.by" target="_blank" rel="noopener noreferrer">Instagram</a>
+    <a class="ws-mobile-action ws-mobile-book" href="#booking">Запись</a>
+  </nav>
+
+  <!-- Модальное окно Политики конфиденциальности (Закон РБ № 99-З) -->
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных» и определяет порядок обработки данных пользователей сайта.
+        </p>
+        <h3>1. Оператор персональных данных</h3>
+        <p data-privacy-operator>
+          Демо-концепт сайта для фотостудии Solo Studio (г. Солигорск, ул. Строителей, 39, тел. +375 (29) 184-59-95).
+          В рабочей версии после запуска здесь размещаются официальные реквизиты ИП / юридического лица и УНП.
+        </p>
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, контактный номер телефона (+375) и комментарий по формату съёмки;</li>
+          <li>Цель обработки — обратная связь, согласование даты и расчёт стоимости услуг.</li>
+        </ul>
+        <h3>3. Правовые основания и сроки хранения</h3>
+        <p>
+          Обработка осуществляется на основании добровольного согласия субъекта персональных данных (отметка
+          чекбокса под формой) и прекращается после достижения цели обработки либо по требованию пользователя.
+        </p>
+        <h3>4. Права субъекта персональных данных</h3>
+        <p>
+          Вы вправе в любой момент отозвать согласие, запросить информацию об обработке, потребовать уточнения
+          или удаления данных по телефону студии +375 (29) 184-59-95.
+        </p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./site.config.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
