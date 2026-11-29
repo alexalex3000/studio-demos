@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Химчистка Пёрышко Борисов — чистка мебели, ковров и одежды | ул. Строителей, 9</title>
+  <meta name="description" content="Химчистка «Пёрышко» в Борисове (ул. Строителей, 9, этаж 1): бережная чистка диванов, ковров, матрасов и верхней одежды в BYN. Онлайн-расчёт и выезд на дом." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Химчистка Пёрышко Борисов — расчёт стоимости в BYN" />
+  <meta property="og:description" content="Диваны, ковры, матрасы и одежда. Рейтинг 4.9 ★, выезд по Борисову и пункт приёма на ул. Строителей, 9. Тел. +375 (29) 934-57-00." />
+  <meta property="og:image" content="./assets/hero.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alice&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+</head>
+<body>
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span>г. Борисов · ул. Строителей, 9, этаж 1 · выезд на дом и приём в цеху</span>
+      <span>Яндекс.Карты 4.9 ★ · Пн–Сб 09:00–19:00</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="#top">
+        <span class="brand-title">Пёрышко</span>
+        <span class="brand-city">Химчистка · Борисов</span>
+      </a>
+      <nav class="header-nav" aria-label="Разделы сайта">
+        <a href="#calculator">Калькулятор</a>
+        <a href="#process">Технология</a>
+        <a href="#prices">Прайс BYN</a>
+        <a href="#reviews">Отзывы</a>
+      </nav>
+      <div class="header-contact">
+        <a class="header-tel" href="tel:+375299345700">+375 (29) 934-57-00</a>
+        <a class="btn-pill" href="#booking">Вызвать мастера</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-config" id="calculator">
+      <div class="container hero-split">
+        <div class="gs-first">
+          <p class="hero-kicker">Бережная чистка текстиля и мягкой мебели в Борисове</p>
+          <h1 class="alice-h1">Чистые диваны, ковры и матрасы без резкого запаха</h1>
+          <p class="hero-copy">
+            Работаем с выездом по всему Борисову и принимаем вещи на ул. Строителей, 9 (этаж 1).
+            Подбираем состав под тип обивки или ворса и фиксируем стоимость в BYN до старта работы.
+          </p>
+          <div class="hero-photo-frame">
+            <img src="./assets/hero.jpg" alt="Специалист химчистки Пёрышко в Борисове очищает светлый диван экстрактором" />
+            <div class="hero-photo-caption">
+              <span>Экстракторная глубокая промывка без переувлажнения</span>
+              <strong>Сушка 4–7 часов</strong>
+            </div>
+          </div>
+        </div>
+
+        <aside class="estimator-card gs-first" aria-label="Калькулятор стоимости химчистки">
+          <div class="estimator-head">
+            <h2 class="estimator-title">Калькулятор в BYN</h2>
+            <span class="estimator-badge">Честный ориентир за 10 секунд</span>
+          </div>
+
+          <span class="est-step-label">1. Что нужно почистить</span>
+          <div class="est-types" id="est-types"></div>
+
+          <span class="est-step-label">2. Размер или формат</span>
+          <div class="est-variants" id="est-variants"></div>
+
+          <div class="est-extras" id="est-extras"></div>
+
+          <div class="est-summary">
+            <div>
+              <div class="est-total-label">Ориентировочная стоимость</div>
+              <div class="est-total-value" id="est-total">от 65 BYN</div>
+            </div>
+            <button type="button" class="btn-pill" data-apply-estimate>Закрепить расчёт</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="process-section" id="process">
+      <div class="container process-grid">
+        <div class="gs-band">
+          <h2 class="alice-h2">Свежесть на всю глубину наполнителя, а не только сверху</h2>
+          <p class="process-lead">
+            Обычный моющий пылесос оставляет мыльный налёт внутри поролона, из-за чего пятно возвращается через неделю.
+            В «Пёрышке» каждый этап построен на полной нейтрализации загрязнений и вымывании химии чистой водой.
+          </p>
+          <div class="process-facts">
+            <div class="process-fact">
+              <strong>Тест ткани до нанесения состава</strong>
+              <span>Проверяем реакцию велюра, рогожки, микрофибры и шерсти, чтобы сохранить цвет и ворс.</span>
+            </div>
+            <div class="process-fact">
+              <strong>Гипоаллергенная промывка для семей с детьми</strong>
+              <span>Безопасно для малышей, аллергиков и домашних питомцев сразу после высыхания.</span>
+            </div>
+            <div class="process-fact">
+              <strong>Цех + пункт приёма на Строителей, 9</strong>
+              <span>Ковры стираем и сушим в цеху, верхнюю одежду чистим бережно без сбивания пуха.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fabric-diagram gs-band" aria-label="Схема этапов экстракторной очистки ткани">
+          <svg viewBox="0 0 560 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="diagram-title">
+            <title id="diagram-title">Четыре этапа глубокой очистки обивки и ковров в Химчистке Пёрышко</title>
+            <rect x="0" y="0" width="560" height="360" rx="12" fill="#f6f5f0"/>
+            <text x="28" y="42" font-family="Alice, Georgia, serif" font-size="22" fill="#1c252c">Как уходит загрязнение из волокон</text>
+
+            <rect x="28" y="68" width="242" height="122" rx="10" fill="#ffffff" stroke="#d9e0e5"/>
+            <circle cx="56" cy="96" r="14" fill="#ebf0f4"/>
+            <text x="56" y="101" text-anchor="middle" font-family="Jost, sans-serif" font-size="13" font-weight="700" fill="#24557a">1</text>
+            <text x="80" y="100" font-family="Jost, sans-serif" font-size="15" font-weight="600" fill="#1c252c">Сухое обеспыливание</text>
+            <text x="44" y="130" font-family="Jost, sans-serif" font-size="13" fill="#59656f">Убираем пыль, песок и шерсть</text>
+            <text x="44" y="150" font-family="Jost, sans-serif" font-size="13" fill="#59656f">перед влажной обработкой.</text>
+
+            <rect x="290" y="68" width="242" height="122" rx="10" fill="#ffffff" stroke="#d9e0e5"/>
+            <circle cx="318" cy="96" r="14" fill="#ebf0f4"/>
+            <text x="318" y="101" text-anchor="middle" font-family="Jost, sans-serif" font-size="13" font-weight="700" fill="#24557a">2</text>
+            <text x="342" y="100" font-family="Jost, sans-serif" font-size="15" font-weight="600" fill="#1c252c">Локальное пятновыведение</text>
+            <text x="306" y="130" font-family="Jost, sans-serif" font-size="13" fill="#59656f">Точечная работа по следам кофе,</text>
+            <text x="306" y="150" font-family="Jost, sans-serif" font-size="13" fill="#59656f">жира, чернил и домашних меток.</text>
+
+            <rect x="28" y="208" width="242" height="122" rx="10" fill="#ffffff" stroke="#d9e0e5"/>
+            <circle cx="56" cy="236" r="14" fill="#ebf0f4"/>
+            <text x="56" y="241" text-anchor="middle" font-family="Jost, sans-serif" font-size="13" font-weight="700" fill="#24557a">3</text>
+            <text x="80" y="240" font-family="Jost, sans-serif" font-size="15" font-weight="600" fill="#1c252c">Экстракторная промывка</text>
+            <text x="44" y="270" font-family="Jost, sans-serif" font-size="13" fill="#59656f">Раствор вымывает грязь под</text>
+            <text x="44" y="290" font-family="Jost, sans-serif" font-size="13" fill="#59656f">контролируемым давлением.</text>
+
+            <rect x="290" y="208" width="242" height="122" rx="10" fill="#ffffff" stroke="#d9e0e5"/>
+            <circle cx="318" cy="236" r="14" fill="#e5efe9"/>
+            <text x="318" y="241" text-anchor="middle" font-family="Jost, sans-serif" font-size="13" font-weight="700" fill="#4e7a65">4</text>
+            <text x="342" y="240" font-family="Jost, sans-serif" font-size="15" font-weight="600" fill="#1c252c">Нейтрализация и отжим</text>
+            <text x="306" y="270" font-family="Jost, sans-serif" font-size="13" fill="#59656f">Кондиционер выравнивает pH,</text>
+            <text x="306" y="290" font-family="Jost, sans-serif" font-size="13" fill="#59656f">ткань сохнет мягкой и свежей.</text>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="prices-section" id="prices">
+      <div class="container">
+        <div class="prices-head gs-band">
+          <div>
+            <h2 class="alice-h2">Прейскурант услуг в BYN</h2>
+            <p class="hero-copy" style="margin-bottom: 0;">Для точной оценки сложных пятен отправьте фото в Telegram или Viber — ответим за 10 минут.</p>
+          </div>
+          <a class="btn-pill" href="viber://chat?number=%2B375299345700">Оценить по фото в Viber</a>
+        </div>
+
+        <div class="prices-columns gs-band" id="prices-columns"></div>
+      </div>
+    </section>
+
+    <section class="trust-section" id="reviews">
+      <div class="container">
+        <h2 class="alice-h2 gs-band">Отзывы жителей Борисова</h2>
+        <div class="reviews-row gs-band" id="reviews-row"></div>
+
+        <div class="faq-block gs-band">
+          <h3 class="alice-h2" style="font-size: 1.65rem;">Частые вопросы перед заказом</h3>
+          <div id="faq-block"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="container booking-grid">
+        <div class="gs-band">
+          <h2 class="alice-h2">Выезд по Борисову или приём на Строителей, 9</h2>
+          <p class="process-lead">
+            Оставьте заявку или напишите в мессенджер — согласуем удобное окно, приезд мастера или доставку ковра.
+          </p>
+          <div class="booking-facts">
+            <div><span>Пункт приёма:</span><strong>г. Борисов, ул. Строителей, 9, этаж 1</strong></div>
+            <div><span>Телефон:</span><a href="tel:+375299345700">+375 (29) 934-57-00</a></div>
+            <div><span>График работы:</span><strong>Пн–Сб 09:00–19:00</strong></div>
+            <div><span>На карте:</span><a href="https://yandex.by/maps/org/khimchistka_pyoryshko_borisov/85087315043/" target="_blank" rel="noopener noreferrer">Яндекс.Карты (4.9 ★) ↗</a></div>
+          </div>
+          <div class="booking-channels">
+            <a class="channel-chip" href="https://t.me/+375299345700" target="_blank" rel="noopener noreferrer">Telegram</a>
+            <a class="channel-chip" href="viber://chat?number=%2B375299345700">Viber</a>
+            <a class="channel-chip" href="tel:+375299345700">Позвонить</a>
+          </div>
+        </div>
+
+        <div class="form-box gs-band">
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input class="ws-input" id="lead-name" name="name" type="text" placeholder="Например, Наталья" required minlength="2" autocomplete="name" />
+            </div>
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон для связи (РБ) <span class="ws-required">*</span></label>
+              <input class="ws-input" id="lead-phone" name="phone" type="tel" inputmode="tel" data-phone-rb placeholder="+375 (29) 934-57-00" required autocomplete="tel" />
+            </div>
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Что нужно почистить</label>
+              <input class="ws-input" id="lead-service" name="service" type="text" placeholder="Например, угловой диван + ковёр 6 м²" />
+            </div>
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input class="ws-checkbox" id="lead-consent" name="consent" type="checkbox" value="1" required />
+                <span>
+                  Согласен на обработку персональных данных согласно
+                  <button type="button" class="ws-link-btn" data-open-privacy>Политике конфиденциальности</button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+            <button class="ws-submit-btn" type="submit">Заказать химчистку</button>
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <span>Демо-концепт сайта (не является публичной офертой)</span>
+      <span>Химчистка Пёрышко Борисов · ул. Строителей, 9, этаж 1 · +375 (29) 934-57-00</span>
+    </div>
+  </footer>
+
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>Разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных».</p>
+        <h3>1. Оператор</h3>
+        <p>Демо-концепт сайта «Химчистка Пёрышко Борисов» (ул. Строителей, 9, этаж 1). В боевой версии указываются реквизиты организации/ИП и УНП.</p>
+        <h3>2. Цель обработки</h3>
+        <p>Имя, номер телефона (+375) и сведения о заказе применяются только для расчёта стоимости и согласования выезда или приёма изделий.</p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="ws-mobile-bar" aria-label="Быстрая связь">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375299345700">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-tg" href="https://t.me/+375299345700" target="_blank" rel="noopener noreferrer">Telegram</a>
+    <a class="ws-mobile-action ws-mobile-viber" href="viber://chat?number=%2B375299345700">Viber</a>
+  </nav>
+
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
