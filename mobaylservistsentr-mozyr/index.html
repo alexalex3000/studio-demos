@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>«МобайлСервисЦентр» в Мозыре — ремонт телефонов, планшетов и ноутбуков</title>
+  <meta
+    name="description"
+    content="Сервисный центр «МобайлСервисЦентр» в Мозыре (бул. Дружбы, 14А): замена экранов и аккумуляторов, ремонт разъёмов питания, чистка после влаги. Калькулятор стоимости в BYN."
+  />
+  <meta property="og:title" content="«МобайлСервисЦентр» — ремонт техники в Мозыре" />
+  <meta
+    property="og:description"
+    content="Рассчитайте цену в BYN и срок ремонта смартфона, планшета или ноутбука онлайн. Мозырь, бул. Дружбы, 14А."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/workbench-hero.jpg" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Unbounded:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="МобайлСервисЦентр, Мозырь">
+        <span class="brand-mark" aria-hidden="true">МСЦ</span>
+        <span class="brand-text">
+          <span class="brand-title">МобайлСервисЦентр</span>
+          <span class="brand-sub">Мозырь · бул. Дружбы, 14А</span>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Навигация">
+        <a href="#calc">Калькулятор</a>
+        <a href="#pricelist">Прайс в BYN</a>
+        <a href="#diagnostics">Диагностика</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375297341446">+375 (29) 734-14-46</a>
+        <a class="btn btn-amber-sm" href="#lead-form-section">Сдать в ремонт</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Interactive Configurator First / Technical Workbench Hero -->
+    <section class="hero" id="calc">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="spec-line">
+            <span class="spec-kicker">Мозырь · бул. Дружбы, 14А · Пн–Сб 10:00–19:00</span>
+            <span class="spec-rule" aria-hidden="true"></span>
+          </div>
+
+          <h1 class="hero-title">
+            Точный ремонт телефонов, планшетов и ноутбуков с понятной сметой в BYN
+          </h1>
+
+          <p class="hero-lead">
+            Фиксируем стоимость работ до начала ремонта, сохраняем пользовательские данные при
+            модульной замене и выдаём гарантийный талон. Выберите устройство и поломку справа —
+            калькулятор покажет ориентировочный бюджет и время на верстаке.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tel:+375297341446">Позвонить мастеру: +375 (29) 734-14-46</a>
+            <a class="btn btn-secondary" href="#pricelist">Открыть полный прайс</a>
+          </div>
+
+          <dl class="hero-kpis">
+            <div class="hero-kpi">
+              <dt><span class="kpi-num">40 мин</span></dt>
+              <dd>Экспресс-замена батареи и разъёмов</dd>
+            </div>
+            <div class="hero-kpi">
+              <dt><span class="kpi-num">0 BYN</span></dt>
+              <dd>Первичная диагностика при ремонте</dd>
+            </div>
+            <div class="hero-kpi">
+              <dt><span class="kpi-num">12 мес</span></dt>
+              <dd>Гарантия сервиса на узлы и работу</dd>
+            </div>
+          </dl>
+
+          <figure class="workbench-preview">
+            <img
+              src="./assets/workbench-hero.jpg"
+              alt="Рабочий стол инженера в МобайлСервисЦентр в Мозыре"
+              width="1200"
+              height="900"
+              loading="eager"
+            />
+            <figcaption class="workbench-caption">
+              <span>ESD-зона и модульный ремонт на бул. Дружбы, 14А</span>
+              <span>Гарантия до 12 мес.</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <aside class="configurator-card" aria-labelledby="config-title">
+          <div class="config-head">
+            <span class="config-badge">Интерактивный подбор ремонта</span>
+            <h2 id="config-title">Расчёт стоимости и срока</h2>
+          </div>
+
+          <div class="config-group">
+            <p class="config-label">1. Тип устройства</p>
+            <div class="option-grid option-grid-3" role="radiogroup" aria-label="Тип устройства">
+              <button type="button" class="cfg-btn is-active" data-device="smartphone" aria-pressed="true">
+                Смартфон
+              </button>
+              <button type="button" class="cfg-btn" data-device="tablet" aria-pressed="false">
+                Планшет
+              </button>
+              <button type="button" class="cfg-btn" data-device="laptop" aria-pressed="false">
+                Ноутбук
+              </button>
+            </div>
+          </div>
+
+          <div class="config-group">
+            <p class="config-label">2. Характер неисправности</p>
+            <div class="option-grid option-grid-2" role="radiogroup" aria-label="Неисправность">
+              <button type="button" class="cfg-btn is-active" data-issue="screen" aria-pressed="true">
+                Замена экрана
+              </button>
+              <button type="button" class="cfg-btn" data-issue="battery" aria-pressed="false">
+                Аккумулятор
+              </button>
+              <button type="button" class="cfg-btn" data-issue="port" aria-pressed="false">
+                Разъём питания
+              </button>
+              <button type="button" class="cfg-btn" data-issue="water" aria-pressed="false">
+                Вода и диагностика
+              </button>
+            </div>
+          </div>
+
+          <div class="config-readout" aria-live="polite">
+            <div class="readout-row">
+              <div>
+                <span class="readout-key">Ориентировочная цена</span>
+                <strong class="readout-val readout-price" id="cfg-price">от 115 BYN</strong>
+              </div>
+              <div>
+                <span class="readout-key">Срок на верстаке</span>
+                <strong class="readout-val" id="cfg-time">1–2 часа</strong>
+              </div>
+            </div>
+            <p class="readout-note" id="cfg-note">
+              Подбор модуля под модель смартфона, перенос датчиков, проверка тачскрина и герметизации.
+            </p>
+          </div>
+
+          <div class="config-footer">
+            <button type="button" class="btn btn-amber btn-full" id="cfg-send-btn">
+              Отправить расчёт в заявку
+            </button>
+            <p class="config-disclaimer">
+              Точная цена зависит от модели устройства и класса запчасти и согласуется перед ремонтом.
+            </p>
+          </div>
+        </aside>
+      </div>
+
+      <div class="marquee-wrap" aria-hidden="true">
+        <div class="marquee-track">
+          <span>ЗАМЕНА ДИСПЛЕЕВ ОТ 115 BYN</span>
+          <span>◆</span>
+          <span>АККУМУЛЯТОРЫ ОТ 65 BYN</span>
+          <span>◆</span>
+          <span>РАЗЪЁМЫ USB-C / LIGHTNING</span>
+          <span>◆</span>
+          <span>ЧИСТКА НОУТБУКОВ И ТЕРМОПАСТА</span>
+          <span>◆</span>
+          <span>МОЗЫРЬ · БУЛ. ДРУЖБЫ, 14А</span>
+          <span>◆</span>
+          <span>ЗАМЕНА ДИСПЛЕЕВ ОТ 115 BYN</span>
+          <span>◆</span>
+          <span>АККУМУЛЯТОРЫ ОТ 65 BYN</span>
+          <span>◆</span>
+          <span>РАЗЪЁМЫ USB-C / LIGHTNING</span>
+          <span>◆</span>
+          <span>ЧИСТКА НОУТБУКОВ И ТЕРМОПАСТА</span>
+          <span>◆</span>
+          <span>МОЗЫРЬ · БУЛ. ДРУЖБЫ, 14А</span>
+          <span>◆</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Clean Technical Price Ledger -->
+    <section class="ledger-section" id="pricelist">
+      <div class="container">
+        <div class="section-head gs-reveal">
+          <div>
+            <p class="section-kicker">Прозрачный прейскурант</p>
+            <h2 class="section-title">Основные работы и цены в BYN</h2>
+          </div>
+          <p class="section-note">
+            Первичная диагностика при согласии на ремонт — бесплатно. Расчёт в белорусских рублях по
+            итогу проверки узлов.
+          </p>
+        </div>
+
+        <div class="ledger-grid">
+          <div class="ledger-block ledger-left">
+            <div class="ledger-block-head">
+              <h3>Смартфоны (Android / iPhone)</h3>
+              <span class="mono-tag">Экспресс-зона</span>
+            </div>
+            <ul class="ledger-rows">
+              <li>
+                <div class="ledger-name">
+                  <strong>Замена дисплейного модуля</strong>
+                  <span>Проверка матрицы, цветопередачи и датчика приближения</span>
+                </div>
+                <span class="ledger-time">1–2 ч</span>
+                <span class="ledger-price">от 115 BYN</span>
+                <button type="button" class="ledger-pick" data-pick-repair="Смартфон — замена дисплейного модуля (от 115 BYN)">Выбрать</button>
+              </li>
+              <li>
+                <div class="ledger-name">
+                  <strong>Замена аккумулятора</strong>
+                  <span>Калибровка питания и проверка контроллера заряда</span>
+                </div>
+                <span class="ledger-time">40–60 мин</span>
+                <span class="ledger-price">от 65 BYN</span>
+                <button type="button" class="ledger-pick" data-pick-repair="Смартфон — замена аккумулятора (от 65 BYN)">Выбрать</button>
+              </li>
+              <li>
+                <div class="ledger-name">
+                  <strong>Ремонт или замена разъёма USB-C / Lightning</strong>
+                  <span>Восстановление контактов цепи зарядки и синхронизации</span>
+                </div>
+                <span class="ledger-time">1–2 ч</span>
+                <span class="ledger-price">от 55 BYN</span>
+                <button type="button" class="ledger-pick" data-pick-repair="Смартфон — разъём питания (от 55 BYN)">Выбрать</button>
+              </li>
+              <li>
+                <div class="ledger-name">
+                  <strong>Чистка после попадания влаги и ультразвук</strong>
+                  <span>Срочная разборка, удаление окислов, тест токов потребления</span>
+                </div>
+                <span class="ledger-time">от 3 ч</span>
+                <span class="ledger-price">от 75 BYN</span>
+                <button type="button" class="ledger-pick" data-pick-repair="Смартфон — восстановление после влаги (от 75 BYN)">Выбрать</button>
+              </li>
+            </ul>
+          </div>
+
+          <div class="ledger-block ledger-right">
+            <div class="ledger-block-head">
+              <h3>Планшеты и ноутбуки</h3>
+              <span class="mono-tag">Системный ремонт</span>
+            </div>
+            <ul class="ledger-rows">
+              <li>
+                <div class="ledger-name">
+                  <strong>Замена экрана или тачскрина планшета</strong>
+                  <span>Аккуратная вклейка без засветов и пыли под стеклом</span>
+                </div>
+                <span class="ledger-time">1–2 дня</span>
+                <span class="ledger-price">от 160 BYN</span>
+                <button type="button" class="ledger-pick" data-pick-repair="Планшет — замена экрана/тачскрина (от 160 BYN)">Выбрать</button>
+              </li>
+              <li>
+                <div class="ledger-name">
+                  <strong>Замена матрицы или клавиатуры ноутбука</strong>
+                  <span>Подбор по парт-номеру шлейфа и разрешению</span>
+                </div>
+                <span class="ledger-time">1–2 дня</span>
+                <span class="ledger-price">от 190 BYN</span>
+                <button type="button" class="ledger-pick" data-pick-repair="Ноутбук — замена матрицы / клавиатуры (от 190 BYN)">Выбрать</button>
+              </li>
+              <li>
+                <div class="ledger-name">
+                  <strong>Чистка системы охлаждения + замена термопасты</strong>
+                  <span>Снижение нагрева под нагрузкой, замер температур до и после</span>
+                </div>
+                <span class="ledger-time">2–3 ч</span>
+                <span class="ledger-price">от 60 BYN</span>
+                <button type="button" class="ledger-pick" data-pick-repair="Ноутбук — чистка охлаждения и термопаста (от 60 BYN)">Выбрать</button>
+              </li>
+              <li>
+                <div class="ledger-name">
+                  <strong>Восстановление цепей питания и разъёма ноутбука</strong>
+                  <span>Пайка гнезда DC-in / Type-C, диагностика материнской платы</span>
+                </div>
+                <span class="ledger-time">1–2 дня</span>
+                <span class="ledger-price">от 85 BYN</span>
+                <button type="button" class="ledger-pick" data-pick-repair="Ноутбук — ремонт разъёма и цепей питания (от 85 BYN)">Выбрать</button>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diagnostics Workbench Split -->
+    <section class="diag-section" id="diagnostics">
+      <div class="container diag-grid">
+        <figure class="diag-media">
+          <img
+            src="./assets/laptop-diagnostics.jpg"
+            alt="Диагностика материнской платы ноутбука инженером сервисного центра"
+            width="1200"
+            height="900"
+            loading="lazy"
+          />
+          <figcaption class="diag-cap">
+            Диагностика материнских плат, цепей питания и шлейфов под оптическим контролем
+          </figcaption>
+        </figure>
+
+        <div class="diag-protocol">
+          <p class="section-kicker gs-reveal">Регламент приёмки</p>
+          <h2 class="section-title gs-reveal">Как проходит ремонт в «МобайлСервисЦентр»</h2>
+          <div class="process-line-track" id="process-track" aria-hidden="true">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+          <ol class="protocol-list">
+            <li>
+              <span class="proto-code">STEP / 01</span>
+              <div>
+                <h3>Осмотр и квитанция приёмки</h3>
+                <p>Фиксируем серийный номер, комплектацию и заявленную проблему на месте.</p>
+              </div>
+            </li>
+            <li>
+              <span class="proto-code">STEP / 02</span>
+              <div>
+                <h3>Диагностика и звонок с точной ценой в BYN</h3>
+                <p>Не меняем детали «вслепую»: согласуем бюджет и класс комплектующих до начала работ.</p>
+              </div>
+            </li>
+            <li>
+              <span class="proto-code">STEP / 03</span>
+              <div>
+                <h3>Ремонт и стендовое тестирование</h3>
+                <p>Проверяем зарядку, звук, связь, камеры и нагрев перед выдачей устройства клиенту.</p>
+              </div>
+            </li>
+            <li>
+              <span class="proto-code">STEP / 04</span>
+              <div>
+                <h3>Выдача с гарантией на работу и запчасть</h3>
+                <p>Получаете исправное устройство и гарантийные условия на выполненный узел.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews & FAQ -->
+    <section class="trust-section">
+      <div class="container trust-grid">
+        <div class="reviews-col">
+          <p class="section-kicker gs-reveal">Обратная связь клиентов из Мозыря</p>
+          <h2 class="section-title gs-reveal">Отзывы о сервисе</h2>
+
+          <div class="reviews-list">
+            <article class="review-card">
+              <p class="review-text">
+                «Разбил экран на телефоне утром перед работой. Заехал на Дружбы, 14А — модуль был
+                в наличии, за полтора часа всё аккуратно заменили, данные сохранились».
+              </p>
+              <footer class="review-meta">Дмитрий П. · Мозырь, замена дисплея</footer>
+            </article>
+            <article class="review-card">
+              <p class="review-text">
+                «Ноутбук перегревался и отключался. Сделали чистку, поменяли термопасту и проверили
+                разъём зарядки — шуметь перестал, цену сразу назвали по факту диагностики».
+              </p>
+              <footer class="review-meta">Ольга С. · Мозырь, обслуживание ноутбука</footer>
+            </article>
+            <article class="review-card">
+              <p class="review-text">
+                «Планшет ребёнка перестал заряжаться, думали менять батарею, но мастер после
+                проверки обошёлся ремонтом разъёма и чисткой контактов — сэкономили бюджет».
+              </p>
+              <footer class="review-meta">Андрей Л. · Мозырь, ремонт разъёма планшета</footer>
+            </article>
+          </div>
+        </div>
+
+        <div class="faq-col">
+          <p class="section-kicker gs-reveal">Ответы инженера</p>
+          <h2 class="section-title gs-reveal">Частые вопросы</h2>
+
+          <div class="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span>Сохраняются ли фото и данные при замене экрана или батареи?</span>
+                <span class="faq-icon" aria-hidden="true">−</span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Да. Модульный ремонт (дисплей, аккумулятор, разъём зарядки) не требует сброса
+                  памяти устройства. Тем не менее при тяжёлых залитиях или ремонте платы мы заранее
+                  предупреждаем о рисках.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Сколько стоит диагностика, если я откажусь от ремонта?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  При выполнении ремонта в нашем сервисе диагностика входит в работу. Если
+                  устройство забирается без ремонта после полной разборки и поиска неисправности,
+                  стоимость диагностики согласуется заранее (обычно от 20 BYN).
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Как быстро делают типовые ремонты?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  Замена аккумулятора или разъёма при наличии детали занимает от 40 минут до 2 часов.
+                  Сложный ремонт плат, восстановление после влаги или заказ редкой матрицы — от 1 до
+                  3 рабочих дней.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>Даёте ли гарантию на установленные детали?</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-answer" hidden>
+                <p>
+                  Да, предоставляется гарантия сервиса на выполненную работу и установленные
+                  комплектующие (при отсутствии новых механических повреждений и следов влаги).
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contacts & Lead Form -->
+    <section class="contact-section" id="contacts">
+      <div class="container contact-grid" id="lead-form-section">
+        <div class="contact-info gs-reveal">
+          <p class="section-kicker">Приёмная мастерской</p>
+          <h2 class="section-title">Уточнить наличие детали и записаться на ремонт</h2>
+          <p class="contact-lead">
+            Оставьте модель устройства и описание поломки — мастер проверит наличие комплектующих на
+            складе в Мозыре и сориентирует по точной цене в BYN.
+          </p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Адрес</dt>
+              <dd>г. Мозырь, бул. Дружбы, 14А</dd>
+            </div>
+            <div>
+              <dt>Телефон</dt>
+              <dd><a href="tel:+375297341446">+375 (29) 734-14-46</a></dd>
+            </div>
+            <div>
+              <dt>График работы</dt>
+              <dd>Пн–Сб: 10:00–19:00</dd>
+            </div>
+          </dl>
+
+          <a
+            class="btn btn-secondary"
+            href="https://yandex.by/maps/?text=%D0%9C%D0%BE%D0%B7%D1%8B%D1%80%D1%8C%2C%20%D0%B1%D1%83%D0%BB.%20%D0%94%D1%80%D1%83%D0%B6%D0%B1%D1%8B%2C%2014%D0%90"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Открыть адрес на карте
+          </a>
+        </div>
+
+        <div class="form-card">
+          <h3 class="form-card-title">Заявка на диагностику или ремонт</h3>
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-name"
+                name="name"
+                type="text"
+                placeholder="Например, Дмитрий"
+                required
+                minlength="2"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                data-phone-rb
+                placeholder="+375 (29) 734-14-46"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Модель устройства и поломка</label>
+              <input
+                class="ws-input"
+                id="lead-service"
+                name="service"
+                type="text"
+                placeholder="Например, Samsung A54 — замена дисплея"
+              />
+            </div>
+
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input
+                  class="ws-checkbox"
+                  id="lead-consent"
+                  name="consent"
+                  type="checkbox"
+                  value="1"
+                  required
+                />
+                <span>
+                  Даю согласие на обработку персональных данных в соответствии с
+                  <button type="button" class="ws-link-btn" data-open-privacy>
+                    Политикой конфиденциальности
+                  </button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+
+            <button class="ws-submit-btn" type="submit">Оставить заявку</button>
+
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-brand">«МобайлСервисЦентр» · г. Мозырь, бул. Дружбы, 14А</p>
+        <p class="footer-demo-note">Демо-концепт (не является публичной офертой). Ориентировочные цены в BYN уточняются при диагностике.</p>
+      </div>
+      <div class="footer-links">
+        <a href="tel:+375297341446">+375 (29) 734-14-46</a>
+        <button type="button" class="ws-link-btn" data-open-privacy>Политика конфиденциальности</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Фиксированная мобильная панель быстрого контакта (честные ссылки) -->
+  <nav class="ws-mobile-bar" aria-label="Быстрая связь">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375297341446">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-calc" href="#calc">Расчёт</a>
+    <a class="ws-mobile-action ws-mobile-book" href="#lead-form-section">Заявка</a>
+  </nav>
+
+  <!-- Модальное окно Политики конфиденциальности (Закон РБ № 99-З) -->
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных» и определяет порядок обработки данных пользователей сайта.
+        </p>
+
+        <h3>1. Оператор персональных данных</h3>
+        <p data-privacy-operator>
+          Демо-концепт сайта для «МобайлСервисЦентр», г. Мозырь, бул. Дружбы, 14А, тел. +375 (29) 734-14-46.
+          В рабочей версии здесь указываются полное наименование юрлица/ИП и УНП.
+        </p>
+
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, контактный номер телефона (+375) и сведения о модели устройства и поломке;</li>
+          <li>Цель обработки — консультация по ремонту, проверка наличия запчасти и расчёт стоимости в BYN.</li>
+        </ul>
+
+        <h3>3. Правовые основания и сроки хранения</h3>
+        <p>
+          Обработка осуществляется на основании добровольного согласия субъекта персональных данных (отметка
+          чекбокса под формой) и прекращается после достижения цели обработки либо по требованию пользователя.
+        </p>
+
+        <h3>4. Права субъекта персональных данных</h3>
+        <p>
+          Вы вправе в любой момент отозвать согласие, запросить информацию об обработке, потребовать уточнения
+          или удаления ваших данных по телефону сервисного центра.
+        </p>
+      </div>
+
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./site.config.js" defer></script>
+  <script src="./app.js" defer></script>
+</body>
+</html>
