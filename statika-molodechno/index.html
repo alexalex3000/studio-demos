@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Статика — фитнес-клуб в Молодечно | Йога, пилатес, функционал и растяжка</title>
+  <meta
+    name="description"
+    content="Фитнес-клуб «Статика» в Молодечно (ул. Тамары Дудко, 4, этаж 3): малые группы, йога, пилатес, силовой функционал и растяжка от 17 BYN. Онлайн-расчёт абонемента."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Статика — студия осознанного движения в Молодечно" />
+  <meta
+    property="og:description"
+    content="Калькулятор абонементов в BYN, расписание малых групп и запись на тренировку без очередей."
+  />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Onest:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Перейти к калькулятору абонемента</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Статика — на главную">
+        <span class="brand-icon" aria-hidden="true">
+          <svg width="34" height="34" viewBox="0 0 64 64" fill="none">
+            <rect width="64" height="64" rx="12" fill="#12161D"/>
+            <rect x="13" y="13" width="38" height="38" rx="6" stroke="#5B7F5E" stroke-width="2.6"/>
+            <path d="M22 39V25H31C35 25 37 27 37 30C37 33 35 35 31 35H22" stroke="#F3F4F6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="43" cy="40" r="4" fill="#D4892A"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>СТАТИКА</strong>
+          <span>Молодечно · Дудко, 4 (этаж 3)</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Навигация">
+        <a href="#calculator">Абонемент</a>
+        <a href="#schedule">Сетка групп</a>
+        <a href="#process">Подход</a>
+        <a href="#lead-form-section">Запись</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375292698290">+375 (29) 269-82-90</a>
+        <a class="btn btn-amber btn-sm magnetic-btn" href="#lead-form-section">Пробное · 17 BYN</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#calculator">Калькулятор абонемента</a>
+        <a href="#schedule">Расписание групп</a>
+        <a href="#process">Как проходят тренировки</a>
+        <a href="#lead-form-section">Контакты и запись</a>
+        <a href="tel:+375292698290" class="drawer-tel">+375 (29) 269-82-90</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- INTERACTIVE CONFIGURATOR FIRST HERO -->
+    <section class="hero-configurator" id="calculator">
+      <div class="container">
+        <div class="hero-meta-row">
+          <span class="mono-tag">МОЛОДЕЧНО · УЛ. ТАМАРЫ ДУДКО, 4, ЭТАЖ 3</span>
+          <span class="meta-rule" aria-hidden="true"></span>
+          <span class="mono-tag">МАЛЫЕ ГРУППЫ ДО 12 ЧЕЛ.</span>
+        </div>
+
+        <div class="hero-split">
+          <div class="hero-intro">
+            <h1 class="hero-title">
+              Сила, осанка и ровный ритм без суеты переполненных залов
+            </h1>
+            <p class="hero-lead">
+              Фитнес-клуб <strong>«Статика»</strong> в Молодечно — камерное пространство на 3-м
+              этаже с дневным светом, внимательным тренером и честной стоимостью занятий в BYN.
+              Соберите абонемент справа и сразу узнайте цену одного визита.
+            </p>
+
+            <div class="hero-cta">
+              <a class="btn btn-graphite magnetic-btn" href="#schedule">Смотреть расписание</a>
+              <a class="btn-mono-link" href="tel:+375292698290">+375 (29) 269-82-90</a>
+            </div>
+
+            <dl class="hero-kpis">
+              <div class="kpi-cell">
+                <dt>Размер группы</dt>
+                <dd class="kpi-num">10 чел</dd>
+              </div>
+              <div class="kpi-cell">
+                <dt>Длительность</dt>
+                <dd class="kpi-num">55 мин</dd>
+              </div>
+              <div class="kpi-cell">
+                <dt>Разовое от</dt>
+                <dd>17 BYN</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- LIVE MEMBERSHIP CONFIGURATOR RIGHT IN HERO -->
+          <div class="pass-builder spotlight-card" aria-live="polite">
+            <div class="builder-head">
+              <span class="mono-label">КОНФИГУРАТОР АБОНЕМЕНТА</span>
+              <span class="mono-schedule" id="calc-schedule-badge">Пн, Ср, Пт · 09:30 / 18:30</span>
+            </div>
+
+            <div class="builder-block">
+              <span class="block-label">1. Направление</span>
+              <div class="dir-grid" id="calc-directions"></div>
+            </div>
+
+            <div class="builder-block">
+              <span class="block-label">2. Период и формат</span>
+              <div class="period-grid" id="calc-periods"></div>
+            </div>
+
+            <div class="builder-summary">
+              <div class="price-pair">
+                <div>
+                  <span class="sum-cap">Итого за абонемент</span>
+                  <div class="sum-total" id="calc-total-price">112 BYN</div>
+                </div>
+                <div class="per-session-box">
+                  <span class="sum-cap">Цена 1 занятия</span>
+                  <div class="sum-per" id="calc-per-session">14 BYN</div>
+                </div>
+              </div>
+              <p class="builder-bonus" id="calc-bonus-text">Действует 35 дней, перенос за 6 часов</p>
+              <button type="button" class="btn btn-amber btn-full magnetic-btn" id="apply-pass-btn">
+                Забронировать этот тариф
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC STUDIO MARQUEE -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>ЙОГА И ПИЛАТЕС</span>
+        <span class="sep">/</span>
+        <span>СИЛОВОЙ ФУНКЦИОНАЛ</span>
+        <span class="sep">/</span>
+        <span>РАСТЯЖКА И МОБИЛЬНОСТЬ</span>
+        <span class="sep">/</span>
+        <span>БЕЗЛИМИТ ВСЕ ЗАЛЫ</span>
+        <span class="sep">/</span>
+        <span>МОЛОДЕЧНО · ДУДКО, 4</span>
+        <span class="sep">/</span>
+        <span>ЙОГА И ПИЛАТЕС</span>
+        <span class="sep">/</span>
+        <span>СИЛОВОЙ ФУНКЦИОНАЛ</span>
+        <span class="sep">/</span>
+        <span>РАСТЯЖКА И МОБИЛЬНОСТЬ</span>
+        <span class="sep">/</span>
+        <span>БЕЗЛИМИТ ВСЕ ЗАЛЫ</span>
+        <span class="sep">/</span>
+        <span>МОЛОДЕЧНО · ДУДКО, 4</span>
+        <span class="sep">/</span>
+      </div>
+    </div>
+
+    <!-- STUDIO MOVEMENT GRID & ARCHITECTURAL DIAGRAM -->
+    <section class="section schedule-sec" id="schedule">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="mono-kicker">СЕТКА ЗАНЯТИЙ И ПРОСТРАНСТВО</p>
+            <h2 class="section-title">Удобные слоты утром и после работы</h2>
+          </div>
+          <p class="section-note">
+            Продуманное зонирование на 3-м этаже: просторный зал мягких практик, функциональная
+            рама с гантелями и отдельный блок восстановления.
+          </p>
+        </div>
+
+        <div class="studio-grid-layout">
+          <div class="slots-table" id="schedule-slots"></div>
+
+          <!-- BESPOKE ARCHITECTURAL FLOORPLAN SVG -->
+          <figure class="studio-diagram spotlight-card">
+            <div class="diagram-box">
+              <svg viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Архитектурная схема залов фитнес-клуба Статика">
+                <rect width="420" height="420" rx="14" fill="#12161D"/>
+                <!-- Subtle grid -->
+                <path d="M60 0V420M120 0V420M180 0V420M240 0V420M300 0V420M360 0V420" stroke="#F3F4F6" stroke-opacity="0.06"/>
+                <path d="M0 60H420M0 120H420M0 180H420M0 240H420M0 300H420M0 360H420" stroke="#F3F4F6" stroke-opacity="0.06"/>
+                <!-- Zone A: Yoga & Pilates -->
+                <rect x="28" y="34" width="214" height="196" rx="8" stroke="#5B7F5E" stroke-width="2" fill="#5B7F5E" fill-opacity="0.14"/>
+                <text x="44" y="64" fill="#F3F4F6" font-family="IBM Plex Mono, monospace" font-size="12">ЗАЛ A · ЙОГА / ПИЛАТЕС</text>
+                <!-- Mats -->
+                <rect x="46" y="88" width="44" height="96" rx="4" stroke="#F3F4F6" stroke-opacity="0.5"/>
+                <rect x="108" y="88" width="44" height="96" rx="4" stroke="#F3F4F6" stroke-opacity="0.5"/>
+                <rect x="170" y="88" width="44" height="96" rx="4" stroke="#F3F4F6" stroke-opacity="0.5"/>
+                <!-- Zone B: Functional -->
+                <rect x="258" y="34" width="134" height="270" rx="8" stroke="#D4892A" stroke-width="2" fill="#D4892A" fill-opacity="0.1"/>
+                <text x="274" y="64" fill="#D4892A" font-family="IBM Plex Mono, monospace" font-size="12">ЗАЛ B · СИЛА</text>
+                <circle cx="300" cy="126" r="14" stroke="#F3F4F6" stroke-width="2"/>
+                <circle cx="348" cy="126" r="14" stroke="#F3F4F6" stroke-width="2"/>
+                <rect x="284" y="180" width="82" height="26" rx="4" stroke="#F3F4F6" stroke-opacity="0.55"/>
+                <circle cx="325" cy="252" r="22" stroke="#D4892A" stroke-dasharray="4 4" stroke-width="2"/>
+                <!-- Zone C: Stretching & Mobility -->
+                <rect x="28" y="248" width="214" height="136" rx="8" stroke="#F3F4F6" stroke-opacity="0.35" fill="#F3F4F6" fill-opacity="0.04"/>
+                <text x="44" y="280" fill="#F3F4F6" font-family="IBM Plex Mono, monospace" font-size="12">ЗОНА C · РАСТЯЖКА И МФР</text>
+                <line x1="48" y1="316" x2="216" y2="316" stroke="#5B7F5E" stroke-width="4" stroke-linecap="round"/>
+                <line x1="48" y1="342" x2="178" y2="342" stroke="#D4892A" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <figcaption class="diagram-caption">
+              <span>ул. Тамары Дудко, 4 · 3 этаж</span>
+              <strong>3 раздельные тренировочные зоны</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS & FAQ -->
+    <section class="section process-sec" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="mono-kicker">СИСТЕМА ТРЕНИРОВОК</p>
+            <h2 class="section-title">Как вы втягиваетесь в режим без травм</h2>
+          </div>
+        </div>
+
+        <div class="process-track" id="process-track">
+          <div class="process-line-bg" aria-hidden="true">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+          <article class="process-step">
+            <span class="step-num">01</span>
+            <h3>Пробный визит</h3>
+            <p>Оцениваем подвижность суставов, уровень выносливости и подбираем группу под ваш темп.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-num">02</span>
+            <h3>Контроль техники</h3>
+            <p>В группе до 10–12 человек тренер корректирует положение спины и дыхание на каждом подходе.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-num">03</span>
+            <h3>Гибкий абонемент</h3>
+            <p>Не сгорают пропущенные занятия при предупреждении за 6 часов, есть заморозка в безлимитах.</p>
+          </article>
+        </div>
+
+        <div class="faq-block">
+          <h3 class="faq-title">Ответы на частые вопросы</h3>
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & LEAD FORM -->
+    <section class="section contact-sec" id="lead-form-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="mono-kicker">МОЛОДЕЧНО · ЗАПИСЬ</p>
+          <h2 class="section-title">Забронируйте место в группе</h2>
+          <p class="contact-desc">
+            Оставьте контактный номер — администратор клуба «Статика» подтвердит свободное место на
+            ближайшую тренировку и подскажет, как удобнее подняться на 3-й этаж.
+          </p>
+
+          <dl class="contact-dl">
+            <div>
+              <dt>Адрес</dt>
+              <dd>г. Молодечно, ул. Тамары Дудко, 4, этаж 3</dd>
+            </div>
+            <div>
+              <dt>Телефон</dt>
+              <dd><a href="tel:+375292698290">+375 (29) 269-82-90</a></dd>
+            </div>
+            <div>
+              <dt>График клуба</dt>
+              <dd>Пн–Пт 08:00–22:00 · Сб–Вс 09:00–20:00</dd>
+            </div>
+            <div>
+              <dt>Маршрут</dt>
+              <dd>
+                <a
+                  class="map-link"
+                  href="https://yandex.by/maps/?text=%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D0%B5%D1%87%D0%BD%D0%BE%2C%20%D1%83%D0%BB.%20%D0%A2%D0%B0%D0%BC%D0%B0%D1%80%D1%8B%20%D0%94%D1%83%D0%B4%D0%BA%D0%BE%204"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Построить маршрут на Яндекс.Картах →
+                </a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="contact-form-card spotlight-card">
+          <h3 class="form-title">Запись на занятие</h3>
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-name"
+                name="name"
+                type="text"
+                placeholder="Например, Анна"
+                required
+                minlength="2"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                data-phone-rb
+                placeholder="+375 (29) 269-82-90"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Выбранный абонемент</label>
+              <input
+                class="ws-input"
+                id="lead-service"
+                name="service"
+                type="text"
+                placeholder="Йога и пилатес · 8 занятий (112 BYN)"
+              />
+            </div>
+
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input
+                  class="ws-checkbox"
+                  id="lead-consent"
+                  name="consent"
+                  type="checkbox"
+                  value="1"
+                  required
+                />
+                <span>
+                  Даю согласие на обработку персональных данных в соответствии с
+                  <button type="button" class="ws-link-btn" data-open-privacy>
+                    Политикой конфиденциальности
+                  </button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+
+            <button class="ws-submit-btn magnetic-btn" type="submit">Записаться в клуб</button>
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Фитнес-клуб «Статика»</strong> · г. Молодечно, ул. Тамары Дудко, 4, этаж 3 ·
+        <a href="tel:+375292698290">+375 (29) 269-82-90</a>
+      </div>
+      <div class="footer-legal">
+        <span>Демо-концепт (не является публичной офертой)</span>
+        <button type="button" class="ws-link-btn" data-open-privacy>Политика конфиденциальности</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE QUICK BAR -->
+  <nav class="ws-mobile-bar" aria-label="Быстрые действия">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375292698290">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-calc" href="#calculator">Тарифы</a>
+    <a class="ws-mobile-action ws-mobile-lead" href="#lead-form-section">Запись</a>
+  </nav>
+
+  <!-- PRIVACY MODAL (Закон РБ № 99-З) -->
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных».
+        </p>
+        <h3>1. Оператор персональных данных</h3>
+        <p>
+          Демо-концепт для фитнес-клуба «Статика» (г. Молодечно, ул. Тамары Дудко, 4, этаж 3, тел. +375 (29) 269-82-90).
+          В рабочей версии здесь указываются полное наименование организации/ИП и УНП.
+        </p>
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, телефон (+375) и выбранный абонемент;</li>
+          <li>Цель — запись в тренировочную группу и консультация по расписанию.</li>
+        </ul>
+        <h3>3. Права субъекта данных</h3>
+        <p>
+          Вы можете отозвать согласие или запросить удаление данных по контактному телефону клуба.
+        </p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
