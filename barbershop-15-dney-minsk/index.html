@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>15 Дней — Барбершоп в Минске (пр. Рокоссовского, 150Б)</title>
+  <meta name="description" content="Барбершоп «15 Дней» в Серебрянке (пр. Рокоссовского, 150Б, рядом с к/т Салют). Мужская стрижка от 45 BYN, комплекс Стрижка + Борода 80 BYN, оформление бороды 35 BYN. Работаем ежедневно 10:00–22:00." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">15</span>
+        <span class="brand-text">
+          <strong>15 Дней</strong>
+          <small>Барбершоп • Серебрянка</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#services">Прайс</a>
+        <a href="#craft">Атмосфера</a>
+        <a href="#process">Запись</a>
+        <a href="#builder">Калькулятор</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:+375259133388" class="phone-link">+375 (25) 913-33-88</a>
+        <a href="#builder" class="btn btn-primary btn-sm magnetic">Записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow hero-stagger">Минск • пр. Рокоссовского, 150Б • Серебрянка</span>
+          <h1 class="hero-stagger">Точная стрижка и бритьё <span class="accent">каждые 15 дней</span></h1>
+          <p class="hero-lead hero-stagger">
+            Классические и современные мужские стрижки, моделирование бороды опасной бритвой, камуфляж седины и детские стрижки до 12 лет. Работаем ежедневно до 22:00 у кинотеатра «Салют».
+          </p>
+          <div class="hero-cta hero-stagger">
+            <a href="#builder" class="btn btn-primary magnetic">Рассчитать визит в BYN</a>
+            <a href="tel:+375259133388" class="btn btn-secondary magnetic">Позвонить барберу</a>
+          </div>
+          <div class="hero-rule"></div>
+          <div class="hero-stats">
+            <div class="hero-stat hero-stagger">
+              <strong><span class="counter" data-target="45">45</span> BYN</strong>
+              <span>Мужская стрижка + укладка</span>
+            </div>
+            <div class="hero-stat hero-stagger">
+              <strong><span class="counter" data-target="80">80</span> BYN</strong>
+              <span>Комплекс Стрижка + Борода</span>
+            </div>
+            <div class="hero-stat hero-stagger">
+              <strong>10:00–22:00</strong>
+              <span>Ежедневно без выходных</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="reveal-frame hero-photo-frame hero-reveal">
+            <img src="./assets/hero-barber.jpg" alt="Мастер барбершопа 15 Дней делает мужскую стрижку" class="hero-img-zoom" />
+          </div>
+          <div class="hero-float-card hero-parallax-card">
+            <strong>Ориентир — к/т «Салют»</strong>
+            <span>пр. Рокоссовского, 150Б, 1 этаж — можно зайти вечером после работы</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="marquee-group">
+          <span>Мужская стрижка 45 BYN</span><span>•</span>
+          <span>Стрижка + Борода 80 BYN</span><span>•</span>
+          <span>Коррекция бороды 35 BYN</span><span>•</span>
+          <span>Камуфляж 40 BYN</span><span>•</span>
+          <span>Рокоссовского 150Б • до 22:00</span><span>•</span>
+        </div>
+        <div class="marquee-group">
+          <span>Мужская стрижка 45 BYN</span><span>•</span>
+          <span>Стрижка + Борода 80 BYN</span><span>•</span>
+          <span>Коррекция бороды 35 BYN</span><span>•</span>
+          <span>Камуфляж 40 BYN</span><span>•</span>
+          <span>Рокоссовского 150Б • до 22:00</span><span>•</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Прайс-лист</span>
+            <h2>Услуги барбершопа «15 Дней»</h2>
+          </div>
+          <p class="section-subtitle">Фиксированные цены в BYN — выберите услугу, чтобы сразу собрать запись в калькуляторе.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card spotlight-card stagger-card">
+            <div>
+              <span class="service-tag">База</span>
+              <h3>Мужская стрижка</h3>
+              <p>Мытьё головы, точная стрижка ножницами и машинкой, окантовка и укладка профессиональными средствами.</p>
+            </div>
+            <div class="service-meta">
+              <span class="service-price">от <span class="counter" data-target="45">45</span> BYN</span>
+              <button type="button" class="btn btn-secondary btn-sm pick-service" data-svc="cut">Выбрать</button>
+            </div>
+          </article>
+
+          <article class="service-card spotlight-card stagger-card">
+            <div>
+              <span class="service-tag">Комбо-хит</span>
+              <h3>Стрижка + Борода</h3>
+              <p>Полный комплекс ухода: стрижка головы, оформление бороды опасной бритвой и машинкой, премиум-косметика.</p>
+            </div>
+            <div class="service-meta">
+              <span class="service-price"><span class="counter" data-target="80">80</span> BYN</span>
+              <button type="button" class="btn btn-secondary btn-sm pick-service" data-svc="combo">Выбрать</button>
+            </div>
+          </article>
+
+          <article class="service-card spotlight-card stagger-card">
+            <div>
+              <span class="service-tag">Уход за бородой</span>
+              <h3>Коррекция бороды и усов</h3>
+              <p>Чёткие контуры, сведение с висками, распаривание горячим полотенцем и уход маслом после бритья.</p>
+            </div>
+            <div class="service-meta">
+              <span class="service-price"><span class="counter" data-target="35">35</span> BYN</span>
+              <button type="button" class="btn btn-secondary btn-sm pick-service" data-svc="beard">Выбрать</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="craft" class="section section-alt">
+      <div class="container craft-grid">
+        <div class="craft-photos">
+          <div class="reveal-frame craft-photo scrub-reveal">
+            <img src="./assets/detail-tools.jpg" alt="Инструменты барбера и горячее полотенце в 15 Дней" class="scrub-parallax" />
+          </div>
+          <div class="reveal-frame craft-photo offset scrub-reveal">
+            <img src="./assets/hero-barber.jpg" alt="Работа барбера в Серебрянке" class="scrub-parallax" />
+          </div>
+        </div>
+
+        <div>
+          <div class="section-title-wrap">
+            <span class="eyebrow">Мужской сервис</span>
+            <h2>Почему возвращаются каждые две недели</h2>
+          </div>
+          <ul class="craft-list">
+            <li class="stagger-item spotlight-card">
+              <span class="craft-num">01</span>
+              <div>
+                <strong>Открыты до 22:00 каждый день</strong>
+                <span>Удобно заехать на стрижку или коррекцию бороды поздно вечером без спешки и выходных.</span>
+              </div>
+            </li>
+            <li class="stagger-item spotlight-card">
+              <span class="craft-num">02</span>
+              <div>
+                <strong>Камуфляж бороды и детские стрижки</strong>
+                <span>Естественное тонирование седины за 40 BYN, детская стрижка до 12 лет за 35 BYN и удаление воском (10 BYN).</span>
+              </div>
+            </li>
+            <li class="stagger-item spotlight-card">
+              <span class="craft-num">03</span>
+              <div>
+                <strong>Форма, которая держится между визитами</strong>
+                <span>Подбираем геометрию стрижки под рост волос и подсказываем, как быстро укладывать её дома за 2 минуты.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Как проходит визит</span>
+            <h2>Чётко по времени и без лишней суеты</h2>
+          </div>
+          <p class="section-subtitle">40–75 минут в кресле — и вы выходите с ровным фейдом и ухоженной бородой.</p>
+        </div>
+
+        <div class="process-wrap">
+          <div class="process-line-track" aria-hidden="true">
+            <div class="process-line-fill" id="processLineFill"></div>
+          </div>
+          <div class="process-grid">
+            <article class="process-step stagger-card spotlight-card"><span class="step-idx">01</span><h3>Выбор услуги</h3><p>Отмечаете стрижку, бороду или камуфляж в калькуляторе ниже.</p></article>
+            <article class="process-step stagger-card spotlight-card"><span class="step-idx">02</span><h3>Подтверждение</h3><p>Администратор созванивается с вами и закрепляет нужное время у мастера.</p></article>
+            <article class="process-step stagger-card spotlight-card"><span class="step-idx">03</span><h3>Консультация</h3><p>Вместе с барбером согласовываете длину, переход и оформление бороды.</p></article>
+            <article class="process-step stagger-card spotlight-card"><span class="step-idx">04</span><h3>Готовый образ</h3><p>Мытьё головы, стайлинг, рекомендации по укладке и уверенный вид.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="builder" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Калькулятор записи</span>
+            <h2>Собрать визит в «15 Дней»</h2>
+          </div>
+          <p class="section-subtitle">Выберите основную услугу и доп. уход — перезвоним и запишем к свободному барберу.</p>
+        </div>
+
+        <div class="builder-grid">
+          <form class="builder-card" id="orderForm" novalidate>
+            <div class="form-field stagger-form">
+              <span class="field-label">1. Основная услуга</span>
+              <div class="chip-group" id="svcChips">
+                <button type="button" class="chip active" data-svc="cut">Мужская стрижка (45 BYN)</button>
+                <button type="button" class="chip" data-svc="combo">Стрижка + Борода (80 BYN)</button>
+                <button type="button" class="chip" data-svc="beard">Коррекция бороды (35 BYN)</button>
+                <button type="button" class="chip" data-svc="kids">Детская до 12 лет (35 BYN)</button>
+                <button type="button" class="chip" data-svc="buzz">Наголо (35 BYN)</button>
+              </div>
+            </div>
+
+            <div class="form-field stagger-form">
+              <span class="field-label">2. Дополнительно</span>
+              <div class="chip-group">
+                <label class="chip" style="display:inline-flex;align-items:center;gap:8px;">
+                  <input type="checkbox" id="addCamo" style="accent-color:#141517;" />
+                  <span>Камуфляж бороды (+40 BYN)</span>
+                </label>
+                <label class="chip" style="display:inline-flex;align-items:center;gap:8px;">
+                  <input type="checkbox" id="addWax" style="accent-color:#141517;" />
+                  <span>Коррекция воском (+10 BYN)</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-2col form-field stagger-form">
+              <div>
+                <label class="field-label" for="clientName">Ваше имя</label>
+                <input class="input" type="text" id="clientName" placeholder="Например, Дмитрий" required />
+              </div>
+              <div>
+                <label class="field-label" for="clientPhone">Телефон (+375)</label>
+                <input class="input" type="tel" id="clientPhone" placeholder="+375 (25) ___-__-__" autocomplete="tel" required />
+              </div>
+            </div>
+
+            <div class="consent-row stagger-form">
+              <input type="checkbox" id="consentCheck" checked />
+              <label for="consentCheck">
+                Согласен на обработку персональных данных согласно
+                <button type="button" class="consent-link" id="openPrivacyBtn">Политике конфиденциальности (Закон РБ № 99-З)</button>.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary magnetic stagger-form" style="width: 100%;">Забронировать время</button>
+            <div class="order-feedback" id="orderFeedback" role="status"></div>
+          </form>
+
+          <aside class="summary-panel desktop-counter-scrub" aria-label="Расчёт визита">
+            <h3>Итог визита</h3>
+            <ul class="summary-rows">
+              <li><span>Услуга</span><strong id="sumSvc">Мужская стрижка</strong></li>
+              <li><span>Дополнительно</span><strong id="sumExtra">Без доп. опций</strong></li>
+              <li><span>Время в кресле</span><strong id="sumTime">~45 мин</strong></li>
+              <li><span>Адрес</span><strong>Рокоссовского, 150Б</strong></li>
+            </ul>
+            <div class="summary-price-box">
+              <span>К оплате</span>
+              <strong><span id="sumTotal">45</span> BYN</strong>
+            </div>
+            <p class="summary-hint">Принимаем гостей ежедневно с 10:00 до 22:00 по предварительной записи или при наличии свободного мастера.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">FAQ</span>
+            <h2>Частые вопросы</h2>
+          </div>
+          <p class="section-subtitle">О записи, парковке и услугах барбершопа в Серебрянке.</p>
+        </div>
+        <div class="faq-list" id="faqList">
+          <article class="faq-item stagger-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Что входит в мужскую стрижку за 45 BYN?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body"><div class="faq-body-inner"><p>Консультация, мытьё головы до и после стрижки, сама стрижка ножницами и машинкой, окантовка и укладка профессиональным стайлингом.</p></div></div>
+          </article>
+          <article class="faq-item stagger-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>До скольки вы работаете в будни и выходные?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body"><div class="faq-body-inner"><p>Мы открыты ежедневно с 10:00 до 22:00 (ул. Рокоссовского, 150Б, ориентир — к/т «Салют»).</p></div></div>
+          </article>
+          <article class="faq-item stagger-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Стрижёте ли детей?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body"><div class="faq-body-inner"><p>Да, делаем аккуратные детские стрижки для ребят до 12 лет — стоимость 35 BYN.</p></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Контакты</span>
+            <h2>Серебрянка • пр. Рокоссовского, 150Б</h2>
+          </div>
+          <p class="section-subtitle">1-й этаж, ориентир — кинотеатр «Салют», ежедневно с 10:00 до 22:00.</p>
+        </div>
+        <div class="contacts-grid">
+          <div class="contact-card spotlight-card">
+            <div class="contact-row"><small>Адрес</small><strong>г. Минск, пр. Рокоссовского, 150Б (1 этаж)</strong></div>
+            <div class="contact-row"><small>Телефон для записи</small><strong><a href="tel:+375259133388">+375 (25) 913-33-88</a></strong></div>
+            <div class="contact-row"><small>Время работы</small><strong>Ежедневно с 10:00 до 22:00</strong></div>
+          </div>
+          <div class="map-card">
+            <div>
+              <span class="eyebrow">Быстрая связь</span>
+              <h3>Запишитесь на сегодня или на вечер</h3>
+              <p>Напишите в Telegram или Viber — подскажем свободные окна на ближайшие дни.</p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <a class="btn btn-primary magnetic" href="https://t.me/+375259133388" target="_blank" rel="noopener">Telegram</a>
+              <a class="btn btn-secondary magnetic" href="viber://chat?number=%2B375259133388">Viber</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© Барбершоп «15 Дней» • г. Минск, пр. Рокоссовского, 150Б • +375 (25) 913-33-88</span>
+      <button type="button" class="consent-link" id="footerPrivacyBtn">Политика конфиденциальности (Закон РБ № 99-З)</button>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Быстрая связь">
+    <a href="tel:+375259133388" class="call-btn">Позвонить</a>
+    <a href="https://t.me/+375259133388" target="_blank" rel="noopener">Telegram</a>
+    <a href="viber://chat?number=%2B375259133388">Viber</a>
+  </div>
+
+  <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="privacyTitle">Политика конфиденциальности</h3>
+        <button type="button" class="modal-close" id="closePrivacyBtn" aria-label="Закрыть">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>Настоящая Политика обработки персональных данных составлена в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных».</p>
+        <p><strong>1. Собираемые данные:</strong> имя клиента и номер телефона для записи в барбершоп.</p>
+        <p><strong>2. Цель:</strong> подбор свободного барбера и подтверждение времени визита.</p>
+        <p><strong>3. Контакты:</strong> г. Минск, пр. Рокоссовского, 150Б, тел. +375 (25) 913-33-88.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
