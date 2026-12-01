@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кухни на заказ в Вилейке — «Мебель на заказ» | Расчёт в BYN и замер</title>
+  <meta
+    name="description"
+    content="Изготовление кухонь на заказ в Вилейке (ул. Незалежности, 2Б). Прямые, угловые и П-образные кухни из ЛДСП Egger, крашеного МДФ и пластика AGT. Калькулятор сметы в BYN."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Мебель на заказ — Ателье кухонь в Вилейке" />
+  <meta
+    property="og:description"
+    content="Прозрачный расчёт стоимости кухни в BYN по длине и материалу фасадов, бесплатный замер в Вилейке и запись по телефону +375 (29) 127-02-90."
+  />
+  <meta property="og:image" content="./assets/hero-kitchen.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oranienbaum&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Мебель на заказ — Вилейка">
+        <span class="brand-monogram" aria-hidden="true">МЗ</span>
+        <span class="brand-stack">
+          <span class="brand-name">Мебель на заказ</span>
+          <span class="brand-sub">КУХОННОЕ АТЕЛЬЕ · ВИЛЕЙКА</span>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <span class="header-addr">ул. Незалежности, 2Б</span>
+        <a class="header-phone" href="tel:+375291270290">+375 (29) 127-02-90</a>
+        <a class="btn btn-olive btn-sm" href="#lead-form-section">Вызвать замерщика</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#overview" class="drawer-link">01 · Ателье в Вилейке</a>
+        <a href="#calc" class="drawer-link">02 · Расчёт кухни в BYN</a>
+        <a href="#materials" class="drawer-link">03 · Материалы и фурнитура</a>
+        <a href="#process" class="drawer-link">04 · Этапы создания</a>
+        <a href="#lead-form-section" class="drawer-link">05 · Замер и контакты</a>
+        <a href="tel:+375291270290" class="btn btn-olive drawer-cta">Позвонить +375 (29) 127-02-90</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container split-layout">
+      <!-- LEFT STICKY ARCHITECTURAL RAIL -->
+      <aside class="sticky-rail" aria-label="Навигация по проекту и контакты">
+        <div class="rail-card">
+          <span class="rail-tag">ВИЛЕЙКА · НЕЗАЛЕЖНОСТИ, 2Б</span>
+          <p class="rail-intro">
+            Проектируем и изготавливаем кухни по точным замерам помещения — без типовых зазоров и скрытых наценок.
+          </p>
+
+          <nav class="rail-nav" id="rail-nav" aria-label="Разделы страницы">
+            <a href="#overview" class="rail-link is-active" data-section="overview">
+              <span>01</span>
+              <span>Архитектура кухни</span>
+            </a>
+            <a href="#calc" class="rail-link" data-section="calc">
+              <span>02</span>
+              <span>Смета в BYN</span>
+            </a>
+            <a href="#materials" class="rail-link" data-section="materials">
+              <span>03</span>
+              <span>Фасады и фурнитура</span>
+            </a>
+            <a href="#process" class="rail-link" data-section="process">
+              <span>04</span>
+              <span>Этапы замера и монтажа</span>
+            </a>
+            <a href="#lead-form-section" class="rail-link" data-section="lead-form-section">
+              <span>05</span>
+              <span>Заявка и контакты</span>
+            </a>
+          </nav>
+
+          <div class="rail-contact-box">
+            <span class="rail-contact-label">Прямая связь с мастером</span>
+            <a class="rail-phone" href="tel:+375291270290">+375 (29) 127-02-90</a>
+            <span class="rail-hours">Пн–Пт: 09:00–19:00 · Сб: 10:00–16:00</span>
+            <a class="btn btn-olive btn-glide rail-cta" href="#calc">Рассчитать проект</a>
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT SCROLLING ATELIER FLOW -->
+      <div class="atelier-flow">
+        <!-- HERO OVERVIEW -->
+        <section class="atelier-section hero-section" id="overview">
+          <div class="hero-top-meta">
+            <span>АТЕЛЬЕ КУХОННОЙ МЕБЕЛИ · ВИЛЕЙКА</span>
+            <span class="meta-line" aria-hidden="true"></span>
+            <span>EGGER · КРАШЕНЫЙ МДФ · AGT</span>
+          </div>
+
+          <h1 class="hero-title">
+            Кухни на заказ в <em>Вилейке</em>, выверенные до миллиметра под ваш дом
+          </h1>
+
+          <p class="hero-subtitle">
+            От компактной линейной кухни до просторной П-образной компоновки: привозим живые образцы материалов на замер, составляем понятную смету в BYN и собираем мебель под ключ.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-olive btn-glide" href="#calc">
+              <span>Рассчитать стоимость в BYN</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <a class="btn btn-outline-oak" href="#lead-form-section">Записаться на замер</a>
+          </div>
+
+          <div class="hero-frame spotlight-card">
+            <img
+              src="./assets/hero-kitchen.jpg"
+              alt="Кухня на заказ в современном интерьере: матовые оливковые фасады и тёплый дымчатый дуб"
+              width="900"
+              height="1120"
+              loading="eager"
+            />
+            <div class="hero-frame-caption">
+              <span>ИНДИВИДУАЛЬНЫЙ РАСКРОЙ И МОНТАЖ</span>
+              <span>УЛ. НЕЗАЛЕЖНОСТИ, 2Б</span>
+            </div>
+          </div>
+
+          <div class="hero-kpis">
+            <div class="kpi-item">
+              <strong class="kpi-num">14–25 дней</strong>
+              <span>срок изготовления по договору</span>
+            </div>
+            <div class="kpi-item">
+              <strong class="kpi-num">0 BYN</strong>
+              <span>выезд замерщика по Вилейке</span>
+            </div>
+            <div class="kpi-item">
+              <strong class="kpi-num">1 мм</strong>
+              <span>точность подгонки по лазеру</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- KINETIC MARQUEE -->
+        <div class="atelier-marquee" aria-hidden="true">
+          <div class="marquee-track">
+            <span>ВИЛЕЙКА · УЛ. НЕЗАЛЕЖНОСТИ, 2Б</span>
+            <span>◆</span>
+            <span>ПРЯМЫЕ · УГЛОВЫЕ · П-ОБРАЗНЫЕ КУХНИ</span>
+            <span>◆</span>
+            <span>ЛДСП EGGER · КРАШЕНЫЙ МДФ · ПЛАСТИК AGT</span>
+            <span>◆</span>
+            <span>ЧЕСТНАЯ СМЕТА В BYN</span>
+            <span>◆</span>
+            <span>ВИЛЕЙКА · УЛ. НЕЗАЛЕЖНОСТИ, 2Б</span>
+            <span>◆</span>
+            <span>ПРЯМЫЕ · УГЛОВЫЕ · П-ОБРАЗНЫЕ КУХНИ</span>
+            <span>◆</span>
+            <span>ЛДСП EGGER · КРАШЕНЫЙ МДФ · ПЛАСТИК AGT</span>
+            <span>◆</span>
+            <span>ЧЕСТНАЯ СМЕТА В BYN</span>
+            <span>◆</span>
+          </div>
+        </div>
+
+        <!-- LIVE KITCHEN PROJECT ESTIMATOR -->
+        <section class="atelier-section section" id="calc">
+          <div class="section-head">
+            <span class="eyebrow">02 / ОНЛАЙН-РАСЧЁТ В BYN</span>
+            <h2 class="section-title">Оцените ориентировочный бюджет вашей кухни</h2>
+            <p class="section-lead">
+              Выберите геометрию, длину рабочей линии и тип фасадов — калькулятор сразу покажет ориентир стоимости в белорусских рублях и передаст параметры на замер.
+            </p>
+          </div>
+
+          <div class="estimator-grid">
+            <div class="estimator-controls">
+              <div class="est-block">
+                <span class="est-label">1. Планировка кухни</span>
+                <div class="est-choice-grid" id="est-layouts"></div>
+              </div>
+
+              <div class="est-block">
+                <div class="est-range-head">
+                  <span class="est-label">2. Общая длина гарнитура</span>
+                  <strong class="est-length-val" id="est-length-val">3.2 пог. м</strong>
+                </div>
+                <input
+                  type="range"
+                  id="est-length-slider"
+                  class="est-slider"
+                  min="2.2"
+                  max="5.0"
+                  step="0.2"
+                  value="3.2"
+                  aria-label="Длина кухни в погонных метрах"
+                />
+                <div class="est-range-scale">
+                  <span>2.2 м</span>
+                  <span>3.6 м</span>
+                  <span>5.0 м</span>
+                </div>
+              </div>
+
+              <div class="est-block">
+                <span class="est-label">3. Материал фасадов</span>
+                <div class="est-choice-grid est-facades-grid" id="est-facades"></div>
+              </div>
+
+              <div class="est-block">
+                <span class="est-label">4. Комплектация и опции</span>
+                <div class="est-addons-list" id="est-options"></div>
+              </div>
+            </div>
+
+            <aside class="estimator-summary spotlight-card">
+              <span class="summary-tag">ПРЕДВАРИТЕЛЬНАЯ СМЕТА</span>
+              <div class="summary-price-wrap">
+                <strong class="summary-price" id="est-total-price">от 2 868 BYN</strong>
+                <span class="summary-rate" id="est-per-meter">≈ 896 BYN за пог. м</span>
+              </div>
+              <p class="summary-hint" id="est-summary-hint"></p>
+
+              <dl class="summary-breakdown" id="est-breakdown"></dl>
+
+              <button type="button" class="btn btn-olive btn-glide summary-btn" id="est-apply-btn">
+                <span>Передать расчёт на замер</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </button>
+              <a class="summary-phone-link" href="tel:+375291270290">Или обсудить детали: +375 (29) 127-02-90</a>
+            </aside>
+          </div>
+        </section>
+
+        <!-- MATERIALS & JOINERY CRAFT -->
+        <section class="atelier-section section" id="materials">
+          <div class="section-head">
+            <span class="eyebrow">03 / МАТЕРИАЛЫ И ФУРНИТУРА</span>
+            <h2 class="section-title">Живые фактуры, которые служат годами</h2>
+            <p class="section-lead">
+              Не экономим на толщине плиты, кромлении и петлях — кухня должна открываться тихо и выдерживать ежедневную влажность и тепло.
+            </p>
+          </div>
+
+          <div class="mat-tabs" id="mat-tabs" role="tablist" aria-label="Категории материалов"></div>
+
+          <div class="mat-stage">
+            <div class="mat-visual spotlight-card" id="mat-visual"></div>
+            <div class="mat-body spotlight-card" id="mat-body">
+              <span class="mat-kicker" id="mat-kicker"></span>
+              <h3 class="mat-title" id="mat-title"></h3>
+              <p class="mat-text" id="mat-text"></p>
+              <div class="mat-swatches" id="mat-swatches"></div>
+              <dl class="mat-specs" id="mat-specs"></dl>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4-STEP WORKSHOP PROCESS WITH SCRUB LINE -->
+        <section class="atelier-section section" id="process">
+          <div class="section-head">
+            <span class="eyebrow">04 / ЭТАПЫ РАБОТЫ</span>
+            <h2 class="section-title">От первого замера до готовой кухни за 4 шага</h2>
+          </div>
+
+          <div class="process-track" id="process-track">
+            <div class="process-line-bg" aria-hidden="true">
+              <div class="process-line-fill" id="process-line-fill"></div>
+            </div>
+            <div class="process-grid" id="process-grid"></div>
+          </div>
+
+          <div class="faq-wrap">
+            <h3 class="faq-heading">Частые вопросы перед заказом</h3>
+            <div class="faq-list" id="faq-list"></div>
+          </div>
+        </section>
+
+        <!-- CONTACT & LEAD FORM -->
+        <section class="atelier-section section section-contact" id="lead-form-section">
+          <div class="contact-split">
+            <div class="contact-meta">
+              <span class="eyebrow">05 / КОНТАКТЫ И ЗАМЕР</span>
+              <h2 class="section-title">Запишитесь на бесплатный замер в Вилейке</h2>
+              <p class="section-lead">
+                Обсудим планировку, подберём фасады под ваш бюджет в BYN и согласуем удобное время приезда мастера.
+              </p>
+
+              <div class="contact-list">
+                <div class="contact-row">
+                  <span class="contact-row-label">Мастерская и приём заказов</span>
+                  <strong>г. Вилейка, ул. Незалежности, 2Б</strong>
+                  <a
+                    class="contact-map-link"
+                    href="https://yandex.by/maps/?text=%D0%92%D0%B8%D0%BB%D0%B5%D0%B9%D0%BA%D0%B0%2C%20%D1%83%D0%BB.%20%D0%9D%D0%B5%D0%B7%D0%B0%D0%BB%D0%B5%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8%2C%202%D0%91"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Открыть адрес на карте →
+                  </a>
+                </div>
+                <div class="contact-row">
+                  <span class="contact-row-label">Телефон для связи</span>
+                  <a class="contact-phone-big" href="tel:+375291270290">+375 (29) 127-02-90</a>
+                  <span class="contact-hours">Пн–Пт: 09:00–19:00 · Сб: 10:00–16:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-form-card spotlight-card">
+              <h3 class="form-title">Оставить заявку на расчёт</h3>
+              <p class="form-sub">Перезвоним, уточним размеры помещения и привезём образцы на замер.</p>
+
+              <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+                <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+                <div class="ws-field">
+                  <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+                  <input
+                    class="ws-input"
+                    id="lead-name"
+                    name="name"
+                    type="text"
+                    placeholder="Например, Ольга"
+                    required
+                    minlength="2"
+                    autocomplete="name"
+                  />
+                </div>
+
+                <div class="ws-field">
+                  <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+                  <input
+                    class="ws-input"
+                    id="lead-phone"
+                    name="phone"
+                    type="tel"
+                    inputmode="tel"
+                    data-phone-rb
+                    placeholder="+375 (29) 123-45-67"
+                    required
+                    autocomplete="tel"
+                  />
+                </div>
+
+                <div class="ws-field">
+                  <label class="ws-label" for="lead-service">Параметры кухни и смета</label>
+                  <input
+                    class="ws-input"
+                    id="lead-service"
+                    name="service"
+                    type="text"
+                    placeholder="Прямая кухня, 3.2 м, ЛДСП Egger — от 2 868 BYN"
+                  />
+                </div>
+
+                <div class="ws-consent">
+                  <label class="ws-checkbox-label">
+                    <input
+                      class="ws-checkbox"
+                      id="lead-consent"
+                      name="consent"
+                      type="checkbox"
+                      value="1"
+                      required
+                    />
+                    <span>
+                      Даю согласие на обработку персональных данных в соответствии с
+                      <button type="button" class="ws-link-btn" data-open-privacy>
+                        Политикой конфиденциальности
+                      </button>
+                      (Закон РБ № 99-З).
+                    </span>
+                  </label>
+                </div>
+
+                <button class="ws-submit-btn btn-olive btn-glide" type="submit">Отправить заявку</button>
+
+                <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">Мебель на заказ — Кухни в Вилейке</strong>
+        <p class="footer-note">г. Вилейка, ул. Незалежности, 2Б · <a href="tel:+375291270290">+375 (29) 127-02-90</a></p>
+      </div>
+      <div class="footer-legal">
+        <span>Демо-концепт (не является публичной офертой)</span>
+        <button type="button" class="ws-link-btn" data-open-privacy>Политика конфиденциальности (Закон РБ № 99-З)</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE QUICK ACTION BAR (HONEST CHANNELS ONLY) -->
+  <nav class="ws-mobile-bar" aria-label="Быстрые действия">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375291270290">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-calc" href="#calc">Расчёт BYN</a>
+    <a class="ws-mobile-action ws-mobile-form" href="#lead-form-section">Замер</a>
+  </nav>
+
+  <!-- PRIVACY MODAL (Закон РБ № 99-З) -->
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных» и определяет порядок обработки данных пользователей сайта.
+        </p>
+        <h3>1. Статус демонстрационного стенда</h3>
+        <p data-privacy-operator>
+          Демо-концепт для ателье «Мебель на заказ» (г. Вилейка, ул. Незалежности, 2Б, тел. +375 (29) 127-02-90).
+          Перед боевым запуском в РБ здесь размещаются полные реквизиты и УНП организации или ИП.
+        </p>
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, контактный номер телефона (+375) и параметры расчёта кухни;</li>
+          <li>Цель обработки — обратная связь, согласование замера в Вилейке и расчёт стоимости в BYN.</li>
+        </ul>
+        <h3>3. Правовые основания и права пользователя</h3>
+        <p>
+          Обработка осуществляется на основании добровольного согласия субъекта персональных данных (чекбокс под формой).
+          Вы вправе в любой момент отозвать согласие или запросить удаление данных по контактному телефону на сайте.
+        </p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn btn-olive" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

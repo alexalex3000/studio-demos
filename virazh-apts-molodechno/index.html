@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Автошкола «Вираж Апц» в Молодечно — обучение категорий B и C в BYN</title>
+  <meta
+    name="description"
+    content="Автошкола «Вираж Апц» в Молодечно (ул. Великий Гостинец, 143). Категория B (МКПП/АКПП), переподготовка B→C, утренние, вечерние и группы выходного дня. Расчёт стоимости в BYN."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Автошкола «Вираж Апц» — Молодечно, ул. Великий Гостинец, 143" />
+  <meta
+    property="og:description"
+    content="Прозрачный калькулятор стоимости обучения в BYN, поэтапная оплата, удобные графики занятий и запись по телефону +375 (29) 763-03-10."
+  />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Вираж Апц — на главную">
+        <span class="brand-mark" aria-hidden="true">ВА</span>
+        <span class="brand-stack">
+          <span class="brand-name">ВИРАЖ АПЦ</span>
+          <span class="brand-sub">АВТОШКОЛА · МОЛОДЕЧНО</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#calc">Калькулятор BYN</a>
+        <a href="#programs">Обучение</a>
+        <a href="#route">Этапы</a>
+        <a href="#faq">Отзывы и FAQ</a>
+        <a href="#lead-form-section">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375297630310">+375 (29) 763-03-10</a>
+        <a class="btn btn-amber btn-sm" href="#lead-form-section">Записаться</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#calc" class="drawer-link">Калькулятор курса в BYN</a>
+        <a href="#programs" class="drawer-link">Как проходит обучение</a>
+        <a href="#route" class="drawer-link">Дорожная карта</a>
+        <a href="#faq" class="drawer-link">Отзывы и ответы</a>
+        <a href="#lead-form-section" class="drawer-link">Адрес и форма записи</a>
+        <a href="tel:+375297630310" class="btn btn-amber drawer-cta">Позвонить +375 (29) 763-03-10</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO + INTERACTIVE CONFIGURATOR FIRST -->
+    <section class="hero" id="calc">
+      <div class="container">
+        <div class="hero-top-meta">
+          <span>МОЛОДЕЧНО · УЛ. ВЕЛИКИЙ ГОСТИНЕЦ, 143</span>
+          <span class="meta-line" aria-hidden="true"></span>
+          <span>КАТЕГОРИЯ B (МКПП/АКПП) · ПЕРЕПОДГОТОВКА B → C</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-left">
+            <h1 class="hero-title">
+              Уверенное вождение в <em>Молодечно</em> — от первого занятия до экзамена в ГАИ
+            </h1>
+            <p class="hero-lead">
+              Автошкола «Вираж Апц» обучает водителей по чёткому графику без скрытых доплат: выбирайте механику или автомат, утреннюю, вечернюю или группу выходного дня и фиксируйте стоимость в BYN сразу на экране.
+            </p>
+
+            <div class="hero-kpi-strip">
+              <div class="kpi-cell">
+                <strong class="kpi-num">3,5 мес</strong>
+                <span>срок курса категории B</span>
+              </div>
+              <div class="kpi-cell">
+                <strong class="kpi-num">50 ч</strong>
+                <span>автодром и город Молодечно</span>
+              </div>
+              <div class="kpi-cell">
+                <strong class="kpi-num">3 взноса</strong>
+                <span>поэтапная оплата в BYN</span>
+              </div>
+            </div>
+
+            <div class="hero-frame spotlight-card">
+              <div class="hero-visual-stage" aria-label="Схема подготовки курсантов автошколы Вираж Апц">
+                <svg class="hero-visual-svg" viewBox="0 0 720 340" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Траектория обучения: класс ПДД, автодром и маршруты Молодечно">
+                  <rect width="720" height="340" fill="#111B2B"/>
+                  <g opacity="0.18" stroke="#6084A8" stroke-width="1">
+                    <line x1="0" y1="68" x2="720" y2="68"/>
+                    <line x1="0" y1="136" x2="720" y2="136"/>
+                    <line x1="0" y1="204" x2="720" y2="204"/>
+                    <line x1="0" y1="272" x2="720" y2="272"/>
+                    <line x1="120" y1="0" x2="120" y2="340"/>
+                    <line x1="240" y1="0" x2="240" y2="340"/>
+                    <line x1="360" y1="0" x2="360" y2="340"/>
+                    <line x1="480" y1="0" x2="480" y2="340"/>
+                    <line x1="600" y1="0" x2="600" y2="340"/>
+                  </g>
+                  <path d="M56 262 C170 262, 195 168, 324 168 C450 168, 476 92, 654 92" stroke="#1E4E79" stroke-width="34" stroke-linecap="round"/>
+                  <path d="M56 262 C170 262, 195 168, 324 168 C450 168, 476 92, 654 92" stroke="#D97706" stroke-width="3" stroke-dasharray="12 10" stroke-linecap="round"/>
+                  <rect x="44" y="42" width="186" height="58" rx="4" fill="#18273E" stroke="#2D4A6F"/>
+                  <text x="60" y="65" fill="#D97706" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">01 · КЛАСС ПДД</text>
+                  <text x="60" y="85" fill="#F5F7FA" font-family="Golos Text, sans-serif" font-size="13" font-weight="600">Великий Гостинец, 143</text>
+                  <rect x="252" y="214" width="194" height="58" rx="4" fill="#18273E" stroke="#2D4A6F"/>
+                  <text x="268" y="237" fill="#D97706" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">02 · АВТОДРОМ</text>
+                  <text x="268" y="257" fill="#F5F7FA" font-family="Golos Text, sans-serif" font-size="13" font-weight="600">МКПП / АКПП · 50 ч</text>
+                  <rect x="488" y="138" width="192" height="58" rx="4" fill="#18273E" stroke="#D97706"/>
+                  <text x="504" y="161" fill="#FBBF24" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">03 · ЭКЗАМЕН ГАИ</text>
+                  <text x="504" y="181" fill="#F5F7FA" font-family="Golos Text, sans-serif" font-size="13" font-weight="600">Категории B и B → C</text>
+                  <circle cx="88" cy="262" r="10" fill="#F5F7FA" stroke="#D97706" stroke-width="4"/>
+                  <circle cx="324" cy="168" r="10" fill="#F5F7FA" stroke="#D97706" stroke-width="4"/>
+                  <circle cx="640" cy="92" r="11" fill="#D97706" stroke="#F5F7FA" stroke-width="4"/>
+                </svg>
+              </div>
+              <div class="hero-caption">
+                <span>КЛАСС И ЗАПИСЬ: УЛ. ВЕЛИКИЙ ГОСТИНЕЦ, 143</span>
+                <a href="tel:+375297630310">+375 (29) 763-03-10</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- HERO-FIRST CONFIGURATOR -->
+          <aside class="hero-configurator spotlight-card" aria-label="Конфигуратор обучения в автошколе">
+            <div class="cfg-head">
+              <span class="cfg-code">КОНФИГУРАТОР КУРСА · BYN</span>
+              <h2 class="cfg-title">Подберите программу и график</h2>
+            </div>
+
+            <div class="cfg-group">
+              <span class="cfg-label">1. Программа обучения</span>
+              <div class="cfg-options cfg-courses" id="cfg-courses"></div>
+            </div>
+
+            <div class="cfg-group">
+              <span class="cfg-label">2. График занятий</span>
+              <div class="cfg-options cfg-schedules" id="cfg-schedules"></div>
+            </div>
+
+            <div class="cfg-group">
+              <span class="cfg-label">3. Порядок оплаты</span>
+              <div class="cfg-options cfg-payments" id="cfg-payments"></div>
+            </div>
+
+            <div class="cfg-summary">
+              <div class="cfg-summary-row">
+                <div>
+                  <span class="cfg-summary-label">Полная стоимость</span>
+                  <strong class="cfg-total-price" id="cfg-total-price">1 290 BYN</strong>
+                </div>
+                <div class="cfg-first-pay-box">
+                  <span class="cfg-summary-label">Первый взнос</span>
+                  <strong class="cfg-first-pay" id="cfg-first-pay">387 BYN</strong>
+                </div>
+              </div>
+              <p class="cfg-summary-note" id="cfg-summary-note"></p>
+              <div class="cfg-meta-tags" id="cfg-meta-tags"></div>
+            </div>
+
+            <div class="cfg-actions">
+              <button type="button" class="btn btn-amber btn-glide" id="cfg-apply-btn">
+                <span>Зафиксировать в заявке</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </button>
+              <a class="btn btn-outline-dark" href="tel:+375297630310">Уточнить по телефону</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <div class="mobility-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>КАТЕГОРИЯ B (МКПП / АКПП)</span>
+        <span>·</span>
+        <span>ПЕРЕПОДГОТОВКА B → C</span>
+        <span>·</span>
+        <span>МОЛОДЕЧНО · ВЕЛИКИЙ ГОСТИНЕЦ, 143</span>
+        <span>·</span>
+        <span>ПОЭТАПНАЯ ОПЛАТА В BYN</span>
+        <span>·</span>
+        <span>ДОПОЛНИТЕЛЬНОЕ ВОЖДЕНИЕ</span>
+        <span>·</span>
+        <span>КАТЕГОРИЯ B (МКПП / АКПП)</span>
+        <span>·</span>
+        <span>ПЕРЕПОДГОТОВКА B → C</span>
+        <span>·</span>
+        <span>МОЛОДЕЧНО · ВЕЛИКИЙ ГОСТИНЕЦ, 143</span>
+        <span>·</span>
+        <span>ПОЭТАПНАЯ ОПЛАТА В BYN</span>
+        <span>·</span>
+        <span>ДОПОЛНИТЕЛЬНОЕ ВОЖДЕНИЕ</span>
+        <span>·</span>
+      </div>
+    </div>
+
+    <!-- TRAINING ARCHITECTURE (TABS + PARALLAX PHOTO) -->
+    <section class="section section-programs" id="programs">
+      <div class="container">
+        <div class="section-header-grid">
+          <div>
+            <span class="section-index">01 / МЕТОДИКА И ПРАЙС</span>
+            <h2 class="section-title">Как выстроено обучение от теории до экзамена</h2>
+          </div>
+          <p class="section-lead">
+            Никакой спешки на первых выездах: сначала закрепляем правила и базовые манёвры на автодроме, а затем уверенно выходим на городские улицы Молодечно.
+          </p>
+        </div>
+
+        <div class="module-tabs" id="module-tabs" role="tablist" aria-label="Этапы подготовки"></div>
+
+        <div class="module-stage">
+          <div class="module-media spotlight-card" id="module-media"></div>
+          <div class="module-body spotlight-card" id="module-body">
+            <span class="module-code" id="module-code"></span>
+            <h3 class="module-title" id="module-title"></h3>
+            <p class="module-text" id="module-text"></p>
+            <dl class="module-specs" id="module-specs"></dl>
+          </div>
+        </div>
+
+        <!-- TRANSPARENT BYN RATE TABLE -->
+        <div class="rate-board" aria-label="Сводный прайс-лист в BYN">
+          <div class="rate-board-head">
+            <h3>Прозрачный ориентир по курсам в BYN</h3>
+            <span>Выберите нужную позицию для быстрого расчёта</span>
+          </div>
+          <div class="rate-grid" id="rate-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROADMAP / PROCESS WITH SCRUB PROGRESS LINE -->
+    <section class="section section-route" id="route">
+      <div class="container">
+        <div class="section-header-grid">
+          <div>
+            <span class="section-index">02 / ДОРОЖНАЯ КАРТА</span>
+            <h2 class="section-title">Четыре шага до водительского удостоверения</h2>
+          </div>
+          <p class="section-lead">
+            Прозрачный маршрут курсанта с понятными сроками и поддержкой преподавателей на каждом этапе.
+          </p>
+        </div>
+
+        <div class="process-track" id="process-track">
+          <div class="process-line-bg" aria-hidden="true">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+          <div class="process-grid" id="process-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS & FAQ -->
+    <section class="section section-proof" id="faq">
+      <div class="container">
+        <div class="proof-layout">
+          <div class="reviews-col">
+            <span class="section-index">03 / ОПЫТ КУРСАНТОВ</span>
+            <h2 class="section-title">Отзывы выпускников из Молодечно</h2>
+            <div class="reviews-stack" id="reviews-stack"></div>
+          </div>
+
+          <div class="faq-col">
+            <span class="section-index">04 / ЧАСТЫЕ ВОПРОСЫ</span>
+            <h2 class="section-title">Условия, документы и оплата</h2>
+            <div class="faq-list" id="faq-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & LEAD FORM -->
+    <section class="section section-contact" id="lead-form-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info">
+            <span class="section-index">05 / ЗАПИСЬ В ГРУППУ</span>
+            <h2 class="section-title">Оставьте заявку или позвоните в учебный класс</h2>
+            <p class="contact-lead">
+              Подберём ближайшую дату старта утренней, вечерней или группы выходного дня в Молодечно и ответим на вопросы по справке и оплате в BYN.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <span class="contact-label">Адрес автошколы</span>
+                <strong class="contact-val">г. Молодечно, ул. Великий Гостинец, 143</strong>
+                <a
+                  class="contact-link"
+                  href="https://yandex.by/maps/?text=%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D0%B5%D1%87%D0%BD%D0%BE%2C%20%D1%83%D0%BB.%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%B8%D0%B9%20%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%B5%D1%86%2C%20143"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Построить маршрут на карте →
+                </a>
+              </div>
+
+              <div class="contact-card">
+                <span class="contact-label">Телефон для записи</span>
+                <a class="contact-phone" href="tel:+375297630310">+375 (29) 763-03-10</a>
+                <span class="contact-sub">Пн–Пт: 09:00–20:00 · Сб: 09:30–15:00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-card spotlight-card">
+            <h3 class="form-card-title">Запись на обучение в «Вираж Апц»</h3>
+            <p class="form-card-sub">Оставьте номер в формате РБ — администратор перезвонит и уточнит удобный график.</p>
+
+            <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+              <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+              <div class="ws-field">
+                <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+                <input
+                  class="ws-input"
+                  id="lead-name"
+                  name="name"
+                  type="text"
+                  placeholder="Например, Алексей"
+                  required
+                  minlength="2"
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="ws-field">
+                <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+                <input
+                  class="ws-input"
+                  id="lead-phone"
+                  name="phone"
+                  type="tel"
+                  inputmode="tel"
+                  data-phone-rb
+                  placeholder="+375 (29) 123-45-67"
+                  required
+                  autocomplete="tel"
+                />
+              </div>
+
+              <div class="ws-field">
+                <label class="ws-label" for="lead-service">Выбранный курс и график</label>
+                <input
+                  class="ws-input"
+                  id="lead-service"
+                  name="service"
+                  type="text"
+                  placeholder="Категория B (МКПП), Утро, Поэтапная оплата — 1 290 BYN"
+                />
+              </div>
+
+              <div class="ws-consent">
+                <label class="ws-checkbox-label">
+                  <input
+                    class="ws-checkbox"
+                    id="lead-consent"
+                    name="consent"
+                    type="checkbox"
+                    value="1"
+                    required
+                  />
+                  <span>
+                    Даю согласие на обработку персональных данных в соответствии с
+                    <button type="button" class="ws-link-btn" data-open-privacy>
+                      Политикой конфиденциальности
+                    </button>
+                    (Закон РБ № 99-З).
+                  </span>
+                </label>
+              </div>
+
+              <button class="ws-submit-btn btn-amber btn-glide" type="submit">Отправить заявку</button>
+
+              <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">Автошкола «Вираж Апц»</strong>
+        <p class="footer-note">г. Молодечно, ул. Великий Гостинец, 143 · <a href="tel:+375297630310">+375 (29) 763-03-10</a></p>
+      </div>
+      <div class="footer-legal">
+        <span>Демо-концепт (не является публичной офертой)</span>
+        <button type="button" class="ws-link-btn" data-open-privacy>Политика конфиденциальности (Закон РБ № 99-З)</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE QUICK ACTION BAR (HONEST CHANNELS ONLY) -->
+  <nav class="ws-mobile-bar" aria-label="Быстрые действия">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375297630310">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-calc" href="#calc">Расчёт BYN</a>
+    <a class="ws-mobile-action ws-mobile-form" href="#lead-form-section">Записаться</a>
+  </nav>
+
+  <!-- PRIVACY MODAL (Закон РБ № 99-З) -->
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных» и определяет порядок обработки данных пользователей сайта.
+        </p>
+        <h3>1. Статус демонстрационного стенда</h3>
+        <p data-privacy-operator>
+          Демо-концепт для автошколы «Вираж Апц» (г. Молодечно, ул. Великий Гостинец, 143, тел. +375 (29) 763-03-10).
+          Перед запуском на боевом домене РБ здесь размещаются полные реквизиты и УНП организации.
+        </p>
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, контактный номер телефона (+375) и выбранная программа обучения;</li>
+          <li>Цель обработки — обратная связь, консультация по набору групп и расчёт стоимости в BYN.</li>
+        </ul>
+        <h3>3. Правовые основания и права пользователя</h3>
+        <p>
+          Обработка осуществляется на основании добровольного согласия субъекта персональных данных (отметка
+          чекбокса под формой). Вы вправе в любой момент отозвать согласие, запросить уточнение или удаление
+          ваших данных по контактному телефону на сайте.
+        </p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn btn-amber" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
