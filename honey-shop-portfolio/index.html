@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>У Николая и Петра — Натуральный мёд с семейной пасеки</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo">
+        <span class="logo-mark" aria-hidden="true">🍯</span>
+        <span>
+          <span class="logo-title">У Николая и Петра</span>
+          <span class="logo-sub">Семейная пасека · Сбор 2026</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#catalog">Каталог</a>
+        <a href="#about">О пасеке</a>
+        <a href="#delivery">Доставка и оплата</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+375295553412" class="phone-link">+375 (29) 555-34-12</a>
+        <button type="button" id="open-cart-btn" class="cart-btn" aria-label="Открыть корзину">
+          <span>Корзина</span>
+          <span id="cart-count-badge" class="cart-badge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Демо-магазин для портфолио · Свежий урожай 2026</span>
+          <h1>Натуральный мёд с пасеки «У Николая и Петра»</h1>
+          <p class="hero-lead">
+            Собираем мёд без перегрева, фильтрации и сахарных сиропов. Разливаем в стеклянные банки и бережно доставляем прямо к вашему столу.
+          </p>
+          <div class="hero-cta">
+            <a href="#catalog" class="btn-primary">Выбрать мёд в каталоге</a>
+            <a href="#contacts" class="btn-secondary">Связаться с пасекой</a>
+          </div>
+          <div class="hero-trust">
+            <div class="trust-item">
+              <strong>100% без добавок</strong>
+              <span>Чистый сырой мёд, проверка каждой партии</span>
+            </div>
+            <div class="trust-item">
+              <strong>Своя пасека</strong>
+              <span>48 ульев вдали от трасс и заводов</span>
+            </div>
+            <div class="trust-item">
+              <strong>Быстрая доставка</strong>
+              <span>Самовывоз, курьер и отправка почтой</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-photo-frame">
+            <img src="./assets/hero-honey.jpg" alt="Стеклянные баночки натурального мёда У Николая и Петра" />
+          </div>
+          <div class="hero-floating-card">
+            <strong>Пробная дегустация</strong>
+            <span>Можно попробовать сорта при самовывозе</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATALOG -->
+    <section id="catalog" class="section section-warm">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Каталог мёда и пчелопродуктов</h2>
+            <p>Выберите сорт и удобную фасовку — цена пересчитается автоматически</p>
+          </div>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div id="category-filters" class="filter-pills" role="tablist" aria-label="Фильтр по категориям"></div>
+          <select id="sort-select" class="sort-select" aria-label="Сортировка">
+            <option value="default">По популярности</option>
+            <option value="price-asc">Сначала дешевле</option>
+            <option value="price-desc">Сначала дороже</option>
+          </select>
+        </div>
+
+        <div id="products-grid" class="products-grid"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Почему выбирают пасеку «У Николая и Петра»</h2>
+            <p>Семейное дело двух братьев с бережным отношением к пчёлам и качеству продукта</p>
+          </div>
+        </div>
+
+        <div class="cards-4">
+          <article class="info-card">
+            <div class="info-icon">🌿</div>
+            <h3>Экологичное место</h3>
+            <p>Пасека расположена возле липовых рощ и разнотравных лугов в 35 км от крупных магистралей.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon">🌡️</div>
+            <h3>Без термической обработки</h3>
+            <p>Мы не растапливаем мёд при высоких температурах, поэтому в нём сохраняются все природные ферменты.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon">🫙</div>
+            <h3>Только стекло</h3>
+            <p>Фасуем мёд в чистые стеклянные банки с плотной крышкой — без контакта с дешёвым пластиком.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon">🤝</div>
+            <h3>Честный вес</h3>
+            <p>Указываем чистый вес мёда без учёта веса стеклянной банки и гарантируем возврат, если вкус не подойдёт.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DELIVERY -->
+    <section id="delivery" class="section section-warm">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Доставка и оплата</h2>
+            <p>Удобные способы получить свежий мёд</p>
+          </div>
+        </div>
+
+        <div class="cards-3">
+          <article class="info-card">
+            <div class="info-icon">📍</div>
+            <h3>Самовывоз</h3>
+            <p>Бесплатно с точки выдачи или прямо с пасеки по предварительной договорённости. Можно продегустировать разные сорта.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon">🚚</div>
+            <h3>Курьер по городу</h3>
+            <p>Доставка в день заказа или на следующий день. При заказе от 60 BYN — доставка бесплатная.</p>
+          </article>
+          <article class="info-card">
+            <div class="info-icon">📦</div>
+            <h3>Почта и Европочта</h3>
+            <p>Надёжно упаковываем стеклянные банки в гофрокороб с защитным наполнителем и отправляем по всей стране.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS -->
+    <section id="contacts" class="section">
+      <div class="container contacts-grid">
+        <div>
+          <div class="section-head" style="margin-bottom: 10px;">
+            <div>
+              <h2>Контакты для связи</h2>
+              <p>Отвечаем лично Николай и Пётр — поможем подобрать сорт под ваши задачи</p>
+            </div>
+          </div>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="contact-icon">📞</span>
+              <div>
+                <strong>Телефон для заказов</strong>
+                <a href="tel:+375295553412">+375 (29) 555-34-12 (Николай)</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📱</span>
+              <div>
+                <strong>Второй номер / опт и подарки</strong>
+                <a href="tel:+375335557890">+375 (33) 555-78-90 (Пётр)</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">✉️</span>
+              <div>
+                <strong>Электронная почта</strong>
+                <a href="mailto:hello@med-nikolai-petr.example">hello@med-nikolai-petr.example</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">📍</span>
+              <div>
+                <strong>Пункт самовывоза и пасека</strong>
+                <span>г. Минск, ул. Медовая, 14 (демо-адрес) · Ежедневно 09:00–20:00</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="messengers-row">
+            <a href="https://t.me/" target="_blank" rel="noopener noreferrer" class="messenger-pill">✈️ Написать в Telegram</a>
+            <a href="viber://chat" class="messenger-pill">💬 Написать в Viber</a>
+            <a href="https://wa.me/" target="_blank" rel="noopener noreferrer" class="messenger-pill">🟢 WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <h3>Задать вопрос или заказать звонок</h3>
+          <p>Оставьте контакты, и мы перезвоним в течение 15 минут в рабочее время.</p>
+          <form id="contact-form" class="form-stack">
+            <div class="field">
+              <label for="contact-name">Ваше имя</label>
+              <input id="contact-name" type="text" required placeholder="Например, Анна" />
+            </div>
+            <div class="field">
+              <label for="contact-phone">Телефон или Telegram</label>
+              <input id="contact-phone" type="text" required placeholder="+375 (__) ___-__-__" />
+            </div>
+            <div class="field">
+              <label for="contact-msg">Сообщение</label>
+              <textarea id="contact-msg" rows="3" placeholder="Какой сорт интересует или ваш вопрос..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Отправить сообщение</button>
+            <p id="contact-status" class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Пасека «У Николая и Петра». Демо-сайт для портфолио (контактные данные указаны как пример).</span>
+      <span>Натуральный мёд и пчелопродукты</span>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <div id="cart-drawer-backdrop" class="drawer-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title">
+    <div class="drawer">
+      <div class="drawer-header">
+        <h3 id="cart-drawer-title">Ваша корзина</h3>
+        <button type="button" id="close-cart-btn" class="icon-close" aria-label="Закрыть корзину">✕</button>
+      </div>
+
+      <div id="cart-items-container" class="drawer-body"></div>
+
+      <div id="cart-checkout-box" class="checkout-box">
+        <div class="cart-total-row">
+          <span>Итого к оплате:</span>
+          <strong id="cart-total-price">0 BYN</strong>
+        </div>
+
+        <form id="checkout-form" class="form-stack">
+          <div class="field">
+            <label for="order-name">Ваше имя</label>
+            <input id="order-name" type="text" required placeholder="Иван" />
+          </div>
+          <div class="field">
+            <label for="order-phone">Телефон для связи</label>
+            <input id="order-phone" type="tel" required placeholder="+375 (29) 000-00-00" />
+          </div>
+          <div class="field">
+            <label for="order-delivery">Способ получения</label>
+            <select id="order-delivery">
+              <option value="courier">Курьером по городу</option>
+              <option value="pickup">Самовывоз (ул. Медовая, 14)</option>
+              <option value="post">Почта / Европочта</option>
+            </select>
+          </div>
+          <button type="submit" class="btn-primary">Оформить заказ</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
