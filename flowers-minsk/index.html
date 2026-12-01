@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flowers — Цветочный магазин в Минске (ул. Космонавтов, 28)</title>
+  <meta name="description" content="Свежие букеты и цветочные композиции в Минске на ул. Космонавтов, 28 (м. Малиновка). Сборка за 20 минут, фото букета до отправки и доставка по городу." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">F</span>
+        <span class="brand-text">
+          <strong>Flowers</strong>
+          <small>Минск • Космонавтов, 28</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Навигация по сайту">
+        <a href="#catalog">Букеты</a>
+        <a href="#craft">О мастерской</a>
+        <a href="#process">Как заказывают</a>
+        <a href="#builder">Калькулятор</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+375291199289" class="phone-link">+375 (29) 119-92-89</a>
+        <a href="#builder" class="btn btn-primary btn-sm magnetic">Собрать букет</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow hero-stagger">Минск • ул. Космонавтов, 28 • м. Малиновка</span>
+          <h1 class="hero-stagger">Свежие букеты, собранные <em>с настроением</em></h1>
+          <p class="hero-lead hero-stagger">
+            Авторские и моно-букеты, композиции в шляпных коробках и бережная доставка по Минску. Фото готового букета до отправки и открытка с вашим текстом в подарок.
+          </p>
+          <div class="hero-cta hero-stagger">
+            <a href="#builder" class="btn btn-primary magnetic">Рассчитать букет в BYN</a>
+            <a href="tel:+375291199289" class="btn btn-secondary magnetic">Позвонить флористу</a>
+          </div>
+          <div class="hero-rule"></div>
+          <div class="hero-stats">
+            <div class="hero-stat hero-stagger">
+              <strong><span class="counter" data-target="45">45</span> BYN</strong>
+              <span>Стартовая цена букета</span>
+            </div>
+            <div class="hero-stat hero-stagger">
+              <strong><span class="counter" data-target="20">20</span> мин</strong>
+              <span>Средняя сборка на месте</span>
+            </div>
+            <div class="hero-stat hero-stagger">
+              <strong>09:00–21:00</strong>
+              <span>Ежедневно без выходных</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="reveal-frame hero-photo-frame hero-reveal">
+            <img src="./assets/hero-bouquet.jpg" alt="Авторский букет садовых роз и эвкалипта в льняной упаковке" class="hero-img-zoom" />
+          </div>
+          <div class="hero-float-card hero-parallax-card">
+            <strong>Самовывоз у м. Малиновка</strong>
+            <span>ул. Космонавтов, 28 — свежая поставка цветов трижды в неделю</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="marquee-group">
+          <span>Свежая срезка</span><span class="marquee-dot">✦</span>
+          <span>Доставка по Минску</span><span class="marquee-dot">✦</span>
+          <span>Фото перед отправкой</span><span class="marquee-dot">✦</span>
+          <span>Открытка в подарок</span><span class="marquee-dot">✦</span>
+          <span>Самовывоз Космонавтов, 28</span><span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-group">
+          <span>Свежая срезка</span><span class="marquee-dot">✦</span>
+          <span>Доставка по Минску</span><span class="marquee-dot">✦</span>
+          <span>Фото перед отправкой</span><span class="marquee-dot">✦</span>
+          <span>Открытка в подарок</span><span class="marquee-dot">✦</span>
+          <span>Самовывоз Космонавтов, 28</span><span class="marquee-dot">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="catalog" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Популярные форматы</span>
+            <h2>Витрина букетов</h2>
+          </div>
+          <p class="section-subtitle">
+            Выберите готовое решение или настройте размер и упаковку под свой бюджет в калькуляторе ниже.
+          </p>
+        </div>
+
+        <div class="catalog-grid">
+          <article class="bouquet-card spotlight-card stagger-card">
+            <div>
+              <span class="bouquet-tag">Комплимент</span>
+              <h3>Сезонный мини</h3>
+              <p>9–11 свежих стеблей (кустовая роза, альстромерия, эвкалипт) в матовом льне и крафте.</p>
+            </div>
+            <div class="bouquet-meta">
+              <span class="bouquet-price"><span class="counter" data-target="55">55</span> BYN</span>
+              <button type="button" class="btn btn-secondary btn-sm pick-preset" data-occasion="Для настроения" data-size="S">Выбрать</button>
+            </div>
+          </article>
+
+          <article class="bouquet-card spotlight-card stagger-card">
+            <div>
+              <span class="bouquet-tag">Хит продаж</span>
+              <h3>Авторский букет M</h3>
+              <p>17–21 стебель (пионовидная роза, ранункулюс, эустома и зелень) с шелковой лентой.</p>
+            </div>
+            <div class="bouquet-meta">
+              <span class="bouquet-price"><span class="counter" data-target="95">95</span> BYN</span>
+              <button type="button" class="btn btn-secondary btn-sm pick-preset" data-occasion="День рождения" data-size="M">Выбрать</button>
+            </div>
+          </article>
+
+          <article class="bouquet-card spotlight-card stagger-card">
+            <div>
+              <span class="bouquet-tag">В коробке</span>
+              <h3>Шляпная композиция</h3>
+              <p>Гортензия, пионовидные розы и ромашка на флористической губке — не нужна ваза.</p>
+            </div>
+            <div class="bouquet-meta">
+              <span class="bouquet-price"><span class="counter" data-target="135">135</span> BYN</span>
+              <button type="button" class="btn btn-secondary btn-sm pick-preset" data-occasion="Особый повод" data-size="L" data-wrap="box">Выбрать</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="craft" class="section section-alt">
+      <div class="container craft-grid">
+        <div class="craft-photos">
+          <div class="reveal-frame craft-photo scrub-reveal">
+            <img src="./assets/florist-hands.jpg" alt="Флорист собирает свежий букет роз и зелени" class="scrub-parallax" />
+          </div>
+          <div class="reveal-frame craft-photo offset scrub-reveal">
+            <img src="./assets/hatbox-bouquet.jpg" alt="Цветочная композиция в шляпной коробке" class="scrub-parallax" />
+          </div>
+        </div>
+
+        <div class="craft-content">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Подход к свежести</span>
+            <h2>Букет держится долго, потому что мы не экономим на уходе</h2>
+          </div>
+          <ul class="craft-list">
+            <li class="stagger-item spotlight-card">
+              <span class="craft-num">01</span>
+              <div>
+                <strong>Холодная витрина и чистая вода</strong>
+                <span>Цветы хранятся при стабильной температуре, а стебли подрезаются перед самой сборкой.</span>
+              </div>
+            </li>
+            <li class="stagger-item spotlight-card">
+              <span class="craft-num">02</span>
+              <div>
+                <strong>Фото готового букета в мессенджер</strong>
+                <span>Перед отправкой курьером присылаем живое фото именно вашего букета в Telegram или Viber.</span>
+              </div>
+            </li>
+            <li class="stagger-item spotlight-card">
+              <span class="craft-num">03</span>
+              <div>
+                <strong>Открытка и памятка по уходу бесплатно</strong>
+                <span>Подпишем карточку вашим текстом и положим средство для продления свежести в воде.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">От заявки до вручения</span>
+            <h2>Как проходит заказ</h2>
+          </div>
+          <p class="section-subtitle">
+            Прозрачно и без долгих переписок — собираем букет точно к нужному времени.
+          </p>
+        </div>
+
+        <div class="process-wrap">
+          <div class="process-line-track" aria-hidden="true">
+            <div class="process-line-fill" id="processLineFill"></div>
+          </div>
+          <div class="process-grid">
+            <article class="process-step stagger-card spotlight-card">
+              <span class="step-idx">01</span>
+              <h3>Выбор формата</h3>
+              <p>Отмечаете повод, размер и упаковку в калькуляторе или называете бюджет по телефону.</p>
+            </article>
+            <article class="process-step stagger-card spotlight-card">
+              <span class="step-idx">02</span>
+              <h3>Сборка за 20 минут</h3>
+              <p>Флорист подбирает самые свежие цветы из актуальной поставки под ваш оттенок.</p>
+            </article>
+            <article class="process-step stagger-card spotlight-card">
+              <span class="step-idx">03</span>
+              <h3>Фото-согласование</h3>
+              <p>Отправляем фото готовой композиции в Telegram/Viber перед выездом курьера.</p>
+            </article>
+            <article class="process-step stagger-card spotlight-card">
+              <span class="step-idx">04</span>
+              <h3>Доставка или самовывоз</h3>
+              <p>Забирайте на ул. Космонавтов, 28 или закажите доставку по Минску в удобный интервал.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="builder" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Онлайн-подбор</span>
+            <h2>Рассчитать стоимость букета</h2>
+          </div>
+          <p class="section-subtitle">
+            Соберите параметры букета и оставьте номер — флорист свяжется с вами и предложит свежие цветы из наличия.
+          </p>
+        </div>
+
+        <div class="builder-grid">
+          <form class="builder-card" id="orderForm" novalidate>
+            <div class="form-field stagger-form">
+              <span class="field-label">1. Повод</span>
+              <div class="chip-group" id="occasionChips">
+                <button type="button" class="chip active" data-occasion="День рождения">День рождения</button>
+                <button type="button" class="chip" data-occasion="Романтика">Романтика</button>
+                <button type="button" class="chip" data-occasion="Для настроения">Для настроения</button>
+                <button type="button" class="chip" data-occasion="Особый повод">Особый повод</button>
+              </div>
+            </div>
+
+            <div class="form-field stagger-form">
+              <span class="field-label">2. Размер композиции</span>
+              <div class="chip-group" id="sizeChips">
+                <button type="button" class="chip" data-size="S">S (9–11 стеблей)</button>
+                <button type="button" class="chip active" data-size="M">M (17–21 стебель)</button>
+                <button type="button" class="chip" data-size="L">L (29–35 стеблей)</button>
+              </div>
+            </div>
+
+            <div class="form-field stagger-form">
+              <span class="field-label">3. Оформление</span>
+              <div class="chip-group" id="wrapChips">
+                <button type="button" class="chip active" data-wrap="linen">Лён и крафт</button>
+                <button type="button" class="chip" data-wrap="film">Матовая плёнка</button>
+                <button type="button" class="chip" data-wrap="box">Шляпная коробка (+25 BYN)</button>
+              </div>
+            </div>
+
+            <div class="form-field stagger-form">
+              <span class="field-label">4. Дополнительно</span>
+              <div class="addon-row">
+                <label class="addon-label">
+                  <input type="checkbox" id="addonCard" checked />
+                  <span>Открытка с подписью (0 BYN)</span>
+                </label>
+                <label class="addon-label">
+                  <input type="checkbox" id="addonDelivery" />
+                  <span>Доставка по Минску (+15 BYN)</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="form-2col form-field stagger-form">
+              <div>
+                <label class="field-label" for="clientName">Ваше имя</label>
+                <input class="input" type="text" id="clientName" placeholder="Например, Ольга" required />
+              </div>
+              <div>
+                <label class="field-label" for="clientPhone">Телефон (+375)</label>
+                <input class="input" type="tel" id="clientPhone" placeholder="+375 (29) ___-__-__" autocomplete="tel" required />
+              </div>
+            </div>
+
+            <div class="consent-row stagger-form">
+              <input type="checkbox" id="consentCheck" checked />
+              <label for="consentCheck">
+                Согласен на обработку персональных данных согласно
+                <button type="button" class="consent-link" id="openPrivacyBtn">Политике конфиденциальности (Закон РБ № 99-З)</button>.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary magnetic stagger-form" style="width: 100%;">Отправить заявку флористу</button>
+
+            <div class="order-feedback" id="orderFeedback" role="status"></div>
+          </form>
+
+          <aside class="summary-panel desktop-counter-scrub" aria-label="Смета заказа">
+            <h3>Смета букета</h3>
+            <ul class="summary-rows">
+              <li><span>Повод</span><strong id="sumOccasion">День рождения</strong></li>
+              <li><span>Размер</span><strong id="sumSize">M (17–21 стебель)</strong></li>
+              <li><span>Упаковка</span><strong id="sumWrap">Лён и крафт</strong></li>
+              <li><span>Получение</span><strong id="sumDelivery">Самовывоз (Космонавтов, 28)</strong></li>
+            </ul>
+            <div class="summary-price-box">
+              <span>Итого ориентировочно</span>
+              <strong><span id="sumTotal">95</span> BYN</strong>
+            </div>
+            <p class="summary-hint">
+              Точный состав и оттенки флорист согласует с вами по фото перед сборкой. Оплата удобным способом при получении или по ссылке.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Частые вопросы</span>
+            <h2>Ответы перед заказом</h2>
+          </div>
+          <p class="section-subtitle">
+            Всё о свежести, сроках сборки и доставке по Минску.
+          </p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <article class="faq-item stagger-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Как быстро вы соберёте букет?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>Стандартный букет из цветов в наличии собираем за 15–25 минут. Сложные авторские композиции или заказы к точному времени лучше оформлять за 2–3 часа.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item stagger-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Можно ли увидеть фото букета до доставки?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>Да, обязательно. Перед передачей курьеру мы делаем фото готового букета при дневном свете и отправляем вам в Telegram или Viber.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item stagger-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Сколько стоит доставка по Минску?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>Доставка по Минску стоит 15 BYN в 2-часовой интервал. Самовывоз из магазина по адресу ул. Космонавтов, 28 (рядом с м. Малиновка) — бесплатно ежедневно с 09:00 до 21:00.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item stagger-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Что делать, если я не знаю, какие цветы выбрать?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>Достаточно выбрать повод и примерный бюджет в калькуляторе — флорист сам предложит 2–3 гармоничных варианта из самой свежей поставки.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Ждём в гости</span>
+            <h2>Контакты в Минске</h2>
+          </div>
+          <p class="section-subtitle">
+            Удобный заход с улицы Космонавтов, рядом со станцией метро «Малиновка».
+          </p>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contact-card spotlight-card">
+            <div class="contact-row">
+              <small>Адрес магазина</small>
+              <strong>г. Минск, ул. Космонавтов, 28</strong>
+            </div>
+            <div class="contact-row">
+              <small>Телефон и мессенджеры</small>
+              <strong><a href="tel:+375291199289">+375 (29) 119-92-89</a></strong>
+            </div>
+            <div class="contact-row">
+              <small>Время работы</small>
+              <strong>Ежедневно с 09:00 до 21:00</strong>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <div>
+              <span class="eyebrow" style="background: rgba(247,244,238,0.14); color: #f3b5be;">м. Малиновка</span>
+              <h3>Быстрый самовывоз и доставка по городу</h3>
+              <p>Напишите в удобный мессенджер или позвоните — подберём свежие цветы и отправим фото готовой композиции.</p>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <a class="btn btn-primary magnetic" href="https://t.me/+375291199289" target="_blank" rel="noopener">Написать в Telegram</a>
+              <a class="btn btn-secondary magnetic" href="viber://chat?number=%2B375291199289">Открыть Viber</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© «Flowers» • г. Минск, ул. Космонавтов, 28 • +375 (29) 119-92-89</span>
+      <button type="button" class="consent-link" id="footerPrivacyBtn">Политика конфиденциальности (Закон РБ № 99-З)</button>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Быстрая связь">
+    <a href="tel:+375291199289" class="call-btn">Позвонить</a>
+    <a href="https://t.me/+375291199289" target="_blank" rel="noopener">Telegram</a>
+    <a href="viber://chat?number=%2B375291199289">Viber</a>
+  </div>
+
+  <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="privacyTitle">Политика конфиденциальности</h3>
+        <button type="button" class="modal-close" id="closePrivacyBtn" aria-label="Закрыть">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>Настоящая Политика обработки персональных данных составлена в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных».</p>
+        <p><strong>1. Какие данные собираются:</strong> имя и номер телефона, указанные пользователем добровольно при оформлении заявки на подбор и доставку букета.</p>
+        <p><strong>2. Цель обработки:</strong> связь с клиентом для подтверждения состава композиции, отправки фото готового букета и согласования времени доставки или самовывоза.</p>
+        <p><strong>3. Хранение и передача:</strong> данные не передаются третьим лицам (кроме курьерской службы при оформлении доставки) и удаляются по первому требованию субъекта персональных данных.</p>
+        <p><strong>4. Контакты:</strong> г. Минск, ул. Космонавтов, 28, тел. +375 (29) 119-92-89.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
