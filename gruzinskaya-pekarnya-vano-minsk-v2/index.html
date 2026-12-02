@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Вано — Грузинская пекарня в Минске (ул. Иосифа Гошкевича, 10)</title>
+  <meta name="description" content="Грузинская пекарня «Вано» в Лошице, ул. Иосифа Гошкевича, 10. Горячие хачапури по-аджарски и по-имеретински, кубдари, лобиани, шоти из печи. Предзаказ ко времени." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">В</span>
+        <span class="brand-text">
+          <strong>Вано</strong>
+          <small>Грузинская пекарня • Лошица</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#menu">Меню</a>
+        <a href="#craft">О пекарне</a>
+        <a href="#process">Предзаказ</a>
+        <a href="#builder">Собрать заказ</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:+375259997399" class="phone-link">+375 (25) 999-73-99</a>
+        <a href="#builder" class="btn btn-primary btn-sm magnetic">Предзаказ</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow hero-stagger">Минск • Лошица • ул. Иосифа Гошкевича, 10</span>
+          <h1 class="hero-stagger">Горячие хачапури и шоти <em>прямо из печи</em></h1>
+          <p class="hero-lead hero-stagger">
+            Печём по традиционным грузинским рецептам без усилителей вкуса и консервантов. Оформляйте предзаказ заранее, чтобы забрать тёплую выпечку без очереди к нужному часу.
+          </p>
+          <div class="hero-cta hero-stagger">
+            <a href="#builder" class="btn btn-primary magnetic">Собрать предзаказ в BYN</a>
+            <a href="tel:+375259997399" class="btn btn-secondary magnetic">Позвонить в пекарню</a>
+          </div>
+          <div class="hero-rule"></div>
+          <div class="hero-stats">
+            <div class="hero-stat hero-stagger">
+              <strong><span class="counter" data-target="480">480</span>+</strong>
+              <span>Отзывов и оценка 5.0 ★</span>
+            </div>
+            <div class="hero-stat hero-stagger">
+              <strong>~<span class="counter" data-target="10">10</span> BYN</strong>
+              <span>Средний чек за свежую выпечку</span>
+            </div>
+            <div class="hero-stat hero-stagger">
+              <strong>09:00–20:00</strong>
+              <span>Пн–Пт (Сб 10:00–21:00)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="reveal-frame hero-photo-frame hero-reveal">
+            <img src="./assets/hero-khachapuri.jpg" alt="Горячий хачапури по-аджарски и хлеб шоти в пекарне Вано" class="hero-img-zoom" />
+          </div>
+          <div class="hero-float-card hero-parallax-card">
+            <strong>Более 480 отзывов • 5.0 ★</strong>
+            <span>1-й этаж, ул. Иосифа Гошкевича, 10 — уютные столики и навынос</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="marquee-group">
+          <span>Хачапури по-аджарски</span><span class="marquee-dot">✦</span>
+          <span>Пироги кубдари и лобиани</span><span class="marquee-dot">✦</span>
+          <span>Хлеб шоти из печи</span><span class="marquee-dot">✦</span>
+          <span>Хинкали и лимонады</span><span class="marquee-dot">✦</span>
+          <span>Лошица • Гошкевича, 10</span><span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-group">
+          <span>Хачапури по-аджарски</span><span class="marquee-dot">✦</span>
+          <span>Пироги кубдари и лобиани</span><span class="marquee-dot">✦</span>
+          <span>Хлеб шоти из печи</span><span class="marquee-dot">✦</span>
+          <span>Хинкали и лимонады</span><span class="marquee-dot">✦</span>
+          <span>Лошица • Гошкевича, 10</span><span class="marquee-dot">✦</span>
+        </div>
+      </div>
+    </div>
+
+    <section id="menu" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Из печи каждый час</span>
+            <h2>Любимые позиции гостей</h2>
+          </div>
+          <p class="section-subtitle">Нажмите «Добавить», чтобы сразу положить позицию в предзаказ к нужному времени.</p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card spotlight-card stagger-card">
+            <div>
+              <span class="menu-tag">Хит пекарни</span>
+              <h3>Хачапури по-аджарски</h3>
+              <p>Хрустящая румяная лодочка с тягучим расплавленным сулугуни, сливочным маслом и желтком.</p>
+            </div>
+            <div class="menu-meta">
+              <span class="menu-price"><span class="counter" data-target="12">12</span> BYN</span>
+              <button type="button" class="btn btn-secondary btn-sm add-item" data-id="adjar">Добавить</button>
+            </div>
+          </article>
+
+          <article class="menu-card spotlight-card stagger-card">
+            <div>
+              <span class="menu-tag">Сытный пирог</span>
+              <h3>Пирог «Кубдари»</h3>
+              <p>Большой горячий пирог с сочным рубленым мясом, специями сванской кухни и золотистой корочкой.</p>
+            </div>
+            <div class="menu-meta">
+              <span class="menu-price"><span class="counter" data-target="14">14</span> BYN</span>
+              <button type="button" class="btn btn-secondary btn-sm add-item" data-id="kubdari">Добавить</button>
+            </div>
+          </article>
+
+          <article class="menu-card spotlight-card stagger-card">
+            <div>
+              <span class="menu-tag">Классика</span>
+              <h3>Шоти и имеретинский</h3>
+              <p>Традиционный грузинский хлеб шоти и закрытый сырный хачапури на тонком тесте.</p>
+            </div>
+            <div class="menu-meta">
+              <span class="menu-price">от <span class="counter" data-target="4">4</span> BYN</span>
+              <button type="button" class="btn btn-secondary btn-sm add-item" data-id="imereti">Добавить</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="craft" class="section section-alt">
+      <div class="container craft-grid">
+        <div class="craft-photos">
+          <div class="reveal-frame craft-photo scrub-reveal">
+            <img src="./assets/detail-oven.jpg" alt="Ручная лепка теста и свежая выпечка в пекарне Вано" class="scrub-parallax" />
+          </div>
+          <div class="reveal-frame craft-photo offset scrub-reveal">
+            <img src="./assets/hero-khachapuri.jpg" alt="Горячие хачапури и хлеб шоти" class="scrub-parallax" />
+          </div>
+        </div>
+
+        <div>
+          <div class="section-title-wrap">
+            <span class="eyebrow">Рецептура и вкус</span>
+            <h2>Никаких добавок — только мука, сыр и живая печь</h2>
+          </div>
+          <ul class="craft-list">
+            <li class="stagger-item spotlight-card">
+              <span class="craft-num">01</span>
+              <div>
+                <strong>Натуральный состав без консервантов</strong>
+                <span>Замешиваем тесто вручную и не используем усилители вкуса — выпечка остаётся мягкой и ароматной.</span>
+              </div>
+            </li>
+            <li class="stagger-item spotlight-card">
+              <span class="craft-num">02</span>
+              <div>
+                <strong>Не только хачапури, но и домашние пироги</strong>
+                <span>С шпинатом и сыром, картофелем, фасолью (лобиани), курицей и грибами, а также хинкали и сладкие пирожки.</span>
+              </div>
+            </li>
+            <li class="stagger-item spotlight-card">
+              <span class="craft-num">03</span>
+              <div>
+                <strong>Уютные столики и формат «с собой»</strong>
+                <span>Можно перекусить прямо в пекарне с грузинским лимонадом и кофе (есть детский столик) или забрать на семью.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Удобно к обеду и ужину</span>
+            <h2>Как оформить предзаказ</h2>
+          </div>
+          <p class="section-subtitle">Выпекаем к выбранному вами часу, чтобы забрать всё горячим прямо с противня.</p>
+        </div>
+
+        <div class="process-wrap">
+          <div class="process-line-track" aria-hidden="true">
+            <div class="process-line-fill" id="processLineFill"></div>
+          </div>
+          <div class="process-grid">
+            <article class="process-step stagger-card spotlight-card"><span class="step-idx">01</span><h3>Выбор блюд</h3><p>Отмечаете нужное количество хачапури, пирогов и напитков в конструкторе.</p></article>
+            <article class="process-step stagger-card spotlight-card"><span class="step-idx">02</span><h3>Время выдачи</h3><p>Указываете к какому часу приготовить заказ и телефон для подтверждения.</p></article>
+            <article class="process-step stagger-card spotlight-card"><span class="step-idx">03</span><h3>Горячая печь</h3><p>Пекарь сажает ваши блюда в печь за 20 минут до вашего прихода.</p></article>
+            <article class="process-step stagger-card spotlight-card"><span class="step-idx">04</span><h3>Встреча без очереди</h3><p>Забираете тёплый пакет на ул. Иосифа Гошкевича, 10 без ожидания.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="builder" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Сборщик предзаказа</span>
+            <h2>Соберите горячий заказ</h2>
+          </div>
+          <p class="section-subtitle">Укажите количество позиций — мы перезвоним и уточним точное время готовности.</p>
+        </div>
+
+        <div class="builder-grid">
+          <form class="builder-card" id="orderForm" novalidate>
+            <div class="basket-items stagger-form" id="basketItems"></div>
+
+            <div class="form-2col form-field stagger-form">
+              <div>
+                <label class="field-label" for="pickupTime">К какому времени приготовить?</label>
+                <select class="select" id="pickupTime">
+                  <option value="Через 25–30 минут">Через 25–30 минут</option>
+                  <option value="К 13:00 (обед)">К 13:00 (обед)</option>
+                  <option value="К 18:30 (после работы)" selected>К 18:30 (после работы)</option>
+                  <option value="К точному времени (уточним)">К точному времени (уточним)</option>
+                </select>
+              </div>
+              <div>
+                <label class="field-label" for="clientName">Ваше имя</label>
+                <input class="input" type="text" id="clientName" placeholder="Например, Георгий" required />
+              </div>
+            </div>
+
+            <div class="form-field stagger-form">
+              <label class="field-label" for="clientPhone">Телефон для подтверждения (+375)</label>
+              <input class="input" type="tel" id="clientPhone" placeholder="+375 (25) ___-__-__" autocomplete="tel" required />
+            </div>
+
+            <div class="consent-row stagger-form">
+              <input type="checkbox" id="consentCheck" checked />
+              <label for="consentCheck">
+                Согласен на обработку персональных данных согласно
+                <button type="button" class="consent-link" id="openPrivacyBtn">Политике конфиденциальности (Закон РБ № 99-З)</button>.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary magnetic stagger-form" style="width: 100%;">Отправить предзаказ в пекарню</button>
+            <div class="order-feedback" id="orderFeedback" role="status"></div>
+          </form>
+
+          <aside class="summary-panel desktop-counter-scrub" aria-label="Чек предзаказа">
+            <h3>Ваш предзаказ</h3>
+            <ul class="summary-rows">
+              <li><span>Позиций в заказе</span><strong id="sumCount">2 шт.</strong></li>
+              <li><span>Состав</span><strong id="sumList">Аджарский ×1, Шоти ×1</strong></li>
+              <li><span>Готовность</span><strong id="sumTime">К 18:30 (после работы)</strong></li>
+              <li><span>Самовывоз</span><strong>Гошкевича, 10 (Лошица)</strong></li>
+            </ul>
+            <div class="summary-price-box">
+              <span>Итого ориентировочно</span>
+              <strong>~<span id="sumTotal">16</span> BYN</strong>
+            </div>
+            <p class="summary-hint">Актуальное наличие начинок и точную сумму пекарь подтвердит звонком. Оплата на месте при получении.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Вопросы гостей</span>
+            <h2>О выпечке и времени работы</h2>
+          </div>
+          <p class="section-subtitle">Всё, что часто спрашивают перед визитом в пекарню в Лошице.</p>
+        </div>
+        <div class="faq-list" id="faqList">
+          <article class="faq-item stagger-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>За сколько времени лучше делать предзаказ?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body"><div class="faq-body-inner"><p>На обычный заказ достаточно 25–30 минут. Если берёте несколько больших пирогов на компанию или праздник — лучше написать или позвонить за 1,5–2 часа.</p></div></div>
+          </article>
+          <article class="faq-item stagger-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Можно ли поесть внутри или только навынос?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body"><div class="faq-body-inner"><p>В пекарне есть уютные столики (включая детский столик), горячий кофе, чай и фирменные грузинские лимонады.</p></div></div>
+          </article>
+          <article class="faq-item stagger-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Как вы работаете в выходные дни?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body"><div class="faq-body-inner"><p>С понедельника по пятницу с 09:00 до 20:00, в субботу с 10:00 до 21:00. Воскресный график уточняйте по телефону +375 (25) 999-73-99.</p></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Контакты</span>
+            <h2>Ждём вас в Лошице</h2>
+          </div>
+          <p class="section-subtitle">ул. Иосифа Гошкевича, 10, 1-й этаж — свежая выпечка каждый день.</p>
+        </div>
+        <div class="contacts-grid">
+          <div class="contact-card spotlight-card">
+            <div class="contact-row"><small>Адрес пекарни</small><strong>г. Минск, ул. Иосифа Гошкевича, 10 (1 этаж)</strong></div>
+            <div class="contact-row"><small>Телефон для предзаказа</small><strong><a href="tel:+375259997399">+375 (25) 999-73-99</a></strong></div>
+            <div class="contact-row"><small>График работы</small><strong>Пн–Пт 09:00–20:00 • Сб 10:00–21:00</strong></div>
+          </div>
+          <div class="map-card">
+            <div>
+              <span class="eyebrow" style="background:rgba(251,246,238,0.14);color:#f2be7b;">5.0 ★ • 480+ отзывов</span>
+              <h3>Закажите горячие хачапури прямо сейчас</h3>
+              <p>Позвоните или напишите в мессенджер — соберём свежий заказ к вашему приходу.</p>
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <a class="btn btn-primary magnetic" href="https://t.me/+375259997399" target="_blank" rel="noopener">Telegram</a>
+              <a class="btn btn-secondary magnetic" href="viber://chat?number=%2B375259997399">Viber</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© Грузинская пекарня «Вано» • г. Минск, ул. Иосифа Гошкевича, 10 • +375 (25) 999-73-99</span>
+      <button type="button" class="consent-link" id="footerPrivacyBtn">Политика конфиденциальности (Закон РБ № 99-З)</button>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" aria-label="Быстрая связь">
+    <a href="tel:+375259997399" class="call-btn">Позвонить</a>
+    <a href="https://t.me/+375259997399" target="_blank" rel="noopener">Telegram</a>
+    <a href="viber://chat?number=%2B375259997399">Viber</a>
+  </div>
+
+  <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="privacyTitle">Политика конфиденциальности</h3>
+        <button type="button" class="modal-close" id="closePrivacyBtn" aria-label="Закрыть">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p>Настоящая Политика обработки персональных данных составлена в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных».</p>
+        <p><strong>1. Собираемые данные:</strong> имя гостя и контактный телефон для подтверждения предзаказа.</p>
+        <p><strong>2. Цель обработки:</strong> согласование состава выпечки и времени выдачи заказа в пекарне.</p>
+        <p><strong>3. Контакты:</strong> г. Минск, ул. Иосифа Гошкевича, 10, тел. +375 (25) 999-73-99.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
