@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ферон — натяжные потолки и светильники в Борисове | ул. Карла Маркса, 21</title>
+  <meta
+    name="description"
+    content="Натяжные потолки и освещение «Ферон» в Борисове (ул. Карла Маркса, 21): теневые профили EuroKRAAB, световые линии, ниши для штор и светильники. Онлайн-расчёт сметы в BYN и бесплатный замер. Тел. +375 (29) 677-95-67."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ферон — натяжные потолки и свет в Борисове" />
+  <meta
+    property="og:description"
+    content="Интерактивный расчёт стоимости потолка и освещения в BYN. Бесплатный выезд замерщика по Борисову и монтаж за 1 день."
+  />
+  <meta property="og:image" content="./assets/hero.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Ферон Борисов — на главную">
+        <svg width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="10" fill="#1E2B42"/>
+          <path d="M12 18H52V24H12V18Z" fill="#F6F7F9"/>
+          <path d="M14 28H46V33H14V28Z" fill="#D9822B"/>
+          <path d="M14 38H34V44H14V38Z" fill="#34568B"/>
+          <circle cx="48" cy="41" r="6" fill="#D9822B"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">ФЕРОН</span>
+          <span class="brand-sub">БОРИСОВ · К. МАРКСА, 21</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Навигация по сайту">
+        <a href="#calc">Калькулятор BYN</a>
+        <a href="#systems">Системы и свет</a>
+        <a href="#gallery">Реализовано</a>
+        <a href="#process">Этапы монтажа</a>
+        <a href="#lead-form-section">Замер и контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375296779567">+375 (29) 677-95-67</a>
+        <a class="btn btn-tungsten btn-sm btn-magnetic" href="#lead-form-section">Вызвать замерщика</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню навигации"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#calc">Калькулятор потолка в BYN</a>
+        <a href="#systems">Профили и световые линии</a>
+        <a href="#gallery">Интерьеры и узлы</a>
+        <a href="#process">Этапы работы и FAQ</a>
+        <a href="#lead-form-section">Записаться на замер</a>
+        <a class="btn btn-tungsten" href="tel:+375296779567">Позвонить: +375 (29) 677-95-67</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- INTERACTIVE CONFIGURATOR FIRST HERO -->
+    <section class="hero" id="calc">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-container">
+        <div class="hero-meta">
+          <span>БОРИСОВ И РАЙОН · УЛ. КАРЛА МАРКСА, 21</span>
+          <span class="meta-line" aria-hidden="true"></span>
+          <span>ВЫЕЗД НА ЗАМЕР 0 BYN</span>
+        </div>
+
+        <div class="hero-layout">
+          <div class="hero-left">
+            <h1 class="hero-title">
+              Натяжные потолки <em>и архитектурный свет</em> под ключ в Борисове
+            </h1>
+            <p class="hero-subtitle">
+              Проектируем и монтируем матовые, сатиновые и теневые потолки со встроенными световыми линиями,
+              скрытыми нишами для штор и светильниками <strong>«Ферон»</strong>. Без пыли, с точной сметой в BYN до старта работ.
+            </p>
+
+            <div class="hero-cta-row">
+              <a class="btn btn-tungsten btn-magnetic" href="#lead-form-section">
+                <span>Записаться на бесплатный замер</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </a>
+              <a class="btn btn-outline-light" href="tel:+375296779567">
+                +375 (29) 677-95-67
+              </a>
+            </div>
+
+            <div class="hero-rule" aria-hidden="true"></div>
+
+            <dl class="hero-kpis">
+              <div>
+                <dt>Полотно с монтажом</dt>
+                <dd class="kpi-num">от 22 BYN/м²</dd>
+              </div>
+              <div>
+                <dt>Срок после замера</dt>
+                <dd class="kpi-num">1–2 дня</dd>
+              </div>
+              <div>
+                <dt>Гарантия на монтаж</dt>
+                <dd class="kpi-num">10 лет</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- HERO-INTEGRATED CONFIGURATOR -->
+          <div class="hero-configurator spotlight-card" aria-label="Калькулятор натяжного потолка и освещения в BYN">
+            <div class="cfg-head">
+              <span class="cfg-code">CONFIG // BYN-ESTIMATE</span>
+              <h2>Быстрый расчёт сметы</h2>
+            </div>
+
+            <div class="cfg-group">
+              <span class="cfg-label">1. Полотно и профиль</span>
+              <div class="cfg-canvases" id="cfg-canvases"></div>
+            </div>
+
+            <div class="cfg-group">
+              <div class="cfg-area-row">
+                <label class="cfg-label" for="cfg-area-range">2. Площадь помещения</label>
+                <span class="cfg-area-badge" id="cfg-area-value">18 м²</span>
+              </div>
+              <input
+                class="cfg-range"
+                id="cfg-area-range"
+                type="range"
+                min="8"
+                max="80"
+                step="1"
+                value="18"
+              />
+              <div class="cfg-range-scale" aria-hidden="true">
+                <span>8 м²</span>
+                <span>25 м²</span>
+                <span>50 м²</span>
+                <span>80 м²</span>
+              </div>
+            </div>
+
+            <div class="cfg-group">
+              <span class="cfg-label">3. Освещение и узлы примыкания</span>
+              <div class="cfg-options" id="cfg-options"></div>
+            </div>
+
+            <div class="cfg-result">
+              <div>
+                <span class="cfg-result-note">Ориентировочно с материалом и установкой · Замер в Борисове бесплатно</span>
+                <strong class="cfg-total" id="cfg-total">540 BYN</strong>
+              </div>
+              <button type="button" class="btn btn-tungsten btn-magnetic" id="apply-cfg-btn">
+                Закрепить расчёт
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>ТЕНЕВОЙ ПРОФИЛЬ EUROKRAAB</span>
+        <span>/</span>
+        <span>СВЕТОВЫЕ ЛИНИИ CRI 90+</span>
+        <span>/</span>
+        <span>СКРЫТЫЕ НИШИ ДЛЯ ШТОР</span>
+        <span>/</span>
+        <span>СВЕТИЛЬНИКИ ФЕРОН</span>
+        <span>/</span>
+        <span>БЕСПЛАТНЫЙ ЗАМЕР В БОРИСОВЕ</span>
+        <span>/</span>
+        <span>ТЕНЕВОЙ ПРОФИЛЬ EUROKRAAB</span>
+        <span>/</span>
+        <span>СВЕТОВЫЕ ЛИНИИ CRI 90+</span>
+        <span>/</span>
+        <span>СКРЫТЫЕ НИШИ ДЛЯ ШТОР</span>
+        <span>/</span>
+        <span>СВЕТИЛЬНИКИ ФЕРОН</span>
+        <span>/</span>
+        <span>БЕСПЛАТНЫЙ ЗАМЕР В БОРИСОВЕ</span>
+        <span>/</span>
+      </div>
+    </div>
+
+    <!-- LUMINOUS SYSTEMS SHOWCASE -->
+    <section class="section section-ivory" id="systems">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-mono">01 / ИНЖЕНЕРНЫЕ РЕШЕНИЯ</span>
+            <h2 class="section-title">Системы потолков и <em>света</em></h2>
+          </div>
+          <p class="section-lead">
+            Переключайте узлы, чтобы сравнить примыкания, стоимость в BYN и технические характеристики под вашу квартиру или дом в Борисове.
+          </p>
+        </div>
+
+        <div class="system-tabs" id="system-tabs" role="tablist" aria-label="Типы потолочных систем"></div>
+
+        <div class="system-stage">
+          <div class="system-blueprint spotlight-card">
+            <svg viewBox="0 0 600 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Инженерная схема узлов теневого потолка, световой линии и шторной ниши">
+              <defs>
+                <linearGradient id="indigoPanel" x1="0" y1="0" x2="600" y2="380" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#182336"/>
+                  <stop offset="100%" stop-color="#0E1521"/>
+                </linearGradient>
+                <radialGradient id="tungstenLight" cx="54%" cy="32%" r="48%">
+                  <stop offset="0%" stop-color="#D9822B" stop-opacity="0.45"/>
+                  <stop offset="100%" stop-color="#0E1521" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="600" height="380" fill="url(#indigoPanel)"/>
+              <rect width="600" height="380" fill="url(#tungstenLight)"/>
+              <!-- Blueprint grid -->
+              <g stroke="#34568B" stroke-opacity="0.28" stroke-width="1">
+                <line x1="60" y1="0" x2="60" y2="380"/>
+                <line x1="180" y1="0" x2="180" y2="380"/>
+                <line x1="300" y1="0" x2="300" y2="380"/>
+                <line x1="420" y1="0" x2="420" y2="380"/>
+                <line x1="540" y1="0" x2="540" y2="380"/>
+                <line x1="0" y1="76" x2="600" y2="76"/>
+                <line x1="0" y1="152" x2="600" y2="152"/>
+                <line x1="0" y1="228" x2="600" y2="228"/>
+                <line x1="0" y1="304" x2="600" y2="304"/>
+              </g>
+              <!-- Concrete slab top -->
+              <rect x="44" y="42" width="512" height="24" fill="#23324B" stroke="#4D6FA3" stroke-width="1.2"/>
+              <!-- Wall left -->
+              <rect x="44" y="66" width="32" height="270" fill="#1D2A3F" stroke="#4D6FA3" stroke-width="1.2"/>
+              <!-- Shadow gap 6mm -->
+              <rect x="76" y="102" width="12" height="20" fill="#090E16"/>
+              <path d="M88 118H276" stroke="#F6F7F9" stroke-width="4"/>
+              <!-- Recessed LED light line -->
+              <rect x="276" y="88" width="44" height="32" fill="#23324B" stroke="#D9822B" stroke-width="1.5"/>
+              <rect x="282" y="114" width="32" height="6" fill="#FFD394"/>
+              <path d="M282 120L248 250H348L314 120H282Z" fill="#D9822B" fill-opacity="0.18"/>
+              <!-- Continuation of canvas -->
+              <path d="M320 118H456" stroke="#F6F7F9" stroke-width="4"/>
+              <!-- Curtain niche -->
+              <path d="M456 118V72H536V190" stroke="#4D6FA3" stroke-width="2"/>
+              <rect x="478" y="66" width="36" height="12" fill="#34568B"/>
+              <line x1="488" y1="78" x2="488" y2="296" stroke="#D9822B" stroke-width="2" stroke-dasharray="5 4"/>
+              <line x1="504" y1="78" x2="504" y2="296" stroke="#F6F7F9" stroke-opacity="0.55" stroke-width="2"/>
+              <!-- Callout annotations -->
+              <text x="94" y="152" fill="#F6F7F9" font-family="IBM Plex Mono, monospace" font-size="12">6 MM ТЕНЕВОЙ ЗАЗОР</text>
+              <text x="234" y="284" fill="#FFD394" font-family="IBM Plex Mono, monospace" font-size="12">LED-ЛИНИЯ 3000K / 4000K</text>
+              <text x="410" y="328" fill="#B5C7E3" font-family="IBM Plex Mono, monospace" font-size="12">НИША ДЛЯ ШТОР</text>
+            </svg>
+          </div>
+
+          <div class="system-details spotlight-card" id="system-details">
+            <div class="system-badges">
+              <span class="sys-price" id="sys-price"></span>
+              <span class="sys-time" id="sys-time"></span>
+            </div>
+            <h3 id="sys-title"></h3>
+            <p id="sys-desc"></p>
+            <ul class="sys-specs" id="sys-specs"></ul>
+            <a class="btn btn-indigo btn-magnetic" href="#lead-form-section" id="sys-cta">
+              Заказать расчёт этого узла
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REAL PROJECT PHOTO + LUMINOUS GALLERY -->
+    <section class="section section-indigo" id="gallery">
+      <div class="container gallery-grid">
+        <div class="gallery-media">
+          <figure class="hero-frame spotlight-card">
+            <img
+              src="./assets/hero.jpg"
+              alt="Реализованный интерьер с матовым натяжным потолком, теневым зазором и световыми линиями"
+              width="1280"
+              height="720"
+            />
+            <figcaption class="hero-caption">
+              <span>Объект: гостиная 24 м²</span>
+              <strong>Матовое полотно + теневой профиль + трек</strong>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="gallery-copy">
+          <span class="eyebrow-mono eyebrow-tungsten">02 / КАЧЕСТВО И БЕЗОПАСНОСТЬ</span>
+          <h2 class="section-title title-light">
+            Аккуратный монтаж <em>без строительной пыли</em> и запаха
+          </h2>
+          <p class="section-lead lead-light">
+            Работаем по Борисову и району с проверенными сертифицированными полотнами MSD и безопасным газовым оборудованием. Мебель и стены остаются чистыми.
+          </p>
+
+          <div class="trust-grid">
+            <article class="trust-cell spotlight-card">
+              <strong>Чистый перфоратор</strong>
+              <p>Используем пылеудаление при бурении стен, чтобы сохранить готовую отделку и обои.</p>
+            </article>
+            <article class="trust-cell spotlight-card">
+              <strong>Свет из наличия</strong>
+              <p>Споты, треки и блоки питания подбираем на ул. Карла Маркса, 21 — не нужно искать электрику по всему городу.</p>
+            </article>
+            <article class="trust-cell spotlight-card">
+              <strong>Договор и смета в BYN</strong>
+              <p>Цена в белорусских рублях фиксируется после замера и не меняется в день монтажа.</p>
+            </article>
+            <article class="trust-cell spotlight-card">
+              <strong>Слив воды 24/7</strong>
+              <p>Сервисное обслуживание потолков в Борисове: аккуратный слив при затоплении сверху с сохранением полотна.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS & FAQ -->
+    <section class="section section-ivory" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-mono">03 / ЭТАПЫ РАБОТЫ</span>
+            <h2 class="section-title">От замера в Борисове <em>до тёплого света</em></h2>
+          </div>
+        </div>
+
+        <div class="process-track" id="process-track">
+          <div class="process-line-base" aria-hidden="true">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+
+          <article class="process-step">
+            <span class="step-code">01</span>
+            <h3>Предварительная смета</h3>
+            <p>Считаете базовый бюджет в калькуляторе или уточняете детали по телефону +375 (29) 677-95-67.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-code">02</span>
+            <h3>Бесплатный замер</h3>
+            <p>Мастер приезжает с каталогом полотен, образцами профилей и светильников, снимает лазерные размеры.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-code">03</span>
+            <h3>Подготовка освещения</h3>
+            <p>За 1–2 дня раскраиваем полотно по размерам и комплектуем закладные под ваши светильники и карнизы.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-code">04</span>
+            <h3>Монтаж за 1 день</h3>
+            <p>Разводим проводку, крепим профиль, натягиваем потолок, подключаем свет и убираем за собой.</p>
+          </article>
+        </div>
+
+        <div class="faq-block">
+          <h2 class="faq-heading">Частые вопросы перед заказом</h2>
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & LEAD FORM -->
+    <section class="section section-indigo" id="lead-form-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow-mono eyebrow-tungsten">04 / ЗАПИСЬ НА ЗАМЕР</span>
+          <h2 class="section-title title-light">
+            Вызовите замерщика <em>в Борисове бесплатно</em>
+          </h2>
+          <p class="section-lead lead-light">
+            Оставьте номер телефона — мастер приедет в удобное время с образцами полотен и светильников «Ферон», составит точную смету в BYN без обязательств.
+          </p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Прямой телефон</dt>
+              <dd><a href="tel:+375296779567">+375 (29) 677-95-67</a></dd>
+            </div>
+            <div>
+              <dt>Адрес в Борисове</dt>
+              <dd>г. Борисов, ул. Карла Маркса, 21</dd>
+            </div>
+            <div>
+              <dt>График работы</dt>
+              <dd>Пн–Сб: 09:00–20:00 · Вс: по предварительной записи</dd>
+            </div>
+            <div>
+              <dt>Выезд</dt>
+              <dd>Все районы Борисова и Борисовский район</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="contact-form-card spotlight-card">
+          <h3 class="form-card-title">Заявка на замер или подбор света</h3>
+          <p class="form-card-sub">Параметры из калькулятора подставляются автоматически.</p>
+
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-name"
+                name="name"
+                type="text"
+                placeholder="Например, Сергей"
+                required
+                minlength="2"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                data-phone-rb
+                placeholder="+375 (29) 677-95-67"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Параметры потолка или вопрос</label>
+              <input
+                class="ws-input"
+                id="lead-service"
+                name="service"
+                type="text"
+                placeholder="Например, теневой потолок 18 м² + световые линии"
+              />
+            </div>
+
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input
+                  class="ws-checkbox"
+                  id="lead-consent"
+                  name="consent"
+                  type="checkbox"
+                  value="1"
+                  required
+                />
+                <span>
+                  Даю согласие на обработку персональных данных в соответствии с
+                  <button type="button" class="ws-link-btn" data-open-privacy>
+                    Политикой конфиденциальности
+                  </button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+
+            <button class="ws-submit-btn btn-magnetic" type="submit">Оставить заявку</button>
+
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">«Ферон» · Натяжные потолки и светильники</strong>
+        <p class="footer-meta">г. Борисов, ул. Карла Маркса, 21 · Тел.: <a href="tel:+375296779567">+375 (29) 677-95-67</a></p>
+      </div>
+      <div class="footer-legal">
+        <button type="button" class="ws-link-btn footer-privacy-btn" data-open-privacy>Политика конфиденциальности</button>
+        <p class="demo-note">Демо-концепт (не является публичной офертой)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Фиксированная мобильная панель быстрого контакта -->
+  <nav class="ws-mobile-bar" aria-label="Быстрые действия">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375296779567">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-calc" href="#calc">Расчёт BYN</a>
+    <a class="ws-mobile-action ws-mobile-lead" href="#lead-form-section">Замер 0 BYN</a>
+  </nav>
+
+  <!-- Модальное окно Политики конфиденциальности (Закон РБ № 99-З) -->
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных» и определяет порядок обработки данных пользователей сайта.
+        </p>
+        <h3>1. Оператор персональных данных</h3>
+        <p>
+          Демонстрационный макет сайта для компании «Ферон» (г. Борисов, ул. Карла Маркса, 21, тел. +375 (29) 677-95-67).
+          При переходе в продакшн здесь размещаются полные реквизиты юрлица / ИП и УНП.
+        </p>
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, контактный телефон (+375) и параметры расчёта натяжного потолка или освещения;</li>
+          <li>Цель обработки — запись на бесплатный замер в Борисове и подготовка сметы в BYN.</li>
+        </ul>
+        <h3>3. Правовые основания и сроки хранения</h3>
+        <p>
+          Обработка осуществляется на основании добровольного согласия субъекта персональных данных (чекбокс под
+          формой) и прекращается после оказания консультации либо по вашему требованию.
+        </p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Нранэ — кафе, мангал и доставка еды в Червене | Октябрьская ул., 2Д</title>
+  <meta
+    name="description"
+    content="Кафе «Нранэ» в Червене (Октябрьская ул., 2Д): шашлык на берёзовых углях, горячие хачапури, банкетные сеты и быстрая доставка по городу в BYN. Тел. +375 (29) 624-38-09."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Нранэ — кафе и мангал-дом в Червене" />
+  <meta
+    property="og:description"
+    content="Живой огонь, свежие хачапури и доставка по Червеню от 35 минут. Прозрачное меню в BYN и онлайн-сборка заказа или брони стола."
+  />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Yeseva+One&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Кафе Нранэ — на главную">
+        <svg class="brand-mark" width="38" height="38" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#3B1C23"/>
+          <circle cx="32" cy="34" r="16" fill="#B84226"/>
+          <path d="M27 17L32 10L37 17L34 19H30L27 17Z" fill="#C89436"/>
+          <circle cx="27" cy="31" r="2.2" fill="#FAF4EB"/>
+          <circle cx="35" cy="30" r="2.2" fill="#FAF4EB"/>
+          <circle cx="31" cy="38" r="2.4" fill="#C89436"/>
+          <circle cx="38" cy="37" r="2" fill="#FAF4EB"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">НРАНЭ</span>
+          <span class="brand-sub">Червень · Октябрьская, 2Д</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Навигация по сайту">
+        <a href="#philosophy">О кухне</a>
+        <a href="#calc">Меню и заказ</a>
+        <a href="#banquets">Банкеты</a>
+        <a href="#process">Как работаем</a>
+        <a href="#lead-form-section">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375296243809">+375 (29) 624-38-09</a>
+        <a class="btn btn-ember btn-sm btn-magnetic" href="#lead-form-section">Забронировать</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню навигации"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#philosophy">О нашей кухне</a>
+        <a href="#calc">Меню и сборка заказа</a>
+        <a href="#banquets">Банкеты и зал</a>
+        <a href="#process">Как готовим и доставляем</a>
+        <a href="#lead-form-section">Контакты и бронь</a>
+        <a class="btn btn-ember" href="tel:+375296243809">Позвонить: +375 (29) 624-38-09</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- FULL-BLEED EDITORIAL HERO -->
+    <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="container hero-container">
+        <div class="hero-meta">
+          <span>ЧЕРВЕНЬ · ОКТЯБРЬСКАЯ УЛ., 2Д</span>
+          <span class="meta-line" aria-hidden="true"></span>
+          <span>ЕЖЕДНЕВНО 11:00–23:00</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              Живой мангал, тёплый хачапури и щедрый стол <em>в центре Червеня</em>
+            </h1>
+            <p class="hero-subtitle">
+              В кафе <strong>«Нранэ»</strong> мясо снимают с берёзовых углей прямо перед подачей, тесто
+              выпекают к вашему приходу, а горячий заказ привозят по всему Червеню в термосумках — без разогрева и компромиссов во вкусе.
+            </p>
+
+            <div class="hero-cta-row">
+              <a class="btn btn-ember btn-magnetic" href="#calc">
+                <span>Собрать заказ в BYN</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M5 12h14M13 5l7 7-7 7"/>
+                </svg>
+              </a>
+              <a class="btn btn-outline-light" href="tel:+375296243809">
+                Позвонить +375 (29) 624-38-09
+              </a>
+            </div>
+
+            <div class="hero-rule" aria-hidden="true"></div>
+
+            <dl class="hero-kpis">
+              <div>
+                <dt>Средняя доставка по городу</dt>
+                <dd class="kpi-num">35 мин</dd>
+              </div>
+              <div>
+                <dt>Бесплатно привозим от</dt>
+                <dd class="kpi-num">45 BYN</dd>
+              </div>
+              <div>
+                <dt>Посадочных мест в зале</dt>
+                <dd class="kpi-num">35 мест</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="hero-frame" aria-label="Авторская иллюстрация мангал-дома Нранэ">
+              <div class="hero-svg-wrap">
+                <svg class="editorial-art" viewBox="0 0 640 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Стол с гранатом, шашлыком на углях и горячим хачапури в кафе Нранэ">
+                  <defs>
+                    <linearGradient id="wineBg" x1="0" y1="0" x2="640" y2="720" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#3E1C24"/>
+                      <stop offset="55%" stop-color="#2A1419"/>
+                      <stop offset="100%" stop-color="#190B0E"/>
+                    </linearGradient>
+                    <radialGradient id="hearthGlow" cx="50%" cy="46%" r="52%">
+                      <stop offset="0%" stop-color="#B84226" stop-opacity="0.58"/>
+                      <stop offset="55%" stop-color="#C89436" stop-opacity="0.16"/>
+                      <stop offset="100%" stop-color="#190B0E" stop-opacity="0"/>
+                    </radialGradient>
+                    <linearGradient id="brassRim" x1="120" y1="90" x2="520" y2="620" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#E6BA65"/>
+                      <stop offset="50%" stop-color="#C89436"/>
+                      <stop offset="100%" stop-color="#7F5919"/>
+                    </linearGradient>
+                  </defs>
+                  <rect width="640" height="720" fill="url(#wineBg)"/>
+                  <rect width="640" height="720" fill="url(#hearthGlow)"/>
+                  <!-- Arch window & warm dining backdrop -->
+                  <path d="M90 650V260C90 132 193 48 320 48C447 48 550 132 550 260V650" stroke="url(#brassRim)" stroke-width="1.6" stroke-opacity="0.65"/>
+                  <path d="M116 650V268C116 155 207 74 320 74C433 74 524 155 524 268V650" stroke="#FAF4EB" stroke-width="0.8" stroke-opacity="0.18"/>
+                  <!-- Limestone platter -->
+                  <ellipse cx="320" cy="430" rx="206" ry="118" fill="#FAF4EB" fill-opacity="0.08" stroke="#C89436" stroke-opacity="0.45" stroke-width="1.4"/>
+                  <ellipse cx="320" cy="422" rx="184" ry="98" fill="#FAF4EB"/>
+                  <ellipse cx="320" cy="422" rx="164" ry="82" stroke="#E7DAC6" stroke-width="1.5"/>
+                  <!-- Lavash & herbs -->
+                  <path d="M174 428C194 378 265 362 325 368C392 374 446 392 464 432C446 472 378 486 312 482C236 478 184 462 174 428Z" fill="#EFE0C6"/>
+                  <path d="M196 426C222 396 286 382 340 388" stroke="#D5BC94" stroke-width="2" stroke-linecap="round"/>
+                  <!-- Skewers with seared meat & charred peppers -->
+                  <line x1="158" y1="366" x2="482" y2="452" stroke="#8C939A" stroke-width="3.5" stroke-linecap="round"/>
+                  <rect x="218" y="370" width="44" height="30" rx="11" transform="rotate(14 218 370)" fill="#7A2819"/>
+                  <rect x="272" y="384" width="46" height="32" rx="11" transform="rotate(14 272 384)" fill="#963420"/>
+                  <rect x="328" y="398" width="44" height="30" rx="11" transform="rotate(14 328 398)" fill="#6D2114"/>
+                  <rect x="382" y="412" width="40" height="28" rx="10" transform="rotate(14 382 412)" fill="#B84226"/>
+                  <line x1="170" y1="448" x2="474" y2="378" stroke="#9AA1A8" stroke-width="3.5" stroke-linecap="round"/>
+                  <rect x="224" y="416" width="42" height="28" rx="10" transform="rotate(-13 224 416)" fill="#8E301D"/>
+                  <rect x="278" y="404" width="44" height="30" rx="11" transform="rotate(-13 278 404)" fill="#B84226"/>
+                  <rect x="334" y="391" width="46" height="30" rx="11" transform="rotate(-13 334 391)" fill="#752416"/>
+                  <circle cx="404" cy="392" r="13" fill="#C89436"/>
+                  <!-- Khachapuri boat top right -->
+                  <g transform="translate(310 175)">
+                    <path d="M14 78C38 36 102 22 152 38C186 49 202 74 188 98C170 128 110 136 58 124C24 116 4 98 14 78Z" fill="#D59B49"/>
+                    <path d="M36 78C56 50 106 42 146 54C166 60 172 78 162 92C146 112 96 116 58 106C38 100 28 90 36 78Z" fill="#FAF0DA"/>
+                    <ellipse cx="104" cy="79" rx="18" ry="15" fill="#E39D28"/>
+                    <ellipse cx="99" cy="74" rx="6" ry="4" fill="#F9CF6E"/>
+                  </g>
+                  <!-- Pomegranate symbol of Nrane -->
+                  <g transform="translate(132 184)">
+                    <circle cx="52" cy="58" r="46" fill="#9D2926"/>
+                    <circle cx="40" cy="46" r="24" fill="#B84226" fill-opacity="0.55"/>
+                    <path d="M40 15L46 2L52 12L58 2L64 15H40Z" fill="#9D2926"/>
+                    <circle cx="72" cy="72" r="24" fill="#63151B"/>
+                    <circle cx="67" cy="67" r="4" fill="#E65A4E"/>
+                    <circle cx="77" cy="65" r="3.5" fill="#F27E6F"/>
+                    <circle cx="72" cy="77" r="4" fill="#E65A4E"/>
+                    <circle cx="81" cy="75" r="3.5" fill="#D63E36"/>
+                    <circle cx="64" cy="76" r="3.2" fill="#F27E6F"/>
+                  </g>
+                  <!-- Fresh pomegranate seeds & herbs -->
+                  <circle cx="204" cy="472" r="5" fill="#B82B2B"/>
+                  <circle cx="218" cy="482" r="4" fill="#D13C37"/>
+                  <circle cx="436" cy="462" r="5" fill="#B82B2B"/>
+                  <path d="M236 474C244 462 258 460 264 470C254 480 244 480 236 474Z" fill="#4C7341"/>
+                  <path d="M396 476C404 464 418 464 422 474C412 484 402 482 396 476Z" fill="#4C7341"/>
+                  <!-- Brass cutlery accents -->
+                  <rect x="130" y="574" width="380" height="1.5" fill="#C89436" fill-opacity="0.5"/>
+                  <text x="320" y="616" text-anchor="middle" fill="#FAF4EB" fill-opacity="0.82" font-family="Manrope, sans-serif" font-size="15" letter-spacing="5">МАНГАЛ · ВЫПЕЧКА · ЧЕРВЕНЬ</text>
+                </svg>
+              </div>
+              <figcaption class="hero-caption">
+                <span>Национальная и европейская кухня</span>
+                <strong>Угли разжигаем с 11:00</strong>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>ШАШЛЫК НА БЕРЁЗОВЫХ УГЛЯХ</span>
+        <span>·</span>
+        <span>ХАЧАПУРИ ИЗ ПЕЧИ</span>
+        <span>·</span>
+        <span>ДОСТАВКА ПО ЧЕРВЕНЮ ОТ 35 МИН</span>
+        <span>·</span>
+        <span>БАНКЕТЫ ДО 35 ГОСТЕЙ</span>
+        <span>·</span>
+        <span>ОКТЯБРЬСКАЯ УЛ., 2Д</span>
+        <span>·</span>
+        <span>ШАШЛЫК НА БЕРЁЗОВЫХ УГЛЯХ</span>
+        <span>·</span>
+        <span>ХАЧАПУРИ ИЗ ПЕЧИ</span>
+        <span>·</span>
+        <span>ДОСТАВКА ПО ЧЕРВЕНЮ ОТ 35 МИН</span>
+        <span>·</span>
+        <span>БАНКЕТЫ ДО 35 ГОСТЕЙ</span>
+        <span>·</span>
+        <span>ОКТЯБРЬСКАЯ УЛ., 2Д</span>
+        <span>·</span>
+      </div>
+    </div>
+
+    <!-- EDITORIAL STORY & SPLIT SHOWCASE -->
+    <section class="section section-paper" id="philosophy">
+      <div class="container split-showcase">
+        <div class="split-sticky">
+          <p class="section-kicker">Вкус и гостеприимство</p>
+          <h2 class="section-title">
+            Почему в <em>«Нранэ»</em> возвращаются семьями и заказывают на праздники
+          </h2>
+          <p class="section-lead">
+            Мы не держим готовый шашлык в мармитах. Когда вы звоните или оставляете заказ на сайте,
+            повар нанизывает маринованное мясо и отправляет его на жаркие угли — а пекарь в это время раскатывает тесто.
+          </p>
+
+          <div class="craft-art-card spotlight-card">
+            <svg viewBox="0 0 560 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Иллюстрация каменного мангала с живыми углями">
+              <defs>
+                <linearGradient id="stoneBg" x1="0" y1="0" x2="560" y2="320" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#2A1419"/>
+                  <stop offset="100%" stop-color="#170A0D"/>
+                </linearGradient>
+                <radialGradient id="emberGlow" cx="50%" cy="76%" r="55%">
+                  <stop offset="0%" stop-color="#E6642E" stop-opacity="0.88"/>
+                  <stop offset="48%" stop-color="#B84226" stop-opacity="0.45"/>
+                  <stop offset="100%" stop-color="#170A0D" stop-opacity="0"/>
+                </radialGradient>
+              </defs>
+              <rect width="560" height="320" rx="4" fill="url(#stoneBg)"/>
+              <rect width="560" height="320" rx="4" fill="url(#emberGlow)"/>
+              <!-- Stone grill hearth -->
+              <rect x="52" y="218" width="456" height="68" rx="4" fill="#321B20" stroke="#C89436" stroke-opacity="0.4"/>
+              <ellipse cx="280" cy="222" rx="196" ry="22" fill="#B84226" fill-opacity="0.72"/>
+              <ellipse cx="240" cy="224" rx="110" ry="12" fill="#F09436" fill-opacity="0.75"/>
+              <ellipse cx="345" cy="222" rx="88" ry="10" fill="#E85A2A" fill-opacity="0.78"/>
+              <!-- Smoke ribbons -->
+              <path d="M168 158C152 126 196 102 180 62" stroke="#FAF4EB" stroke-opacity="0.22" stroke-width="3" stroke-linecap="round"/>
+              <path d="M284 150C302 114 256 90 278 46" stroke="#FAF4EB" stroke-opacity="0.28" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M396 162C382 128 424 104 406 64" stroke="#FAF4EB" stroke-opacity="0.2" stroke-width="3" stroke-linecap="round"/>
+              <!-- Three parallel skewers over coals -->
+              <line x1="92" y1="184" x2="468" y2="184" stroke="#D1D5DB" stroke-width="3"/>
+              <rect x="148" y="168" width="44" height="32" rx="10" fill="#7C2617"/>
+              <rect x="202" y="166" width="46" height="34" rx="10" fill="#A13621"/>
+              <rect x="258" y="168" width="46" height="32" rx="10" fill="#822918"/>
+              <rect x="314" y="166" width="46" height="34" rx="10" fill="#B84226"/>
+              <rect x="370" y="169" width="42" height="30" rx="10" fill="#772315"/>
+              <!-- Sparks -->
+              <circle cx="212" cy="138" r="2.5" fill="#F6B951"/>
+              <circle cx="318" cy="118" r="2" fill="#F6B951"/>
+              <circle cx="362" cy="142" r="3" fill="#E6642E"/>
+              <circle cx="152" cy="126" r="2" fill="#E6642E"/>
+            </svg>
+            <div class="craft-art-caption">
+              <span>Честные порции</span>
+              <strong>Вес мяса указываем в готовом виде — от 250 до 320 г на шампуре</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="split-list">
+          <article class="editorial-note spotlight-card">
+            <span class="note-index">01</span>
+            <div>
+              <h3>Собственный маринад и берёзовый жар</h3>
+              <p>Отбираем охлаждённую свиную шею и куриное филе, выдерживаем в специях с луком и гранатовым соком без уксуса и жидкого дыма.</p>
+            </div>
+          </article>
+          <article class="editorial-note spotlight-card">
+            <span class="note-index">02</span>
+            <div>
+              <h3>Выпечка к столу с пылу с жару</h3>
+              <p>Аджарские лодочки, мегрельские лепёшки и кубдари достаём из печи за минуты до выезда курьера или подачи в зал.</p>
+            </div>
+          </article>
+          <article class="editorial-note spotlight-card">
+            <span class="note-index">03</span>
+            <div>
+              <h3>Быстрая доставка по всему Червеню</h3>
+              <p>При заказе от 45 BYN привезём бесплатно. Для меньших сумм доставка по городу — фиксированные 4 BYN, оплата картой или наличными.</p>
+            </div>
+          </article>
+          <article class="editorial-note spotlight-card">
+            <span class="note-index">04</span>
+            <div>
+              <h3>Удобный зал для встреч и семейных ужинов</h3>
+              <p>Уютный зал на Октябрьской, 2Д вмещает до 35 гостей. Можно заехать на обед или заранее забронировать столы под торжество.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE MENU TABS & LIVE ORDER BUILDER -->
+    <section class="section section-wine" id="calc">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <p class="section-kicker kicker-brass">Меню и расчёт в BYN</p>
+            <h2 class="section-title title-light">
+              Соберите заказ на доставку <em>или банкет</em>
+            </h2>
+          </div>
+          <p class="section-lead lead-light">
+            Переключайте разделы меню, добавляйте блюда кнопкой «+» и выберите формат получения. Итог автоматически перенесётся в заявку.
+          </p>
+        </div>
+
+        <div class="menu-tabs" id="menu-tabs" role="tablist" aria-label="Разделы меню кафе Нранэ"></div>
+
+        <div class="menu-builder-layout">
+          <div class="menu-stage" id="menu-stage">
+            <p class="menu-category-lead" id="menu-category-lead"></p>
+            <div class="menu-list" id="menu-list"></div>
+          </div>
+
+          <aside class="order-ledger spotlight-card" aria-label="Ваш предварительный заказ">
+            <div class="ledger-head">
+              <span class="ledger-kicker">Предзаказ · Червень</span>
+              <h3>Ваш стол / доставка</h3>
+            </div>
+
+            <div class="format-switch" id="format-switch" role="radiogroup" aria-label="Способ получения"></div>
+
+            <div class="order-items" id="order-items"></div>
+
+            <div class="ledger-totals">
+              <div class="ledger-line">
+                <span>Блюда</span>
+                <strong id="order-subtotal">0 BYN</strong>
+              </div>
+              <div class="ledger-line">
+                <span>Доставка по Червеню</span>
+                <strong id="order-delivery">0 BYN</strong>
+              </div>
+              <div class="ledger-total-row">
+                <span>Итого к оплате</span>
+                <strong class="ledger-total-price" id="order-total">0 BYN</strong>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-brass btn-full btn-magnetic" id="apply-order-btn">
+              Передать заказ в заявку
+            </button>
+            <p class="ledger-hint">
+              Или позвоните сразу на кухню: <a href="tel:+375296243809">+375 (29) 624-38-09</a>
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANQUET & REVIEWS EDITORIAL BAND -->
+    <section class="section section-paper" id="banquets">
+      <div class="container">
+        <div class="banquet-band">
+          <div class="banquet-copy">
+            <p class="section-kicker">Банкеты и праздники</p>
+            <h2 class="section-title">
+              Накроем стол на <em>день рождения, юбилей или встречу</em>
+            </h2>
+            <p class="section-lead">
+              Подберём мясные сеты, горячие хачапури и закуски из расчёта от 32 BYN на гостя. Всё готовим в день мероприятия и подаём вовремя — в нашем зале на Октябрьской, 2Д или с доставкой на ваш адрес.
+            </p>
+            <div class="banquet-facts">
+              <div>
+                <strong>До 35 гостей</strong>
+                <span>Комфортная рассадка в зале</span>
+              </div>
+              <div>
+                <strong>от 32 BYN / чел.</strong>
+                <span>Прозрачное меню без скрытых доплат</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="reviews-column">
+            <article class="review-quote spotlight-card">
+              <p>«Заказывали сет «Большой мангал» и аджарские хачапури на пятничный ужин в Червене. Привезли за 40 минут, мясо сочное и горячее, лаваш свежайший.»</p>
+              <footer>Ольга и Андрей · Червень</footer>
+            </article>
+            <article class="review-quote spotlight-card">
+              <p>«Отмечали день рождения на 18 человек на Октябрьской, 2Д. Очень душевная подача, всего хватило с запасом, счёт совпал с тем, что обсуждали заранее.»</p>
+              <footer>Дмитрий К. · Червенский район</footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS TIMELINE WITH SCRUB LINE + FAQ -->
+    <section class="section section-sand" id="process">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <p class="section-kicker">От звонка до горячего стола</p>
+            <h2 class="section-title">Как проходит <em>каждый заказ</em></h2>
+          </div>
+        </div>
+
+        <div class="process-track" id="process-track">
+          <div class="process-line-base" aria-hidden="true">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+
+          <article class="process-step">
+            <span class="step-num">I</span>
+            <h3>Выбираете блюда</h3>
+            <p>Собираете позиции в меню выше или называете пожелания администратору по телефону.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-num">II</span>
+            <h3>Разжигаем и печём</h3>
+            <p>Сразу ставим шампуры на берёзовые угли и отправляем хачапури в горячую печь.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-num">III</span>
+            <h3>Термоупаковка</h3>
+            <p>Укладываем мясо с луком и свежим лавашом в фольгированные боксы и термосумки.</p>
+          </article>
+          <article class="process-step">
+            <span class="step-num">IV</span>
+            <h3>Подача или доставка</h3>
+            <p>Привозим по Червеню от 35 минут или накрываем тёплый стол к вашему приходу.</p>
+          </article>
+        </div>
+
+        <div class="faq-block">
+          <h2 class="faq-heading">Частые вопросы гостей</h2>
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & LEAD FORM -->
+    <section class="section section-wine" id="lead-form-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="section-kicker kicker-brass">Ждём вас в Червене</p>
+          <h2 class="section-title title-light">
+            Закажите доставку или <em>забронируйте стол</em>
+          </h2>
+          <p class="section-lead lead-light">
+            Оставьте номер телефона — администратор кафе «Нранэ» перезвонит, подтвердит наличие столика или согласует время доставки по Червеню.
+          </p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Телефон кафе</dt>
+              <dd><a href="tel:+375296243809">+375 (29) 624-38-09</a></dd>
+            </div>
+            <div>
+              <dt>Адрес</dt>
+              <dd>г. Червень, Октябрьская ул., 2Д</dd>
+            </div>
+            <div>
+              <dt>Время работы</dt>
+              <dd>Ежедневно с 11:00 до 23:00</dd>
+            </div>
+            <div>
+              <dt>Оплата</dt>
+              <dd>BYN наличными и банковской картой (в зале и у курьера)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="contact-form-card spotlight-card">
+          <h3 class="form-card-title">Оформить заказ или бронь</h3>
+          <p class="form-card-sub">Укажите имя и телефон — мы сразу свяжемся с вами для подтверждения.</p>
+
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-name"
+                name="name"
+                type="text"
+                placeholder="Например, Елена"
+                required
+                minlength="2"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                data-phone-rb
+                placeholder="+375 (29) 624-38-09"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Состав заказа или детали брони</label>
+              <input
+                class="ws-input"
+                id="lead-service"
+                name="service"
+                type="text"
+                placeholder="Например, доставка шашлыка или стол на 4 персоны"
+              />
+            </div>
+
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input
+                  class="ws-checkbox"
+                  id="lead-consent"
+                  name="consent"
+                  type="checkbox"
+                  value="1"
+                  required
+                />
+                <span>
+                  Даю согласие на обработку персональных данных в соответствии с
+                  <button type="button" class="ws-link-btn" data-open-privacy>
+                    Политикой конфиденциальности
+                  </button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+
+            <button class="ws-submit-btn btn-magnetic" type="submit">Отправить заявку</button>
+
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong class="footer-brand">Кафе «Нранэ» · Червень</strong>
+        <p class="footer-meta">Октябрьская ул., 2Д · Ежедневно 11:00–23:00 · Тел.: <a href="tel:+375296243809">+375 (29) 624-38-09</a></p>
+      </div>
+      <div class="footer-legal">
+        <button type="button" class="ws-link-btn footer-privacy-btn" data-open-privacy>Политика конфиденциальности</button>
+        <p class="demo-note">Демо-концепт (не является публичной офертой)</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Фиксированная мобильная панель быстрого контакта -->
+  <nav class="ws-mobile-bar" aria-label="Быстрые действия">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375296243809">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-menu" href="#calc">Меню и цены</a>
+    <a class="ws-mobile-action ws-mobile-lead" href="#lead-form-section">Заказать</a>
+  </nav>
+
+  <!-- Модальное окно Политики конфиденциальности (Закон РБ № 99-З) -->
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных» и определяет порядок обработки данных посетителей сайта.
+        </p>
+        <h3>1. Оператор персональных данных</h3>
+        <p>
+          Демонстрационный макет сайта для кафе «Нранэ» (г. Червень, Октябрьская ул., 2Д, тел. +375 (29) 624-38-09).
+          В рабочей версии здесь указываются точные реквизиты организации и УНП.
+        </p>
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, контактный телефон (+375) и комментарий по заказу или бронированию столика;</li>
+          <li>Цель обработки — обратная связь, подтверждение доставки по Червеню и бронирование.</li>
+        </ul>
+        <h3>3. Правовые основания и сроки хранения</h3>
+        <p>
+          Обработка осуществляется на основании добровольного согласия субъекта персональных данных (чекбокс под
+          формой) и прекращается после выполнения заказа или по вашему требованию.
+        </p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
