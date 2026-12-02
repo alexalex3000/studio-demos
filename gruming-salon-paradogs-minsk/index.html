@@ -1,435 +1,387 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8" />
+  <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Груминг-салон «ParaDogs» — Малиновка, Минск | Цены в BYN</title>
-  <meta
-    name="description"
-    content="Уютный груминг-салон «ParaDogs» в Минске (ул. Яна Чечота, 44, м. Малиновка): стрижка собак и кошек без стресса и наркоза. Калькулятор стоимости в BYN."
-  />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Груминг-салон «ParaDogs» — ул. Яна Чечота, 44, Минск" />
-  <meta
-    property="og:description"
-    content="Бережный уход за собаками и кошками в Малиновке: гигиена, модельные стрижки, экспресс-линька. Рассчитайте цену в BYN онлайн."
-  />
-  <meta property="og:image" content="./favicon.svg" />
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <title>ParaDogs — Груминг-салон в Минске (ул. Яна Чечота, 44)</title>
+  <meta name="description" content="Груминг-салон ParaDogs в Минске, ул. Яна Чечота, 44 (м. Малиновка). Стрижка шпица, йорка, пуделя, экспресс-линька для котов и крупных собак. Рейтинг 5.0 на Яндекс.Картах." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Yeseva+One&display=swap"
-    rel="stylesheet"
-  />
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./styles.css" />
-  <script src="./site.config.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
-  <script src="./app.js" defer></script>
 </head>
 <body>
-  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
-  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
 
-  <header class="site-header" id="top">
+  <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="ParaDogs — на главную">
-        <span class="brand-badge" aria-hidden="true">
-          <svg width="34" height="34" viewBox="0 0 36 36" fill="none">
-            <rect width="36" height="36" rx="11" fill="#1F2D27"/>
-            <circle cx="12" cy="14" r="2.5" fill="#DCE6DF"/>
-            <circle cx="18" cy="10.5" r="2.5" fill="#DCE6DF"/>
-            <circle cx="24" cy="14" r="2.5" fill="#DCE6DF"/>
-            <path d="M11 23C11 19 14 16 18 16C22 16 25 19 25 23C25 26 22 27.5 18 27.5C14 27.5 11 26 11 23Z" fill="#C97A4A"/>
-          </svg>
-        </span>
-        <span class="brand-copy">
-          <strong>ParaDogs</strong>
-          <span>Минск · м. Малиновка</span>
+      <a href="#top" class="brand">
+        <img src="./assets/logo-paradogs.jpg" alt="Логотип ParaDogs" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-wordmark">PARA<span class="red">DOG</span>S</span>
+          <small>Груминг-салон • Минск</small>
         </span>
       </a>
 
-      <nav class="main-nav" aria-label="Разделы салона">
-        <a href="#calc">Калькулятор BYN</a>
-        <a href="#standards">Уход и породы</a>
+      <nav class="nav" aria-label="Навигация">
+        <a href="#services">Услуги и цены</a>
+        <a href="#craft">Подход</a>
         <a href="#process">Как проходит визит</a>
-        <a href="#lead-form-section">Запись</a>
+        <a href="#builder">Онлайн-запись</a>
+        <a href="#faq">Вопросы</a>
+        <a href="#contacts">Контакты</a>
       </nav>
 
       <div class="header-actions">
-        <a class="header-phone" href="tel:+375298511064">+375 (29) 851-10-64</a>
-        <a class="btn btn-primary btn-sm" href="#lead-form-section">Записать питомца</a>
-        <button
-          type="button"
-          class="menu-toggle"
-          id="menu-toggle"
-          aria-expanded="false"
-          aria-controls="mobile-drawer"
-          aria-label="Открыть меню"
-        >
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </div>
-
-    <div class="mobile-drawer" id="mobile-drawer" hidden>
-      <div class="container mobile-drawer-inner">
-        <a href="#calc" class="drawer-link">Калькулятор стоимости в BYN</a>
-        <a href="#standards" class="drawer-link">Стандарты ухода и породы</a>
-        <a href="#process" class="drawer-link">Этапы визита и FAQ</a>
-        <a href="#lead-form-section" class="drawer-link">Адрес и запись</a>
-        <a href="tel:+375298511064" class="btn btn-primary drawer-cta">Позвонить: +375 (29) 851-10-64</a>
+        <a href="tel:+375298511064" class="phone-link">+375 (29) 851-10-64</a>
+        <a href="#builder" class="btn btn-primary btn-sm magnetic">Записаться</a>
       </div>
     </div>
   </header>
 
-  <main id="main-content">
-    <!-- HERO -->
+  <main id="top">
     <section class="hero">
-      <div class="container">
-        <div class="hero-top-line">
-          <span>УЛ. ЯНА ЧЕЧОТА, 44 · М. МАЛИНОВКА</span>
-          <span class="meta-line" aria-hidden="true"></span>
-          <span>СОБАКИ И КОШКИ · ОТ 55 BYN</span>
-        </div>
-
-        <div class="hero-split">
-          <div class="hero-copy">
-            <h1 class="hero-title">
-              Бережный груминг в Малиновке — без стресса и спешки
-            </h1>
-            <p class="hero-lead">
-              В салоне <strong>«ParaDogs»</strong> на ул. Яна Чечота, 44 встречаем хвостиков без громкой суеты,
-              подбираем мягкую косметику под тип шерсти и фиксируем понятную цену в <strong>BYN</strong> до начала работы.
-            </p>
-
-            <div class="hero-cta-row">
-              <a class="btn btn-primary btn-magnetic" href="#calc">
-                <span>Рассчитать комплекс в BYN</span>
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
-                  <path d="M5 12h14M13 5l7 7-7 7"/>
-                </svg>
-              </a>
-              <a class="btn btn-soft" href="tel:+375298511064">Позвонить администратору</a>
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow hero-stagger">Минск • ул. Яна Чечота, 44 • м. Малиновка</span>
+          <h1 class="hero-stagger">Бережный груминг <span class="accent">без стресса</span> и седации</h1>
+          <p class="hero-lead hero-stagger">
+            Породные стрижки шпицев, йорков и пуделей, экспресс-линька для котов, мейн-кунов и крупных собак. Рейтинг 5.0 на Яндекс.Картах за спокойную атмосферу и чистоту.
+          </p>
+          <div class="hero-cta hero-stagger">
+            <a href="#builder" class="btn btn-primary magnetic">Рассчитать и записаться</a>
+            <a href="tel:+375298511064" class="btn btn-secondary magnetic">Позвонить мастеру</a>
+          </div>
+          <div class="hero-rule"></div>
+          <div class="hero-stats">
+            <div class="hero-stat hero-stagger">
+              <strong>5.0 ★</strong>
+              <span><span class="counter" data-target="114">114</span> оценок на Яндекс.Картах</span>
             </div>
-
-            <div class="hero-kpis">
-              <div class="kpi-pill">
-                <strong class="sig-num">90 мин</strong>
-                <span>средний полный уход</span>
-              </div>
-              <div class="kpi-pill">
-                <strong class="sig-num">0</strong>
-                <span>седативных средств</span>
-              </div>
-              <div class="kpi-pill">
-                <strong class="sig-num">5 мин</strong>
-                <span>от ст. м. Малиновка</span>
-              </div>
+            <div class="hero-stat hero-stagger">
+              <strong><span class="counter" data-target="83">83</span></strong>
+              <span>Реальных отзыва владельцев</span>
+            </div>
+            <div class="hero-stat hero-stagger">
+              <strong>10:00–20:00</strong>
+              <span>Ежедневно, по записи</span>
             </div>
           </div>
+        </div>
 
-          <div class="hero-visual">
-            <figure class="arch-card spotlight-card">
-              <svg class="boutique-svg" viewBox="0 0 560 580" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Иллюстрация уютной груминг-студии ParaDogs в Малиновке">
-                <rect width="560" height="580" rx="28" fill="#DCE6DF"/>
-                <path d="M58 524V242C58 124 157 40 280 40C403 40 502 124 502 242V524H58Z" fill="#FBF8F3"/>
-                <!-- Eucalyptus botanical accents -->
-                <path d="M126 420C114 344 128 274 166 212" stroke="#3B5A4C" stroke-width="2.5" stroke-linecap="round"/>
-                <ellipse cx="116" cy="340" rx="18" ry="10" transform="rotate(-24 116 340)" fill="#8FA899"/>
-                <ellipse cx="144" cy="296" rx="18" ry="10" transform="rotate(24 144 296)" fill="#8FA899"/>
-                <ellipse cx="128" cy="252" rx="16" ry="9" transform="rotate(-20 128 252)" fill="#6C8B79"/>
-                <!-- Minimalist warm dog silhouette -->
-                <path d="M214 440C214 378 232 326 276 312C264 296 254 270 258 238C262 204 288 184 318 188C346 192 368 214 368 244C368 264 360 284 348 298C392 314 416 364 416 440H214Z" fill="#C97A4A"/>
-                <circle cx="294" cy="240" r="5" fill="#1F2D27"/>
-                <circle cx="332" cy="240" r="5" fill="#1F2D27"/>
-                <ellipse cx="313" cy="256" rx="9" ry="6" fill="#1F2D27"/>
-                <path d="M244 218C236 188 248 164 268 170C278 174 282 192 276 214" fill="#9E572E"/>
-                <path d="M382 218C390 188 378 164 358 170C348 174 344 192 350 214" fill="#9E572E"/>
-                <!-- Linen grooming table -->
-                <rect x="116" y="440" width="328" height="22" rx="11" fill="#1F2D27"/>
-                <rect x="164" y="462" width="12" height="58" fill="#1F2D27"/>
-                <rect x="384" y="462" width="12" height="58" fill="#1F2D27"/>
-                <!-- Soft tag -->
-                <rect x="292" y="96" width="184" height="54" rx="16" fill="#1F2D27"/>
-                <text x="384" y="121" text-anchor="middle" fill="#FBF8F3" font-family="sans-serif" font-size="12" font-weight="600">ЯНА ЧЕЧОТА, 44</text>
-                <text x="384" y="139" text-anchor="middle" fill="#DCE6DF" font-family="sans-serif" font-size="11">МАЛИНОВКА · МИНСК</text>
-              </svg>
-              <figcaption class="arch-caption">
-                <span>Тёплый приём по предварительной записи</span>
-                <span>Кварцевание и стерилизация после каждого гостя</span>
-              </figcaption>
-            </figure>
+        <div class="hero-media">
+          <div class="reveal-frame hero-photo-frame hero-reveal">
+            <img src="./assets/hero-grooming.jpg" alt="Ухоженный шпиц в груминг-салоне ParaDogs" class="hero-img-zoom" />
+          </div>
+          <div class="hero-float-card hero-parallax-card">
+            <strong>Подъезд 1 • 1-й этаж</strong>
+            <span>5 минут от ст. м. Малиновка, удобная парковка во дворе</span>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- MARQUEE -->
     <div class="marquee-band" aria-hidden="true">
-      <div class="marquee-track">
-        <span>БЕЗ НАРКОЗА И ЖЁСТКОЙ ФИКСАЦИИ</span>
-        <span>•</span>
-        <span>ДЕЛИКАТНАЯ КОСМЕТИКА ДЛЯ ЧУВСТВИТЕЛЬНОЙ КОЖИ</span>
-        <span>•</span>
-        <span>ЭКСПРЕСС-ЛИНЬКА И ВЫЧЁСЫВАНИЕ</span>
-        <span>•</span>
-        <span>УЛЬТРАЗВУКОВАЯ ЧИСТКА ЗУБОВ</span>
-        <span>•</span>
-        <span>БЕЗ НАРКОЗА И ЖЁСТКОЙ ФИКСАЦИИ</span>
-        <span>•</span>
-        <span>ДЕЛИКАТНАЯ КОСМЕТИКА ДЛЯ ЧУВСТВИТЕЛЬНОЙ КОЖИ</span>
-        <span>•</span>
-        <span>ЭКСПРЕСС-ЛИНЬКА И ВЫЧЁСЫВАНИЕ</span>
-        <span>•</span>
-        <span>УЛЬТРАЗВУКОВАЯ ЧИСТКА ЗУБОВ</span>
-        <span>•</span>
+      <div class="marquee-track" id="marqueeTrack">
+        <div class="marquee-group">
+          <span>Без седации и успокоительных</span><span class="marquee-dot">✦</span>
+          <span>Собаки и кошки любых пород</span><span class="marquee-dot">✦</span>
+          <span>Экспресс-линька</span><span class="marquee-dot">✦</span>
+          <span>Рейтинг 5.0 на картах</span><span class="marquee-dot">✦</span>
+          <span>Яна Чечота, 44</span><span class="marquee-dot">✦</span>
+        </div>
+        <div class="marquee-group">
+          <span>Без седации и успокоительных</span><span class="marquee-dot">✦</span>
+          <span>Собаки и кошки любых пород</span><span class="marquee-dot">✦</span>
+          <span>Экспресс-линька</span><span class="marquee-dot">✦</span>
+          <span>Рейтинг 5.0 на картах</span><span class="marquee-dot">✦</span>
+          <span>Яна Чечота, 44</span><span class="marquee-dot">✦</span>
+        </div>
       </div>
     </div>
 
-    <!-- CONFIGURATOR -->
-    <section class="section" id="calc">
+    <section id="services" class="section">
       <div class="container">
         <div class="section-head">
-          <div>
-            <span class="eyebrow-tag">Калькулятор ухода · BYN</span>
-            <h2 class="section-title">Подберите программу под размер и шерсть питомца</h2>
+          <div class="section-title-wrap">
+            <span class="eyebrow">Прайс-лист салона</span>
+            <h2>Услуги и цены в BYN</h2>
           </div>
-          <p class="section-lead">
-            Узнайте ориентировочную стоимость и длительность визита заранее — затем перенесите выбор в форму записи.
+          <p class="section-subtitle">
+            Актуальный прайс салона. Выберите нужную категорию и нажмите «Выбрать» для мгновенного расчёта записи.
           </p>
         </div>
 
-        <div class="calc-layout">
-          <div class="calc-controls">
-            <div class="calc-block">
-              <h3 class="calc-step-title">1. Размер собаки или кошка</h3>
-              <div class="choice-grid" id="pet-options"></div>
-            </div>
+        <div class="tabs" role="tablist" aria-label="Категории услуг">
+          <button class="tab-btn active" type="button" data-category="dogs" role="tab" aria-selected="true">Для собак</button>
+          <button class="tab-btn" type="button" data-category="cats" role="tab" aria-selected="false">Для кошек</button>
+          <button class="tab-btn" type="button" data-category="hygiene" role="tab" aria-selected="false">Когти и доп. уход</button>
+        </div>
 
-            <div class="calc-block">
-              <h3 class="calc-step-title">2. Программа ухода</h3>
-              <div class="program-grid" id="program-options"></div>
-            </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
 
-            <div class="calc-block">
-              <h3 class="calc-step-title">3. Дополнительные заботы</h3>
-              <div class="addon-list" id="addon-options"></div>
-            </div>
+    <section id="craft" class="section section-alt">
+      <div class="container craft-grid">
+        <div class="craft-photos">
+          <div class="reveal-frame craft-photo scrub-reveal">
+            <img src="./assets/poodle-portrait.jpg" alt="Абрикосовый пудель после стрижки" class="scrub-parallax" />
           </div>
+          <div class="reveal-frame craft-photo offset scrub-reveal">
+            <img src="./assets/cat-grooming.jpg" alt="Экспресс-линька британской кошки" class="scrub-parallax" />
+          </div>
+        </div>
 
-          <aside class="calc-summary spotlight-card">
-            <div>
-              <div class="summary-top">
-                <span>Ваш персональный расчёт</span>
-                <span class="time-chip" id="calc-time">~60 мин</span>
+        <div>
+          <div class="section-title-wrap">
+            <span class="eyebrow">Забота и безопасность</span>
+            <h2>Спокойный приём без спешки и очередей</h2>
+          </div>
+          <ul class="craft-list">
+            <li class="stagger-item spotlight-card">
+              <span class="craft-num">01</span>
+              <div>
+                <strong>Никаких успокоительных</strong>
+                <span>Находим мягкий контакт даже с тревожными питомцами — без седации и грубости.</span>
               </div>
+            </li>
+            <li class="stagger-item spotlight-card">
+              <span class="craft-num">02</span>
+              <div>
+                <strong>Купание и сушка в 3 этапа</strong>
+                <span>Очищающий и увлажняющий шампунь, маска для лёгкого вычёсывания подшёрстка и деликатная сушка.</span>
+              </div>
+            </li>
+            <li class="stagger-item spotlight-card">
+              <span class="craft-num">03</span>
+              <div>
+                <strong>Индивидуальное время записи</strong>
+                <span>В кабинете нет посторонних животных и лишнего шума — питомец чувствует себя уверенно.</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-              <dl class="summary-details">
-                <div>
-                  <dt>Питомец</dt>
-                  <dd id="sum-pet">Мини до 5 кг</dd>
-                </div>
-                <div>
-                  <dt>Программа</dt>
-                  <dd id="sum-program">Гигиена</dd>
-                </div>
-                <div>
-                  <dt>Что входит</dt>
-                  <dd id="sum-desc">Купание в два этапа, сушка, лапы, уши и когти</dd>
-                </div>
-                <div>
-                  <dt>Доп. уход</dt>
-                  <dd id="sum-addons">Не выбрано</dd>
-                </div>
-              </dl>
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Как проходит визит</span>
+            <h2>4 шага до ухоженного питомца</h2>
+          </div>
+          <p class="section-subtitle">
+            Продуманный процесс от знакомства с мастером до счастливого возвращения домой.
+          </p>
+        </div>
+
+        <div class="process-wrap">
+          <div class="process-line-track" aria-hidden="true">
+            <div class="process-line-fill" id="processLineFill"></div>
+          </div>
+          <div class="process-grid">
+            <article class="process-step stagger-card spotlight-card">
+              <span class="step-idx">01</span>
+              <h3>Запись и осмотр</h3>
+              <p>Уточняем породу, возраст, состояние шерсти и желаемую длину стрижки.</p>
+            </article>
+            <article class="process-step stagger-card spotlight-card">
+              <span class="step-idx">02</span>
+              <h3>Вычёсывание и спа</h3>
+              <p>Разбираем колтуны, моем профессиональной косметикой с маской и сушим компрессором.</p>
+            </article>
+            <article class="process-step stagger-card spotlight-card">
+              <span class="step-idx">03</span>
+              <h3>Стрижка и гигиена</h3>
+              <p>Оформляем породный силуэт или удобную домашнюю форму, стрижём когти, чистим уши.</p>
+            </article>
+            <article class="process-step stagger-card spotlight-card">
+              <span class="step-idx">04</span>
+              <h3>Финальный штрих</h3>
+              <p>Наносим лёгкий парфюм по желанию и даём рекомендации по домашнему расчёсыванию.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="builder" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Онлайн-запись</span>
+            <h2>Рассчитать визит в ParaDogs</h2>
+          </div>
+          <p class="section-subtitle">
+            Выберите питомца, размер и услугу — мастер перезвонит для подтверждения точного окошка.
+          </p>
+        </div>
+
+        <div class="builder-grid">
+          <form class="builder-card" id="orderForm" novalidate>
+            <div class="form-field stagger-form">
+              <span class="field-label">1. Кто придёт на груминг?</span>
+              <div class="chip-group" id="petTypeChips">
+                <button type="button" class="chip active" data-pet="dog">Собака</button>
+                <button type="button" class="chip" data-pet="cat">Кошка</button>
+              </div>
             </div>
 
-            <div class="summary-bottom">
-              <div class="price-box">
-                <span>Итого ориентировочно</span>
-                <strong class="total-byn" id="calc-total">55 BYN</strong>
+            <div class="form-field stagger-form" id="sizeGroup">
+              <span class="field-label">2. Размер собаки</span>
+              <div class="chip-group" id="petSizeChips">
+                <button type="button" class="chip active" data-size="small">До 8 кг (мини)</button>
+                <button type="button" class="chip" data-size="medium">8–20 кг (средняя)</button>
+                <button type="button" class="chip" data-size="large">Более 20 кг (крупная)</button>
               </div>
-              <button type="button" class="btn btn-primary btn-magnetic btn-full" id="apply-care-btn">
-                Записать питомца с этим расчётом
-              </button>
             </div>
+
+            <div class="form-field stagger-form">
+              <label class="field-label" for="serviceSelect" id="stepServiceLabel">3. Выберите услугу</label>
+              <select class="select" id="serviceSelect"></select>
+            </div>
+
+            <div class="form-2col form-field stagger-form">
+              <div>
+                <label class="field-label" for="clientName">Ваше имя</label>
+                <input class="input" type="text" id="clientName" placeholder="Например, Анна" required />
+              </div>
+              <div>
+                <label class="field-label" for="petBreed">Порода и кличка</label>
+                <input class="input" type="text" id="petBreed" placeholder="Шпиц, Арчи" />
+              </div>
+            </div>
+
+            <div class="form-field stagger-form">
+              <label class="field-label" for="clientPhone">Телефон для подтверждения (+375)</label>
+              <input class="input" type="tel" id="clientPhone" placeholder="+375 (29) ___-__-__" autocomplete="tel" required />
+            </div>
+
+            <div class="consent-row stagger-form">
+              <input type="checkbox" id="consentCheck" checked />
+              <label for="consentCheck">
+                Согласен на обработку персональных данных согласно
+                <button type="button" class="consent-link" id="openPrivacyBtn">Политике конфиденциальности (Закон РБ № 99-З)</button>.
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary magnetic stagger-form" style="width: 100%;">Отправить заявку на запись</button>
+            <div class="order-feedback" id="orderFeedback" role="status"></div>
+          </form>
+
+          <aside class="summary-panel desktop-counter-scrub" aria-label="Предварительный расчёт">
+            <h3>Предварительный расчёт</h3>
+            <ul class="summary-rows">
+              <li><span>Питомец</span><strong id="sumPet">Собака (до 8 кг)</strong></li>
+              <li><span>Услуга</span><strong id="sumService">Стрижка шпица</strong></li>
+              <li><span>Длительность</span><strong id="sumDuration">~90–120 мин</strong></li>
+              <li><span>Адрес салона</span><strong>ул. Яна Чечота, 44</strong></li>
+            </ul>
+            <div class="summary-price-box">
+              <span>Ориентировочно</span>
+              <strong><span id="sumPrice">70–80</span> BYN</strong>
+            </div>
+            <p class="summary-hint">
+              Точная цена зависит от породы, размера и состояния шерсти (наличия колтунов). Приём ведётся по предварительной записи.
+            </p>
           </aside>
         </div>
       </div>
     </section>
 
-    <!-- SPLIT SHOWCASE -->
-    <section class="section section-sage" id="standards">
-      <div class="container split-showcase">
-        <div class="split-sticky">
-          <span class="eyebrow-tag">Подход салона</span>
-          <h2 class="section-title">Спокойная атмосфера и внимание к деталям</h2>
-          <p class="section-lead">
-            Каждая порода требует своей температуры сушки, гребня и линии среза. Мы не ставим поток из 10 собак подряд — каждому хвостику выделяем спокойное окно.
-          </p>
-          <figure class="care-card-svg">
-            <svg viewBox="0 0 520 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Протокол стерилизации и бережного купания в ParaDogs">
-              <rect width="520" height="320" rx="22" fill="#1F2D27"/>
-              <circle cx="430" cy="70" r="88" fill="#2B3E35"/>
-              <rect x="32" y="34" width="160" height="30" rx="15" fill="#DCE6DF"/>
-              <text x="112" y="54" text-anchor="middle" fill="#1F2D27" font-family="sans-serif" font-size="12" font-weight="700">СТАНДАРТ PARADOGS</text>
-              <text x="32" y="114" fill="#FBF8F3" font-family="serif" font-size="26">3 ступени чистоты</text>
-              <text x="32" y="156" fill="#DCE6DF" font-family="sans-serif" font-size="14">01 · Дезинфекция стола и ванны после визита</text>
-              <text x="32" y="190" fill="#DCE6DF" font-family="sans-serif" font-size="14">02 · Сухожар и УФ-шкаф для ножниц и ножей</text>
-              <text x="32" y="224" fill="#DCE6DF" font-family="sans-serif" font-size="14">03 · Мягкая косметика с pH под кожу собак</text>
-              <rect x="32" y="254" width="210" height="34" rx="10" fill="#C97A4A"/>
-              <text x="137" y="276" text-anchor="middle" fill="#FFFFFF" font-family="sans-serif" font-size="13" font-weight="600">Малиновка · без суеты</text>
-            </svg>
-          </figure>
-        </div>
-
-        <div class="rituals-stack" id="rituals-list"></div>
-      </div>
-    </section>
-
-    <!-- PROCESS & FAQ -->
-    <section class="section" id="process">
+    <section id="faq" class="section">
       <div class="container">
         <div class="section-head">
-          <div>
-            <span class="eyebrow-tag">Визит шаг за шагом</span>
-            <h2 class="section-title">Как проходит встреча в «ParaDogs»</h2>
+          <div class="section-title-wrap">
+            <span class="eyebrow">Полезно знать</span>
+            <h2>Частые вопросы</h2>
           </div>
+          <p class="section-subtitle">
+            Подготовка к первому визиту и правила комфортного груминга.
+          </p>
         </div>
 
-        <div class="process-track" id="process-track">
-          <div class="process-line" aria-hidden="true">
-            <div class="process-line-fill" id="process-line-fill"></div>
-          </div>
-          <div class="process-grid">
-            <article class="process-step">
-              <span class="step-badge">01</span>
-              <h3>Знакомство 5 минут</h3>
-              <p>Осматриваем шерсть и кожу, согласуем длину стрижки и уточняем особенности характера.</p>
-            </article>
-            <article class="process-step">
-              <span class="step-badge">02</span>
-              <h3>Тёплая ванна в 2 этапа</h3>
-              <p>Очищаем кожу мягким шампунем, наносим бальзам или увлажняющую маску по типу шерсти.</p>
-            </article>
-            <article class="process-step">
-              <span class="step-badge">03</span>
-              <h3>Тихая сушка и вычёсывание</h3>
-              <p>Сушим тёплым потоком с плавным стартом, чтобы не пугать уши чувствительных пород.</p>
-            </article>
-            <article class="process-step">
-              <span class="step-badge">04</span>
-              <h3>Стрижка, когти и фото</h3>
-              <p>Придаём аккуратный силуэт, полируем когти и сообщаем вам по телефону о готовности.</p>
-            </article>
-          </div>
-        </div>
+        <div class="faq-list" id="faqList">
+          <article class="faq-item stagger-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Используете ли вы седацию или успокоительные?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>Нет, никогда. Мы работаем с животными любого темперамента бережно и без медикаментов — даём время освоиться и делаем паузы при необходимости.</p>
+              </div>
+            </div>
+          </article>
 
-        <div class="faq-block">
-          <h3 class="faq-title">Вопросы хозяев перед первым визитом</h3>
-          <div class="faq-list" id="faq-list"></div>
+          <article class="faq-item stagger-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Сколько времени занимает комплексный уход?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>В среднем от 75 до 130 минут в зависимости от породы, густоты подшёрстка и наличия колтунов. Подрезание когтей занимает около 15 минут.</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item stagger-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Нужно ли мыть питомца дома перед приходом?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body">
+              <div class="faq-body-inner">
+                <p>Нет, полноценное трёхэтапное купание профессиональной косметикой с маской уже входит в комплексный уход и экспресс-линьку.</p>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section class="section section-forest" id="lead-form-section">
-      <div class="container contact-grid">
-        <div class="contact-copy">
-          <span class="eyebrow-tag eyebrow-light">Минск · Малиновка</span>
-          <h2 class="section-title title-light">Запишитесь на удобное время</h2>
-          <p class="contact-lead">
-            Оставьте имя и номер телефона — администратор свяжется с вами, подскажет свободные окна и подтвердит стоимость в BYN.
+    <section id="contacts" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-wrap">
+            <span class="eyebrow">Контакты</span>
+            <h2>Как записаться и добраться</h2>
+          </div>
+          <p class="section-subtitle">
+            5 минут пешком от ст. м. «Малиновка», ул. Яна Чечота, 44, подъезд 1.
           </p>
-
-          <dl class="contact-list">
-            <div>
-              <dt>Адрес салона</dt>
-              <dd>г. Минск, ул. Яна Чечота, 44 (5 минут от м. Малиновка)</dd>
-            </div>
-            <div>
-              <dt>Телефон</dt>
-              <dd><a href="tel:+375298511064">+375 (29) 851-10-64</a></dd>
-            </div>
-            <div>
-              <dt>График</dt>
-              <dd>Ежедневно с 10:00 до 21:00 по предварительной записи</dd>
-            </div>
-          </dl>
         </div>
 
-        <div class="contact-card spotlight-card">
-          <h3>Онлайн-запись в «ParaDogs»</h3>
-          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
-            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
-
-            <div class="ws-field">
-              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
-              <input
-                class="ws-input"
-                id="lead-name"
-                name="name"
-                type="text"
-                placeholder="Например, Екатерина"
-                required
-                minlength="2"
-                autocomplete="name"
-              />
+        <div class="contacts-grid">
+          <div class="contact-card spotlight-card">
+            <div class="contact-row">
+              <small>Адрес салона</small>
+              <strong>г. Минск, ул. Яна Чечота, 44 (подъезд 1)</strong>
             </div>
-
-            <div class="ws-field">
-              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
-              <input
-                class="ws-input"
-                id="lead-phone"
-                name="phone"
-                type="tel"
-                inputmode="tel"
-                data-phone-rb
-                placeholder="+375 (29) 851-10-64"
-                required
-                autocomplete="tel"
-              />
+            <div class="contact-row">
+              <small>Телефон для записи</small>
+              <strong><a href="tel:+375298511064">+375 (29) 851-10-64</a></strong>
             </div>
-
-            <div class="ws-field">
-              <label class="ws-label" for="lead-service">Порода и выбранный уход</label>
-              <input
-                class="ws-input"
-                id="lead-service"
-                name="service"
-                type="text"
-                placeholder="Например, шпиц, полный груминг"
-              />
+            <div class="contact-row">
+              <small>График работы</small>
+              <strong>Ежедневно с 10:00 до 20:00</strong>
             </div>
+          </div>
 
-            <div class="ws-consent">
-              <label class="ws-checkbox-label">
-                <input
-                  class="ws-checkbox"
-                  id="lead-consent"
-                  name="consent"
-                  type="checkbox"
-                  value="1"
-                  required
-                />
-                <span>
-                  Даю согласие на обработку персональных данных в соответствии с
-                  <button type="button" class="ws-link-btn" data-open-privacy>
-                    Политикой конфиденциальности
-                  </button>
-                  (Закон РБ № 99-З).
-                </span>
-              </label>
+          <div class="map-card">
+            <div>
+              <span class="eyebrow">Яндекс.Карты • 5.0 ★</span>
+              <h3>Напишите мастеру в мессенджер</h3>
+              <p>Присылайте фото питомца и породу — подскажем точную стоимость и ближайшее свободное время.</p>
             </div>
-
-            <button class="ws-submit-btn btn-magnetic" type="submit">Записаться на груминг</button>
-            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
-          </form>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <a class="btn btn-primary magnetic" href="https://t.me/+375298511064" target="_blank" rel="noopener">Telegram</a>
+              <a class="btn btn-secondary magnetic" href="https://viber.click/375298511064" target="_blank" rel="noopener">Viber</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -437,53 +389,37 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong>Груминг-салон «ParaDogs»</strong> · г. Минск, ул. Яна Чечота, 44
-      </div>
-      <div class="footer-meta">
-        <span>Демо-концепт (не является публичной офертой)</span>
-        <button type="button" class="ws-link-btn" data-open-privacy>Политика конфиденциальности</button>
-      </div>
+      <span>© Груминг-салон «ParaDogs» • г. Минск, ул. Яна Чечота, 44 • +375 (29) 851-10-64</span>
+      <button type="button" class="consent-link" id="footerPrivacyBtn">Политика конфиденциальности (Закон РБ № 99-З)</button>
     </div>
   </footer>
 
-  <!-- Мобильная панель быстрого контакта (только честные ссылки) -->
-  <nav class="ws-mobile-bar" aria-label="Быстрая связь">
-    <a class="ws-mobile-action ws-mobile-call" href="tel:+375298511064">Позвонить</a>
-    <a class="ws-mobile-action ws-mobile-calc" href="#calc">Калькулятор</a>
-    <a class="ws-mobile-action ws-mobile-lead" href="#lead-form-section">Запись</a>
-  </nav>
+  <div class="mobile-bar" aria-label="Быстрая связь">
+    <a href="tel:+375298511064" class="call-btn">Позвонить</a>
+    <a href="https://t.me/+375298511064" target="_blank" rel="noopener">Telegram</a>
+    <a href="https://viber.click/375298511064" target="_blank" rel="noopener">Viber</a>
+  </div>
 
-  <!-- Модальное окно Политики конфиденциальности (Закон РБ № 99-З) -->
-  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
-    <div class="ws-modal-backdrop" data-close-privacy></div>
-    <div class="ws-modal-dialog">
-      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
-      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
-      <div class="ws-modal-body">
-        <p>
-          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
-          «О защите персональных данных» и определяет порядок обработки данных пользователей сайта.
-        </p>
-        <h3>1. Оператор персональных данных</h3>
-        <p>
-          Демо-концепт сайта для груминг-салона «ParaDogs» (г. Минск, ул. Яна Чечота, 44). При запуске в продакшн
-          указываются точные реквизиты юрлица или ИП и УНП.
-        </p>
-        <h3>2. Какие данные собираются и зачем</h3>
-        <ul>
-          <li>Имя, контактный номер телефона (+375) и сведения о питомце/услуге;</li>
-          <li>Цель обработки — запись на груминг, консультация и расчёт стоимости в BYN.</li>
-        </ul>
-        <h3>3. Правовые основания и права субъекта</h3>
-        <p>
-          Обработка выполняется с согласия пользователя (чекбокс под формой) и прекращается по достижении цели или по требованию субъекта.
-        </p>
+  <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <h3 id="privacyTitle">Политика конфиденциальности</h3>
+        <button type="button" class="modal-close" id="closePrivacyBtn" aria-label="Закрыть">&times;</button>
       </div>
-      <div class="ws-modal-footer">
-        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      <div class="modal-body">
+        <p>Настоящая Политика обработки персональных данных составлена в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных».</p>
+        <p><strong>1. Собираемые данные:</strong> имя владельца, порода и кличка питомца, контактный номер телефона.</p>
+        <p><strong>2. Цель обработки:</strong> запись на услуги груминга, уточнение стоимости и подтверждение времени визита.</p>
+        <p><strong>3. Защита и хранение:</strong> сведения не передаются третьим лицам и удаляются по требованию клиента.</p>
+        <p><strong>4. Контакты:</strong> г. Минск, ул. Яна Чечота, 44, тел. +375 (29) 851-10-64.</p>
       </div>
     </div>
   </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
 </body>
 </html>

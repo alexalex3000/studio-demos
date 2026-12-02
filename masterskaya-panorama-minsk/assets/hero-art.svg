@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" width="600" height="680">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e08b36"/>
+      <stop offset="100%" stop-color="#5985a8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#eaecef" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="680" fill="#191d24"/>
+  <rect width="600" height="680" fill="url(#grid)"/>
+  
+              <rect x="80" y="95" width="440" height="490" rx="28" fill="#20252e" stroke="rgba(234, 236, 239, 0.14)" stroke-width="2"/>
+              <rect x="195" y="150" width="210" height="380" rx="34" fill="#12151a" stroke="#e08b36" stroke-width="3"/>
+              <rect x="215" y="190" width="170" height="295" rx="18" fill="url(#g1)" opacity="0.9"/>
+              <path d="M110 220 H195 M110 340 H195 M405 260 H490 M405 400 H490" stroke="#e08b36" stroke-width="2.5" stroke-dasharray="6 6"/>
+              <circle cx="110" cy="220" r="7" fill="#e08b36"/>
+              <circle cx="490" cy="260" r="7" fill="#e08b36"/>
+              <circle cx="300" cy="335" r="42" fill="none" stroke="#20252e" stroke-width="3"/>
+            
+</svg>

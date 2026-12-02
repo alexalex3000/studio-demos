@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" width="600" height="680">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b94c48"/>
+      <stop offset="100%" stop-color="#3d6b52"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1f2b22" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="680" fill="#e8ece2"/>
+  <rect width="600" height="680" fill="url(#grid)"/>
+  
+              <ellipse cx="320" cy="350" rx="200" ry="240" fill="#f8e7e6"/>
+              <path d="M300 580 C300 420, 260 310, 210 210" stroke="#3d6b52" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <path d="M300 580 C310 420, 355 300, 415 190" stroke="#3d6b52" stroke-width="4" fill="none" stroke-linecap="round"/>
+              <path d="M300 580 C300 440, 300 300, 300 155" stroke="#3d6b52" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <circle cx="300" cy="175" r="68" fill="url(#g1)"/>
+              <circle cx="215" cy="240" r="52" fill="#3d6b52" opacity="0.82"/>
+              <circle cx="405" cy="230" r="48" fill="#b94c48" opacity="0.72"/>
+              <path d="M235 450 L365 450 L340 585 L260 585 Z" fill="#ffffff" stroke="#1f2b22" stroke-width="2.5"/>
+            
+</svg>
