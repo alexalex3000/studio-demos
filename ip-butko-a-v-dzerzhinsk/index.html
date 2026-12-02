@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ИП Бутько А. В. — ремонт телевизоров, ноутбуков и телефонов в Дзержинске</title>
+  <meta
+    name="description"
+    content="Сервисная мастерская ИП Бутько А. В. в Дзержинске (ул. Кирова, 3): ремонт LED/OLED телевизоров, ноутбуков, смартфонов и планшетов. Оценка ремонта в BYN, гарантия, тел. +375 (29) 506-12-28."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ИП Бутько А. В. — ремонт электроники в Дзержинске" />
+  <meta property="og:description" content="Честная диагностика 0 BYN при ремонте, компонентная пайка, замена LED-подсветки ТВ и матриц ноутбуков. Ул. Кирова, 3." />
+  <meta property="og:image" content="./assets/hero.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="ИП Бутько А. В. — на главную">
+        <svg width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="10" fill="#151E2E"/>
+          <rect x="8" y="8" width="48" height="48" rx="6" stroke="#2A5899" stroke-width="2"/>
+          <path d="M22 42L42 22M36 18L46 28M18 36L28 46" stroke="#C96D24" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="32" cy="32" r="4" fill="#F4F5F7"/>
+        </svg>
+        <span class="brand-stack">
+          <span class="brand-name">ИП Бутько А. В.</span>
+          <span class="brand-sub">РЕМОНТ ТЕХНИКИ · ДЗЕРЖИНСК</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Навигация">
+        <a href="#calc">Оценка в BYN</a>
+        <a href="#catalog">Прайс-реестр</a>
+        <a href="#process">Порядок ремонта</a>
+        <a href="#lead-form-section">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375295061228">+375 (29) 506-12-28</a>
+        <a class="btn btn-copper btn-sm" href="#lead-form-section">Заявка на ремонт</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#calc" class="drawer-link">Оценка стоимости в BYN</a>
+        <a href="#catalog" class="drawer-link">Прайс-лист мастерской</a>
+        <a href="#process" class="drawer-link">Порядок работ и FAQ</a>
+        <a href="#lead-form-section" class="drawer-link">Адрес и заявка</a>
+        <a href="tel:+375295061228" class="btn btn-copper">+375 (29) 506-12-28</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top-meta">
+          <span>ДЗЕРЖИНСК · УЛ. КИРОВА, 3</span>
+          <span class="meta-line" aria-hidden="true"></span>
+          <span>ТВ · НОУТБУКИ · СМАРТФОНЫ · ПЛАНШЕТЫ</span>
+        </div>
+
+        <div class="hero-split">
+          <div class="hero-copy">
+            <h1 class="hero-title">
+              Точный ремонт <em>телевизоров, ноутбуков и телефонов</em> в Дзержинске
+            </h1>
+
+            <p class="hero-subtitle">
+              Не нужно везти технику в Минск и неделями ждать ответа. В мастерской ИП Бутько А. В. на ул. Кирова, 3
+              проводим аппаратную диагностику, согласовываем точную смету в BYN до начала пайки и выдаём гарантию на выполненные работы.
+            </p>
+
+            <div class="hero-cta-row">
+              <a class="btn btn-copper" href="#calc">Оценить ремонт в BYN</a>
+              <a class="btn btn-steel-outline" href="tel:+375295061228">Позвонить +375 (29) 506-12-28</a>
+            </div>
+
+            <div class="hero-spec-grid">
+              <div class="spec-box">
+                <span class="sig-num">0 BYN</span>
+                <span class="spec-label">Диагностика при согласии на ремонт</span>
+              </div>
+              <div class="spec-box">
+                <span class="sig-num">от 35 BYN</span>
+                <span class="spec-label">Базовые работы по ремонту</span>
+              </div>
+              <div class="spec-box">
+                <span class="sig-num">1–2 дня</span>
+                <span class="spec-label">Средний срок ремонта ТВ и ноутбуков</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-frame">
+            <img
+              src="./assets/hero.jpg"
+              alt="Рабочее место мастера по ремонту ноутбуков и телевизоров в Дзержинске"
+              width="960"
+              height="720"
+            />
+            <div class="hero-plaque">
+              <span>УЛ. КИРОВА, 3 · ДЗЕРЖИНСК</span>
+              <strong>ГАРАНТИЯ НА РАБОТЫ</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>LED/OLED ТЕЛЕВИЗОРЫ</span><span class="marquee-sep">/</span>
+        <span>ЗАМЕНА ПОДСВЕТКИ ТВ</span><span class="marquee-sep">/</span>
+        <span>ЧИСТКА И ПАЙКА НОУТБУКОВ</span><span class="marquee-sep">/</span>
+        <span>ЭКРАНЫ И АКБ СМАРТФОНОВ</span><span class="marquee-sep">/</span>
+        <span>ДЗЕРЖИНСК · КИРОВА 3</span><span class="marquee-sep">/</span>
+        <span>LED/OLED ТЕЛЕВИЗОРЫ</span><span class="marquee-sep">/</span>
+        <span>ЗАМЕНА ПОДСВЕТКИ ТВ</span><span class="marquee-sep">/</span>
+        <span>ЧИСТКА И ПАЙКА НОУТБУКОВ</span><span class="marquee-sep">/</span>
+        <span>ЭКРАНЫ И АКБ СМАРТФОНОВ</span><span class="marquee-sep">/</span>
+        <span>ДЗЕРЖИНСК · КИРОВА 3</span><span class="marquee-sep">/</span>
+      </div>
+    </div>
+
+    <section class="section" id="calc">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow-mono">01 / КАЛЬКУЛЯТОР НЕИСПРАВНОСТИ</div>
+            <h2 class="section-title">Узнайте вилку цены в BYN до визита в мастерскую</h2>
+          </div>
+          <p class="section-lead">
+            Выберите тип техники и характер поломки — покажем реальный диапазон стоимости в белорусских рублях и ориентировочный срок.
+          </p>
+        </div>
+
+        <div class="device-tabs" id="device-tabs" role="tablist" aria-label="Тип устройства"></div>
+
+        <div class="calc-layout">
+          <div class="symptom-list" id="symptom-list"></div>
+
+          <aside class="calc-ledger" aria-label="Предварительная смета ремонта">
+            <div>
+              <div class="ledger-kicker">Ориентир по стоимости</div>
+              <div class="ledger-range" id="ledger-range">95 – 165 BYN</div>
+            </div>
+
+            <div class="ledger-meta-box" id="ledger-meta"></div>
+
+            <div>
+              <button type="button" class="btn btn-copper" id="apply-calc-btn" style="width: 100%;">
+                Передать поломку в заявку
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow-mono">02 / ПРАЙС-РЕЕСТР</div>
+            <h2 class="section-title">Прозрачные цены на частые работы</h2>
+          </div>
+          <p class="section-lead">
+            Финальная сумма фиксируется после диагностики и не меняется в одностороннем порядке — без согласования с вами мастер к платному ремонту не приступает.
+          </p>
+        </div>
+
+        <div class="catalog-grid">
+          <div class="bench-photo">
+            <img
+              src="./assets/workbench.jpg"
+              alt="Пайка электронных плат и ремонт подсветки на антистатическом коврике"
+              width="900"
+              height="675"
+            />
+          </div>
+
+          <div class="ledger-table" id="price-ledger-rows"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow-mono">03 / ПОРЯДОК РАБОТЫ</div>
+            <h2 class="section-title">Как проходит ремонт от приёмки до выдачи</h2>
+          </div>
+          <p class="section-lead">
+            Четыре понятных шага с фиксированной сметой в BYN и проверкой устройства при получении.
+          </p>
+        </div>
+
+        <div class="process-track" id="process-track">
+          <div class="process-line-bg" aria-hidden="true">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+          <div class="steps-grid">
+            <div class="step-card">
+              <span class="step-code">01</span>
+              <h3>Приёмка и осмотр</h3>
+              <p>Приносите устройство на ул. Кирова, 3 или предварительно уточняете симптомы по телефону.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-code">02</span>
+              <h3>Диагностика и смета</h3>
+              <p>Находим точную причину поломки, называем цену в BYN и срок готовности. Без согласия не паяем.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-code">03</span>
+              <h3>Ремонт и прогон</h3>
+              <p>Меняем неисправные узлы или планки подсветки, затем тестируем технику под нагрузкой.</p>
+            </div>
+            <div class="step-card">
+              <span class="step-code">04</span>
+              <h3>Выдача и гарантия</h3>
+              <p>Демонстрируем работу устройства при вас, даём рекомендации по эксплуатации и гарантию.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-faq-grid">
+          <div>
+            <div class="eyebrow-mono">ОТЗЫВЫ ЖИТЕЛЕЙ ДЗЕРЖИНСКА</div>
+            <div class="review-card">
+              <div class="review-head"><span>ВИКТОР П. · ТЕЛЕВИЗОР LG 43"</span><span>★★★★★</span></div>
+              <p>Пропало изображение, но звук остался. Привёз на Кирова, 3 — за полтора дня поменяли всю подсветку целиком и доработали ток, чтобы не перегорела снова.</p>
+            </div>
+            <div class="review-card">
+              <div class="review-head"><span>МАРИНА Л. · НОУТБУК LENOVO</span><span>★★★★★</span></div>
+              <p>Ноутбук сильно грелся и зависал. Почистили систему охлаждения, поставили нормальную термопасту и перенесли систему на SSD — стал работать тихо и быстро.</p>
+            </div>
+            <div class="review-card">
+              <div class="review-head"><span>СЕРГЕЙ Д. · СМАРТФОН</span><span>★★★★★</span></div>
+              <p>Перестал заряжаться телефон, в другом месте предлагали менять всю плату. Здесь проверили под микроскопом и аккуратно восстановили разъём за пару часов.</p>
+            </div>
+          </div>
+
+          <div>
+            <div class="eyebrow-mono">ЧАСТЫЕ ВОПРОСЫ</div>
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary>Сколько стоит диагностика, если ремонт окажется нецелесообразным? <span>+</span></summary>
+                <p>При согласии на ремонт диагностика бесплатна (0 BYN). Если устройство не подлежит восстановлению или клиент отказывается от ремонта после разборки, стоимость диагностики согласовывается заранее и составляет от 15 BYN в зависимости от сложности разбора.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Даёте ли гарантию после замены подсветки или ремонта платы? <span>+</span></summary>
+                <p>Да, на установленные комплектующие и выполненные работы предоставляется гарантия мастерской.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Сохраняются ли файлы на ноутбуке при чистке или замене матрицы? <span>+</span></summary>
+                <p>Да, аппаратные работы с экраном, петлями, охлаждением и цепями питания не затрагивают данные на вашем диске.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Нужно ли предварительно звонить перед визитом? <span>+</span></summary>
+                <p>Для крупного телевизора лучше предварительно позвонить по номеру +375 (29) 506-12-28, чтобы уточнить загруженность стола и наличие запчастей.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="lead-form-section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow-mono">04 / ЗАЯВКА И АДРЕС</div>
+            <h2 class="section-title">Оставьте заявку на диагностику в Дзержинске</h2>
+          </div>
+          <p class="section-lead">
+            Опишите модель техники и неисправность — перезвоним, сориентируем по наличию деталей и стоимости в BYN.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <div class="contact-detail">
+              <div class="contact-label">Мастерская в Дзержинске</div>
+              <div class="contact-value">ул. Кирова, 3</div>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-label">Телефон мастера</div>
+              <a class="contact-value" href="tel:+375295061228">+375 (29) 506-12-28</a>
+            </div>
+            <div class="contact-detail">
+              <div class="contact-label">График приёма</div>
+              <div class="contact-value">Пн–Пт 09:00 – 19:00 · Сб 10:00 – 16:00</div>
+            </div>
+            <div>
+              <a
+                class="btn btn-steel-outline"
+                style="color: #F4F5F7; border-color: rgba(255,255,255,0.32);"
+                href="https://yandex.by/maps/?text=%D0%94%D0%B7%D0%B5%D1%80%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%2C%20%D1%83%D0%BB.%20%D0%9A%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%2C%203"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Открыть адрес на карте
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-card">
+            <h3 class="form-title">Быстрая заявка мастеру</h3>
+            <p class="form-subtitle">Укажите номер телефона в формате РБ и кратко опишите поломку.</p>
+
+            <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+              <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+              <div class="ws-field">
+                <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+                <input class="ws-input" id="lead-name" name="name" type="text" placeholder="Например, Виктор" required minlength="2" autocomplete="name" />
+              </div>
+
+              <div class="ws-field">
+                <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+                <input class="ws-input" id="lead-phone" name="phone" type="tel" inputmode="tel" data-phone-rb placeholder="+375 (29) 123-45-67" required autocomplete="tel" />
+              </div>
+
+              <div class="ws-field">
+                <label class="ws-label" for="lead-service">Техника и неисправность</label>
+                <input class="ws-input" id="lead-service" name="service" type="text" placeholder="Например, ТВ Samsung 43 — нет подсветки" />
+              </div>
+
+              <div class="ws-consent">
+                <label class="ws-checkbox-label">
+                  <input class="ws-checkbox" id="lead-consent" name="consent" type="checkbox" value="1" required />
+                  <span>
+                    Даю согласие на обработку персональных данных в соответствии с
+                    <button type="button" class="ws-link-btn" data-open-privacy>Политикой конфиденциальности</button>
+                    (Закон РБ № 99-З).
+                  </span>
+                </label>
+              </div>
+
+              <button class="ws-submit-btn" type="submit">Оставить заявку</button>
+              <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>© ИП Бутько А. В., г. Дзержинск, ул. Кирова, 3. Демо-концепт (не является публичной офертой).</div>
+      <div class="footer-links">
+        <a href="tel:+375295061228">+375 (29) 506-12-28</a>
+        <button type="button" class="ws-link-btn" data-open-privacy style="color: #F5A362;">Политика конфиденциальности</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="ws-mobile-bar" role="navigation" aria-label="Быстрые действия">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375295061228">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-calc" href="#calc">Оценка в BYN</a>
+    <a class="ws-mobile-action ws-mobile-book" href="#lead-form-section">Заявка</a>
+  </div>
+
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных».</p>
+        <h3>1. Оператор персональных данных</h3>
+        <p>Демо-концепт сайта для «ИП Бутько А. В.» (г. Дзержинск, ул. Кирова, 3). В рабочей версии сайта указываются полные реквизиты и УНП предпринимателя.</p>
+        <h3>2. Цель обработки</h3>
+        <p>Имя, номер телефона (+375) и описание неисправности используются исключительно для обратной связи и согласования ремонта.</p>
+        <h3>3. Права субъекта</h3>
+        <p>Вы можете в любой момент отозвать согласие или удалить данные, позвонив по номеру +375 (29) 506-12-28.</p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
