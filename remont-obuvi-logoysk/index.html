@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ремонт обуви в Логойске — ул. Победы, 21 | Набойки, молнии, прошивка</title>
+  <meta
+    name="description"
+    content="Мастерская ремонта обуви в Логойске (ул. Победы, 21): набойки и профилактика, замена молний в сапогах, прошивка и замена подошвы, растяжка и уход за кожей. Прайс в BYN."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ремонт обуви в Логойске — ул. Победы, 21" />
+  <meta
+    property="og:description"
+    content="Аккуратная реставрация обуви и кожаных изделий в Логойске: точные цены в BYN, сроки от 1 часа и калькулятор стоимости ремонта."
+  />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Ремонт обуви Логойск — на главную">
+        <span class="brand-badge" aria-hidden="true">RO</span>
+        <span class="brand-text">
+          <span class="brand-name">Ремонт обуви</span>
+          <span class="brand-sub">Логойск · ул. Победы, 21</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Разделы сайта">
+        <a href="#calc">Расчёт в BYN</a>
+        <a href="#craft">Стандарты</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#lead-form-section">Адрес и заявка</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375336568954">+375 (33) 656-89-54</a>
+        <a class="btn btn-leather btn-sm" href="#lead-form-section">Уточнить ремонт</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#calc">Калькулятор ремонта BYN</a>
+      <a href="#craft">Стандарты работы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#lead-form-section">Адрес и заявка</a>
+      <a class="drawer-phone" href="tel:+375336568954">+375 (33) 656-89-54</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- WARM TACTILE CRAFT HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow-row">
+            <span class="gold-tag">МАСТЕРСКАЯ · ЛОГОЙСК, ПОБЕДЫ, 21</span>
+            <span class="stitch-rule" aria-hidden="true"></span>
+          </div>
+
+          <h1 class="hero-title">
+            Вернём вашей обуви <em>надёжный ход</em> и аккуратный вид
+          </h1>
+
+          <div class="hero-copy">
+            <p class="hero-lead">
+              Мастерская ремонта обуви в Логойске: от срочных набоек за 1 час до сложной прошивки подошвы,
+              замены молний в зимних сапогах, растяжки колодки и реставрации кожи. Понятный прайс в <strong>BYN</strong> без доплат.
+            </p>
+            <div class="hero-cta-row">
+              <a class="btn btn-leather btn-magnetic" href="#calc">Рассчитать ремонт в BYN</a>
+              <a class="btn btn-cream" href="tel:+375336568954">Позвонить мастеру</a>
+            </div>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-pill">
+              <strong class="kpi-num">от 12 BYN</strong>
+              <span>замена бегунка и мелкий ремонт</span>
+            </div>
+            <div class="metric-pill">
+              <strong class="kpi-num">60 мин</strong>
+              <span>срочные набойки и подклейка</span>
+            </div>
+            <div class="metric-pill">
+              <strong class="kpi-num">100%</strong>
+              <span>шов строго в старые проколы</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-wrap">
+          <div class="cobbler-bench-card spotlight-card">
+            <div class="cobbler-svg-box" role="img" aria-label="Тёплая мастерская сапожника: кожаный ботинок, колодка, молоток и вощёная нить">
+              <svg class="cobbler-visual-svg" viewBox="0 0 560 410" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="560" height="410" rx="14" fill="#1E1815"/>
+                <!-- Stitched leather border -->
+                <rect x="18" y="18" width="524" height="374" rx="10" stroke="#C48A3B" stroke-width="1.5" stroke-dasharray="6 4"/>
+                <line x1="18" y1="68" x2="542" y2="68" stroke="#3B2F29"/>
+                <text x="36" y="49" fill="#C48A3B" font-family="Manrope, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">КОЖЕВЕННЫЙ ВЕРСТАК · УЛ. ПОБЕДЫ, 21</text>
+
+                <!-- Leather boot & stitched sole illustration -->
+                <g transform="translate(46, 98)">
+                  <rect x="0" y="0" width="276" height="258" rx="10" fill="#28201C" stroke="#4D3D35"/>
+                  <path d="M52 184 L58 76 C60 66 70 60 88 60 H130 C138 60 144 68 144 80 V128 C144 142 162 152 192 156 C214 159 228 170 228 184 H52 Z" fill="#7A3E24" stroke="#F6F0E6" stroke-width="2.2"/>
+                  <!-- Heel & Vibram sole -->
+                  <path d="M48 184 H232 V198 H152 L144 192 H104 L98 202 H48 V184 Z" fill="#16110F" stroke="#C48A3B" stroke-width="1.8"/>
+                  <!-- Waxed thread welt stitch -->
+                  <path d="M56 188 H224" stroke="#C48A3B" stroke-width="2" stroke-dasharray="5 4"/>
+                  <!-- Boot eyelets -->
+                  <circle cx="128" cy="82" r="3" fill="#C48A3B"/>
+                  <circle cx="128" cy="98" r="3" fill="#C48A3B"/>
+                  <circle cx="128" cy="114" r="3" fill="#C48A3B"/>
+                  <text x="20" y="236" fill="#E5D9C8" font-family="Manrope, sans-serif" font-size="12" font-weight="600">ПРОШИВКА ПО РАНТУ И ЗАМЕНА ПОДОШВЫ</text>
+                </g>
+
+                <!-- Cobbler hammer + thread + zipper card -->
+                <g transform="translate(342, 98)">
+                  <rect x="0" y="0" width="172" height="120" rx="10" fill="#28201C" stroke="#4D3D35"/>
+                  <text x="16" y="26" fill="#C48A3B" font-family="Manrope, sans-serif" font-size="11" font-weight="700">МОЛНИИ И ФУРНИТУРА</text>
+                  <!-- Zipper track motif -->
+                  <line x1="36" y1="44" x2="36" y2="100" stroke="#F6F0E6" stroke-width="2" stroke-dasharray="3 3"/>
+                  <line x1="46" y1="44" x2="46" y2="100" stroke="#F6F0E6" stroke-width="2" stroke-dasharray="3 3"/>
+                  <rect x="33" y="54" width="16" height="14" rx="2" fill="#C48A3B"/>
+                  <!-- Awl & thread -->
+                  <circle cx="116" cy="72" r="24" stroke="#7A3E24" stroke-width="8"/>
+                  <circle cx="116" cy="72" r="10" fill="#1E1815" stroke="#C48A3B" stroke-width="1.5"/>
+                </g>
+
+                <g transform="translate(342, 236)">
+                  <rect x="0" y="0" width="172" height="120" rx="10" fill="#7A3E24"/>
+                  <text x="16" y="30" fill="#F6F0E6" font-family="Bitter, serif" font-size="18" font-weight="700">BYN прайс</text>
+                  <text x="16" y="54" fill="#F2DEC4" font-family="Manrope, sans-serif" font-size="12">Набойки от 20 BYN</text>
+                  <text x="16" y="74" fill="#F2DEC4" font-family="Manrope, sans-serif" font-size="12">Молнии от 28 BYN</text>
+                  <text x="16" y="98" fill="#C48A3B" font-family="Manrope, sans-serif" font-size="11" font-weight="700">ВТ–ПТ 09:00–18:00</text>
+                </g>
+              </svg>
+            </div>
+            <div class="bench-caption">
+              <span>г. Логойск, ул. Победы, 21</span>
+              <a href="tel:+375336568954">+375 (33) 656-89-54</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>НАБОЙКИ И ПРОФИЛАКТИКА</span>
+        <span>ЗАМЕНА МОЛНИЙ В САПОГАХ</span>
+        <span>ПРОШИВКА ПОДОШВЫ</span>
+        <span>РАСТЯЖКА НА КОЛОДКАХ</span>
+        <span>РЕМОНТ СУМОК И РЕМНЕЙ</span>
+        <span>ЛОГОЙСК · ПОБЕДЫ, 21</span>
+        <span>НАБОЙКИ И ПРОФИЛАКТИКА</span>
+        <span>ЗАМЕНА МОЛНИЙ В САПОГАХ</span>
+        <span>ПРОШИВКА ПОДОШВЫ</span>
+        <span>РАСТЯЖКА НА КОЛОДКАХ</span>
+        <span>РЕМОНТ СУМОК И РЕМНЕЙ</span>
+        <span>ЛОГОЙСК · ПОБЕДЫ, 21</span>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE SHOE & LEATHER REPAIR ESTIMATOR -->
+    <section class="section section-warm" id="calc">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="gold-tag">01 · КАЛЬКУЛЯТОР РЕМОНТА</span>
+            <h2 class="section-title">Узнайте точную цену в <em>BYN</em> и срок готовности</h2>
+          </div>
+          <p class="section-lead">
+            Выберите вид ремонта, класс материала и количество пар — калькулятор покажет ориентир цены и времени работы.
+          </p>
+        </div>
+
+        <div class="est-tabs" id="est-tabs" role="tablist" aria-label="Виды ремонта обуви"></div>
+
+        <div class="est-layout">
+          <div class="est-controls">
+            <div class="est-panel">
+              <span class="gold-tag" id="est-code">МАСТЕРСКАЯ · 01</span>
+              <p class="est-desc" id="est-desc"></p>
+              <div class="est-items" id="est-items"></div>
+            </div>
+
+            <div class="est-options">
+              <div>
+                <span class="opt-label">Материал и обработка</span>
+                <div class="opt-grid" id="est-materials"></div>
+              </div>
+              <div>
+                <span class="opt-label">Количество пар</span>
+                <div class="opt-grid opt-grid-2" id="est-pairs"></div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="est-receipt spotlight-card">
+            <div class="receipt-top">
+              <span class="gold-tag">КВИТАНЦИЯ ОЦЕНКИ</span>
+              <span class="receipt-city">ЛОГОЙСК</span>
+            </div>
+            <h3 id="summary-title">—</h3>
+            <p class="receipt-note" id="summary-note">—</p>
+
+            <div class="receipt-price-box">
+              <span>Ориентировочная стоимость</span>
+              <strong id="summary-price">20 BYN</strong>
+            </div>
+
+            <dl class="receipt-dl">
+              <div>
+                <dt>Срок выполнения</dt>
+                <dd id="summary-time">1–2 часа</dd>
+              </div>
+              <div>
+                <dt>Адрес приёмки</dt>
+                <dd>ул. Победы, 21</dd>
+              </div>
+            </dl>
+
+            <button type="button" class="btn btn-gold btn-magnetic btn-full" id="apply-calc-btn">
+              Передать расчёт в заявку
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRAFT STANDARDS + SCRUB TIMELINE -->
+    <section class="section" id="craft">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="gold-tag">02 · ПОДХОД МАСТЕРСКОЙ</span>
+            <h2 class="section-title">Почему обувь после ремонта служит ещё несколько сезонов</h2>
+          </div>
+        </div>
+
+        <div class="process-track" id="process-track">
+          <div class="process-line" aria-hidden="true">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+          <div class="craft-grid" id="craft-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section section-espresso" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="gold-tag">03 · ОТЗЫВЫ ЖИТЕЛЕЙ ЛОГОЙСКА</span>
+            <h2 class="section-title">Доверие постоянных клиентов</h2>
+          </div>
+        </div>
+        <div class="reviews-grid" id="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- LEAD FORM & CONTACTS -->
+    <section class="section" id="lead-form-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="gold-tag">04 · ЗАПИСЬ И КОНТАКТЫ</span>
+          <h2 class="section-title">Оставьте заявку или позвоните перед визитом</h2>
+          <p class="section-lead">
+            Опишите проблему с обувью или сумкой — подскажем, сколько займёт ремонт и стоит ли менять подошву целиком или достаточно прошивки.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <span>Телефон мастерской</span>
+              <a class="contact-tel" href="tel:+375336568954">+375 (33) 656-89-54</a>
+            </div>
+            <div class="contact-card">
+              <span>Адрес в Логойске</span>
+              <strong>ул. Победы, 21</strong>
+              <a
+                class="contact-map"
+                href="https://yandex.by/maps/?text=Логойск%2C%20ул.%20Победы%2C%2021"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Посмотреть точку на Яндекс.Картах →
+              </a>
+            </div>
+            <div class="contact-card">
+              <span>График приёма</span>
+              <strong>Вт–Пт: 09:00–18:00 · Сб: 09:00–15:00</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card spotlight-card">
+          <h3>Заявка на оценку и ремонт</h3>
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-name"
+                name="name"
+                type="text"
+                placeholder="Например, Ирина"
+                required
+                minlength="2"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                data-phone-rb
+                placeholder="+375 (33) 656-89-54"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Какой ремонт требуется</label>
+              <input
+                class="ws-input"
+                id="lead-service"
+                name="service"
+                type="text"
+                placeholder="Например, замена молнии в сапогах"
+              />
+            </div>
+
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input
+                  class="ws-checkbox"
+                  id="lead-consent"
+                  name="consent"
+                  type="checkbox"
+                  value="1"
+                  required
+                />
+                <span>
+                  Даю согласие на обработку персональных данных в соответствии с
+                  <button type="button" class="ws-link-btn" data-open-privacy>
+                    Политикой конфиденциальности
+                  </button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+
+            <button class="ws-submit-btn btn-magnetic" type="submit">Отправить заявку</button>
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Мастерская «Ремонт обуви» · г. Логойск</strong>
+        <p>ул. Победы, 21 · Тел.: +375 (33) 656-89-54</p>
+      </div>
+      <div class="footer-legal">
+        <p>Демо-концепт (не является публичной офертой)</p>
+        <button type="button" class="ws-link-btn footer-privacy-btn" data-open-privacy>
+          Политика конфиденциальности (Закон РБ № 99-З)
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Фиксированная мобильная панель: только честные каналы -->
+  <nav class="ws-mobile-bar" aria-label="Быстрые действия">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375336568954">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-calc" href="#calc">Цены BYN</a>
+    <a class="ws-mobile-action ws-mobile-lead" href="#lead-form-section">Заявка</a>
+  </nav>
+
+  <!-- Модалка Политики конфиденциальности -->
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных» и определяет порядок обработки данных пользователей сайта.
+        </p>
+        <h3>1. Оператор персональных данных</h3>
+        <p data-privacy-operator>
+          Демо-концепт для мастерской «Ремонт обуви», г. Логойск, ул. Победы, 21, тел. +375 (33) 656-89-54.
+          В боевой версии сайта здесь указываются реквизиты ИП/юрлица и УНП.
+        </p>
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, контактный телефон (+375) и комментарий по ремонту обуви или кожгалантереи;</li>
+          <li>Цель обработки — расчёт стоимости в BYN, уточнение сроков и обратная связь.</li>
+        </ul>
+        <h3>3. Правовые основания и сроки хранения</h3>
+        <p>
+          Обработка осуществляется на основании добровольного согласия субъекта персональных данных (отметка
+          чекбокса под формой) и прекращается после достижения цели обработки либо по требованию пользователя.
+        </p>
+        <h3>4. Права субъекта персональных данных</h3>
+        <p>
+          Вы вправе в любой момент отозвать согласие или потребовать удаления ваших данных, обратившись по телефону
+          +375 (33) 656-89-54.
+        </p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

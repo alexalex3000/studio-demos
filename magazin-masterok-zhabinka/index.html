@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Магазин МастерОК — Строительный магазин в Жабинке | Инструмент, смеси, сантехника</title>
+  <meta
+    name="description"
+    content="Строительный магазин МастерОК в Жабинке (ул. Заречная 6А/2): электроинструмент, крепёж, сухие смеси, краски, сантехника и электрика в BYN. Самовывоз и доставка по Жабинке и району."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Магазин МастерОК — Строительный магазин в Жабинке" />
+  <meta
+    property="og:description"
+    content="Всё для ремонта и стройки в одном месте на ул. Заречная 6А/2: прайс в BYN, калькулятор сметы заказа и быстрая комплектация к приезду."
+  />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Unbounded:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-grid">
+      <a class="brand" href="#top" aria-label="Магазин МастерОК — на главную">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <span class="brand-name">МАСТЕРОК</span>
+          <span class="brand-meta">ЖАБИНКА · ЗАРЕЧНАЯ 6А/2</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Разделы сайта">
+        <a href="#departments">Отделы</a>
+        <a href="#calc">Смета BYN</a>
+        <a href="#process">Как купить</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#lead-form-section">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375298080660">+375 (29) 808-06-60</a>
+        <a class="btn btn-amber btn-sm" href="#lead-form-section">Уточнить наличие</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#departments">Отделы и цены</a>
+      <a href="#calc">Калькулятор сметы</a>
+      <a href="#process">Условия покупки</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#lead-form-section">Заявка и адрес</a>
+      <a class="drawer-call" href="tel:+375298080660">+375 (29) 808-06-60</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO: Engineering Sharp Grid -->
+    <section class="hero section-bordered">
+      <div class="container hero-layout">
+        <div class="hero-left">
+          <div class="hero-meta-bar">
+            <span class="mono-tag">СКЛАД-МАГАЗИН · Г. ЖАБИНКА</span>
+            <span class="meta-line" aria-hidden="true"></span>
+            <span class="mono-tag">ПН–СБ 08:30–19:00</span>
+          </div>
+
+          <h1 class="hero-title">
+            Строительные материалы и инструмент в Жабинке — без поездок в Брест
+          </h1>
+
+          <div class="hero-copy">
+            <p class="hero-lead">
+              Магазин «МастерОК» на ул. Заречная 6А/2: от саморезов на вес и сухих смесей до электрики,
+              полипропиленовых труб и садового инвентаря. Честные цены в <strong>BYN</strong>, подбор аналогов и сборка заказа к вашему приезду.
+            </p>
+            <div class="hero-cta-row">
+              <a class="btn btn-amber btn-magnetic" href="#lead-form-section">Оставить заявку на сборку</a>
+              <a class="btn btn-outline" href="#calc">Рассчитать смету в BYN</a>
+            </div>
+          </div>
+
+          <div class="hero-kpis">
+            <div class="kpi-cell">
+              <strong class="kpi-num">3200+</strong>
+              <span>позиций в наличии на складе</span>
+            </div>
+            <div class="kpi-cell">
+              <strong class="kpi-num">15 BYN</strong>
+              <span>доставка по г. Жабинка</span>
+            </div>
+            <div class="kpi-cell">
+              <strong class="kpi-num">10 мин</strong>
+              <span>сборка заказа по звонку</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="hero-frame spotlight-card">
+            <div class="hero-svg-stage" role="img" aria-label="Схема отделов и оборудования магазина МастерОК в Жабинке">
+              <svg class="hero-visual-svg" viewBox="0 0 560 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                  <pattern id="eng-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+                    <path d="M 28 0 L 0 0 0 28" stroke="#2D3236" stroke-width="1"/>
+                  </pattern>
+                </defs>
+                <rect width="560" height="400" fill="#181A1C"/>
+                <rect width="560" height="400" fill="url(#eng-grid)"/>
+                <!-- Blueprint frame -->
+                <rect x="20" y="20" width="520" height="360" stroke="#4A5E52" stroke-width="1.5"/>
+                <line x1="20" y1="68" x2="540" y2="68" stroke="#2D3236" stroke-width="1"/>
+                <text x="36" y="50" fill="#D97706" font-family="IBM Plex Mono, monospace" font-size="12" font-weight="600">СЕКЦИЯ А–D · СКЛАД ЗАРЕЧНАЯ 6А/2</text>
+                <text x="415" y="50" fill="#9AA39D" font-family="IBM Plex Mono, monospace" font-size="11">МАСШТАБ 1:25</text>
+
+                <!-- Cordless drill silhouette -->
+                <g transform="translate(48, 102)">
+                  <rect x="0" y="0" width="224" height="148" fill="#202326" stroke="#363B40"/>
+                  <text x="14" y="22" fill="#9AA39D" font-family="IBM Plex Mono, monospace" font-size="10">01 / ЭЛЕКТРОИНСТРУМЕНТ</text>
+                  <path d="M44 62 H144 L158 72 H178 V88 H158 L144 98 H108 L96 126 H68 L76 98 H44 V62Z" fill="#D97706"/>
+                  <rect x="178" y="70" width="22" height="20" fill="#F3F2EE"/>
+                  <rect x="64" y="122" width="44" height="14" rx="1" fill="#4A5E52"/>
+                  <circle cx="96" cy="80" r="7" fill="#181A1C"/>
+                  <line x1="28" y1="136" x2="204" y2="136" stroke="#363B40" stroke-dasharray="4 4"/>
+                </g>
+
+                <!-- Spirit level & calipers -->
+                <g transform="translate(292, 102)">
+                  <rect x="0" y="0" width="220" height="148" fill="#202326" stroke="#363B40"/>
+                  <text x="14" y="22" fill="#9AA39D" font-family="IBM Plex Mono, monospace" font-size="10">02 / КРЕПЁЖ И УРОВНИ</text>
+                  <rect x="20" y="48" width="180" height="26" fill="#F3F2EE"/>
+                  <rect x="92" y="53" width="36" height="16" fill="#4A5E52"/>
+                  <rect x="106" y="53" width="8" height="16" fill="#D97706"/>
+                  <!-- Fastener grid -->
+                  <circle cx="40" cy="108" r="10" stroke="#D97706" stroke-width="2"/>
+                  <path d="M35 108 H45 M40 103 V113" stroke="#D97706" stroke-width="1.5"/>
+                  <circle cx="80" cy="108" r="10" stroke="#9AA39D" stroke-width="2"/>
+                  <polygon points="80,101 86,105 86,111 80,115 74,111 74,105" stroke="#9AA39D" stroke-width="1.2" fill="none"/>
+                  <path d="M115 102 H188 L194 108 L188 114 H115 V102Z" fill="#4A5E52"/>
+                  <line x1="126" y1="102" x2="126" y2="114" stroke="#181A1C" stroke-width="1.5"/>
+                  <line x1="138" y1="102" x2="138" y2="114" stroke="#181A1C" stroke-width="1.5"/>
+                  <line x1="150" y1="102" x2="150" y2="114" stroke="#181A1C" stroke-width="1.5"/>
+                </g>
+
+                <!-- Bottom spec strip: Paint bucket + PPR valve -->
+                <g transform="translate(48, 268)">
+                  <rect x="0" y="0" width="464" height="92" fill="#1C1F22" stroke="#4A5E52"/>
+                  <text x="16" y="24" fill="#D97706" font-family="IBM Plex Mono, monospace" font-size="10">03 / СМЕСИ, КРАСКИ И САНТЕХНИКА PPR</text>
+                  <!-- Paint bucket -->
+                  <rect x="22" y="38" width="42" height="40" fill="#F3F2EE"/>
+                  <rect x="19" y="34" width="48" height="7" fill="#D97706"/>
+                  <!-- PPR Elbow + Valve -->
+                  <path d="M118 68 H162 V44" stroke="#4A5E52" stroke-width="12" stroke-linecap="square"/>
+                  <circle cx="162" cy="44" r="8" fill="#D97706"/>
+                  <!-- Specs text -->
+                  <text x="208" y="54" fill="#F3F2EE" font-family="Golos Text, sans-serif" font-size="14" font-weight="600">Комплектация заказов в BYN</text>
+                  <text x="208" y="74" fill="#9AA39D" font-family="IBM Plex Mono, monospace" font-size="11">САМОВЫВОЗ 0 BYN · ЖАБИНКА 15 BYN</text>
+                </g>
+              </svg>
+            </div>
+            <div class="hero-spec-plate">
+              <span class="mono-tag">АДРЕС ТОЧКИ</span>
+              <strong>ул. Заречная 6А/2</strong>
+              <span>Удобный подъезд и погрузка · +375 (29) 808-06-60</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>ЭЛЕКТРОИНСТРУМЕНТ</span>
+        <span>КРЕПЁЖ НА ВЕС</span>
+        <span>СУХИЕ СМЕСИ И ЦЕМЕНТ</span>
+        <span>САНТЕХНИКА PPR</span>
+        <span>КАБЕЛЬ ГОСТ И АВТОМАТИКА</span>
+        <span>КРАСКИ И ГРУНТОВКИ</span>
+        <span>ЭЛЕКТРОИНСТРУМЕНТ</span>
+        <span>КРЕПЁЖ НА ВЕС</span>
+        <span>СУХИЕ СМЕСИ И ЦЕМЕНТ</span>
+        <span>САНТЕХНИКА PPR</span>
+        <span>КАБЕЛЬ ГОСТ И АВТОМАТИКА</span>
+        <span>КРАСКИ И ГРУНТОВКИ</span>
+      </div>
+    </div>
+
+    <!-- DEPARTMENTS TABS -->
+    <section class="section" id="departments">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-mono">01 / АССОРТИМЕНТ И ПРАЙС</span>
+            <h2 class="section-title">Четыре отдела под одной крышей</h2>
+          </div>
+          <p class="section-lead">
+            Переключайте отделы, чтобы посмотреть ориентиры цен в BYN и сразу добавить нужную позицию в заявку.
+          </p>
+        </div>
+
+        <div class="dept-tabs" id="dept-tabs" role="tablist" aria-label="Отделы магазина"></div>
+
+        <div class="dept-stage">
+          <div class="dept-panel" id="dept-panel"></div>
+          <aside class="dept-visual spotlight-card">
+            <div class="dept-photo-wrap" aria-label="Карточка сервиса подбора и доставки">
+              <svg class="dept-svg" viewBox="0 0 420 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="420" height="240" fill="#1B1D1F"/>
+                <rect x="14" y="14" width="392" height="212" stroke="#4A5E52" stroke-width="1.5"/>
+                <line x1="14" y1="54" x2="406" y2="54" stroke="#2D3236"/>
+                <text x="28" y="39" fill="#D97706" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">ЧЕК-ЛИСТ КОМПЛЕКТАЦИИ</text>
+                <rect x="28" y="74" width="168" height="62" fill="#232629" stroke="#363B40"/>
+                <text x="40" y="98" fill="#F3F2EE" font-family="Unbounded, sans-serif" font-size="15" font-weight="700">10 мин</text>
+                <text x="40" y="120" fill="#9AA39D" font-family="IBM Plex Mono, monospace" font-size="10">СБОРКА ПО ЗВОНКУ</text>
+                <rect x="212" y="74" width="178" height="62" fill="#232629" stroke="#363B40"/>
+                <text x="224" y="98" fill="#D97706" font-family="Unbounded, sans-serif" font-size="15" font-weight="700">1–2 дня</text>
+                <text x="224" y="120" fill="#9AA39D" font-family="IBM Plex Mono, monospace" font-size="10">ПОД ЗАКАЗ В ЖАБИНКУ</text>
+                <rect x="28" y="152" width="362" height="54" fill="#4A5E52" fill-opacity="0.22" stroke="#4A5E52"/>
+                <text x="42" y="176" fill="#F3F2EE" font-family="Golos Text, sans-serif" font-size="13" font-weight="600">Резка металла, кабеля и плёнки в размер</text>
+                <text x="42" y="195" fill="#C7C6C0" font-family="IBM Plex Mono, monospace" font-size="11">УЛ. ЗАРЕЧНАЯ 6А/2 · +375 (29) 808-06-60</text>
+              </svg>
+            </div>
+            <div class="dept-visual-note">
+              <span class="mono-tag">СОВЕТ МАСТЕРА</span>
+              <h3>Нужен нестандартный размер или редкий фитинг?</h3>
+              <p>
+                Если конкретной позиции нет на полке в день обращения, привезём под заказ с ближайшей поставкой за 1–2 рабочих дня без переплаты за доставку из областного центра.
+              </p>
+              <a class="btn btn-dark" href="tel:+375298080660">Позвонить в магазин</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUDGET ESTIMATOR IN BYN -->
+    <section class="section section-alt" id="calc">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-mono">02 / ОРИЕНТИР СМЕТЫ</span>
+            <h2 class="section-title">Быстрый расчёт бюджета покупки в BYN</h2>
+          </div>
+          <p class="section-lead">
+            Выберите задачу, масштаб объекта и способ получения в Жабинке — передайте готовый расчёт в заявку.
+          </p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-controls">
+            <div class="calc-group">
+              <span class="calc-heading">1. Набор материалов под задачу</span>
+              <div class="calc-presets" id="calc-presets"></div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-heading">2. Объём и масштаб</span>
+              <div class="calc-scales" id="calc-scales"></div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-heading">3. Самовывоз или доставка</span>
+              <div class="calc-deliveries" id="calc-deliveries"></div>
+            </div>
+
+            <div class="calc-group">
+              <span class="calc-heading">4. Дополнительные услуги</span>
+              <div class="calc-extras" id="calc-extras"></div>
+            </div>
+          </div>
+
+          <aside class="calc-ledger spotlight-card">
+            <div class="ledger-head">
+              <span class="mono-tag">ПРЕДВАРИТЕЛЬНАЯ СПЕЦИФИКАЦИЯ</span>
+              <span class="ledger-city">ЖАБИНКА</span>
+            </div>
+            <h3 class="ledger-title" id="summary-title">—</h3>
+            <p class="ledger-desc" id="summary-desc">—</p>
+
+            <div class="ledger-price-box">
+              <span class="mono-tag">ОРИЕНТИРОВОЧНАЯ СУММА</span>
+              <strong class="ledger-price" id="summary-price">от 185 BYN</strong>
+            </div>
+
+            <dl class="ledger-meta">
+              <div>
+                <dt>Получение</dt>
+                <dd id="summary-delivery">Самовывоз</dd>
+              </div>
+              <div>
+                <dt>Оплата</dt>
+                <dd>Наличные / карта при получении</dd>
+              </div>
+            </dl>
+
+            <button type="button" class="btn btn-amber btn-magnetic btn-full" id="apply-calc-btn">
+              Передать смету в заявку
+            </button>
+            <p class="ledger-footnote">
+              Точную стоимость по вашим размерам и остаткам менеджер подтвердит по телефону.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS + REVIEWS -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-mono">03 / ПОРЯДОК РАБОТЫ</span>
+            <h2 class="section-title">От звонка до погрузки — без лишних кругов</h2>
+          </div>
+        </div>
+
+        <div class="process-track" id="process-track">
+          <div class="process-line" aria-hidden="true">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+          <div class="process-grid" id="process-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow-mono">04 / ПОКУПАТЕЛИ В ЖАБИНКЕ</span>
+            <h2 class="section-title">Почему за материалами возвращаются на Заречную 6А/2</h2>
+          </div>
+        </div>
+        <div class="reviews-grid" id="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- LEAD FORM & CONTACTS -->
+    <section class="section" id="lead-form-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="eyebrow-mono">05 / КОНТАКТЫ И ЗАЯВКА</span>
+          <h2 class="section-title">Соберём заказ или подскажем по остаткам</h2>
+          <p class="section-lead">
+            Оставьте номер телефона — перезвоним в рабочее время, сверим наличие крепежа, смесей или инструмента на складе и подготовим к выдаче.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-item">
+              <span class="mono-tag">ТЕЛЕФОН МАГАЗИНА</span>
+              <a class="contact-big" href="tel:+375298080660">+375 (29) 808-06-60</a>
+            </div>
+            <div class="contact-item">
+              <span class="mono-tag">АДРЕС В ЖАБИНКЕ</span>
+              <strong>ул. Заречная 6А/2</strong>
+              <a
+                class="contact-map-link"
+                href="https://yandex.by/maps/?text=Жабинка%2C%20ул.%20Заречная%206А%2F2"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Построить маршрут на карте →
+              </a>
+            </div>
+            <div class="contact-item">
+              <span class="mono-tag">РЕЖИМ РАБОТЫ</span>
+              <strong>Пн–Сб: 08:30–19:00 · Вс: 09:00–16:00</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card spotlight-card">
+          <h3 class="form-card-title">Заявка на подбор или доставку</h3>
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-name"
+                name="name"
+                type="text"
+                placeholder="Например, Сергей"
+                required
+                minlength="2"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                data-phone-rb
+                placeholder="+375 (29) 808-06-60"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Что нужно подобрать или рассчитать</label>
+              <input
+                class="ws-input"
+                id="lead-service"
+                name="service"
+                type="text"
+                placeholder="Например, штукатурка 10 мешков + грунтовка"
+              />
+            </div>
+
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input
+                  class="ws-checkbox"
+                  id="lead-consent"
+                  name="consent"
+                  type="checkbox"
+                  value="1"
+                  required
+                />
+                <span>
+                  Даю согласие на обработку персональных данных в соответствии с
+                  <button type="button" class="ws-link-btn" data-open-privacy>
+                    Политикой конфиденциальности
+                  </button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+
+            <button class="ws-submit-btn btn-magnetic" type="submit">Отправить заявку</button>
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Магазин «МастерОК» · Строительный магазин</strong>
+        <p>г. Жабинка, ул. Заречная 6А/2 · Тел.: +375 (29) 808-06-60</p>
+      </div>
+      <div class="footer-legal">
+        <p>Демо-концепт (не является публичной офертой)</p>
+        <button type="button" class="ws-link-btn footer-privacy-btn" data-open-privacy>
+          Политика конфиденциальности (Закон РБ № 99-З)
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Фиксированная мобильная панель: только честные каналы (звонок, смета, заявка) -->
+  <nav class="ws-mobile-bar" aria-label="Быстрые действия">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375298080660">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-calc" href="#calc">Смета BYN</a>
+    <a class="ws-mobile-action ws-mobile-lead" href="#lead-form-section">Заявка</a>
+  </nav>
+
+  <!-- Модальное окно Политики конфиденциальности (Закон РБ № 99-З) -->
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных» и определяет порядок обработки данных пользователей сайта.
+        </p>
+        <h3>1. Оператор персональных данных</h3>
+        <p data-privacy-operator>
+          Демо-концепт для «Магазин МастерОК», г. Жабинка, ул. Заречная 6А/2, тел. +375 (29) 808-06-60.
+          В боевой версии сайта здесь указываются полное наименование юрлица/ИП и УНП.
+        </p>
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, контактный номер телефона (+375) и комментарий по подбору стройматериалов;</li>
+          <li>Цель обработки — обратная связь, проверка наличия товара и расчёт заказа в BYN.</li>
+        </ul>
+        <h3>3. Правовые основания и сроки хранения</h3>
+        <p>
+          Обработка осуществляется на основании добровольного согласия субъекта персональных данных (отметка
+          чекбокса под формой) и прекращается после достижения цели обработки либо по требованию пользователя.
+        </p>
+        <h3>4. Права субъекта персональных данных</h3>
+        <p>
+          Вы вправе в любой момент отозвать согласие, запросить информацию об обработке или потребовать удаления
+          ваших данных, обратившись по телефону +375 (29) 808-06-60.
+        </p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

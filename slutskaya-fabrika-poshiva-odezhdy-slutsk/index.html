@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Слуцкая фабрика пошива одежды — Ателье и ремонт обуви в Слуцке | ул. Ленина, 177</title>
+  <meta
+    name="description"
+    content="Слуцкая фабрика пошива одежды (г. Слуцк, ул. Ленина, 177): пошив по меркам, подгонка одежды, ремонт верхней одежды и кожи, мастерская ремонта обуви. Цены в BYN."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Слуцкая фабрика пошива одежды — Ателье и ремонт обуви в Слуцке" />
+  <meta
+    property="og:description"
+    content="Пошив и реставрация одежды, замена молний и ремонт обуви в Слуцке на ул. Ленина, 177. Расчёт стоимости в BYN и запись на примерку."
+  />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Onest:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Слуцкая фабрика пошива одежды — на главную">
+        <span class="brand-crest" aria-hidden="true">СФ</span>
+        <span class="brand-stack">
+          <span class="brand-name">Слуцкая фабрика</span>
+          <span class="brand-sub">Пошив одежды · Ремонт обуви</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Навигация">
+        <a href="#directions">Направления</a>
+        <a href="#calc">Калькулятор BYN</a>
+        <a href="#process">Этапы работы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#lead-form-section">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375179558315">+375 (17) 955-83-15</a>
+        <a class="btn btn-burgundy btn-sm" href="#lead-form-section">Записаться</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню"
+        >
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#directions">Направления ателье</a>
+      <a href="#calc">Калькулятор в BYN</a>
+      <a href="#process">Как мы работаем</a>
+      <a href="#reviews">Отзывы жителей Слуцка</a>
+      <a href="#lead-form-section">Запись и адрес</a>
+      <a class="drawer-phone" href="tel:+375179558315">+375 (17) 955-83-15</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SPLIT STICKY RAIL HERO & SHOWCASE -->
+    <section class="split-showcase" id="directions">
+      <div class="container split-layout">
+        <!-- Sticky Left Editorial Rail -->
+        <aside class="sticky-rail">
+          <div class="rail-kicker">
+            <span class="brass-tag">СЛУЦК · УЛ. ЛЕНИНА, 177</span>
+            <span class="stitch-line" aria-hidden="true"></span>
+          </div>
+
+          <h1 class="hero-title">
+            Мастерство кроя <em>и бережный ремонт</em> одежды и обуви
+          </h1>
+
+          <div class="hero-copy">
+            <p class="hero-lead">
+              Слуцкая фабрика пошива одежды объединяет швейный цех, ателье индивидуальной подгонки и обувную мастерскую. Берёмся как за пошив костюма по меркам, так и за аккуратную замену молнии, подкладки или набоек.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-burgundy btn-magnetic" href="#lead-form-section">Записаться на приём</a>
+              <a class="btn btn-linen" href="#calc">Рассчитать в BYN</a>
+            </div>
+          </div>
+
+          <div class="rail-kpis">
+            <div class="rail-kpi">
+              <strong class="kpi-num">4 цеха</strong>
+              <span>пошив, подгонка, кожа, обувь</span>
+            </div>
+            <div class="rail-kpi">
+              <strong class="kpi-num">от 18 BYN</strong>
+              <span>ремонт и подгонка изделий</span>
+            </div>
+            <div class="rail-kpi">
+              <strong class="kpi-num">1 адрес</strong>
+              <span>центр Слуцка, ул. Ленина, 177</span>
+            </div>
+          </div>
+
+          <div class="rail-contact-box">
+            <span>Телефон приёмной (городской)</span>
+            <a href="tel:+375179558315">+375 (17) 955-83-15</a>
+          </div>
+        </aside>
+
+        <!-- Right Scrolling Atelier Column -->
+        <div class="scrolling-rail">
+          <div class="atelier-hero-card spotlight-card">
+            <div class="atelier-svg-wrap" role="img" aria-label="Иллюстрация раскройного стола, портновских ножниц, строчки и обувной колодки">
+              <svg class="atelier-visual-svg" viewBox="0 0 640 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="640" height="420" fill="#1E2022"/>
+                <!-- Tailor cutting mat grid -->
+                <rect x="24" y="24" width="592" height="372" stroke="#B08448" stroke-width="1.2" stroke-dasharray="6 4"/>
+                <line x1="24" y1="76" x2="616" y2="76" stroke="#34373B"/>
+                <text x="44" y="56" fill="#B08448" font-family="Onest, sans-serif" font-size="12" letter-spacing="2">АТЕЛЬЕ И ОБУВНАЯ МАСТЕРСКАЯ · ЛЕНИНА, 177</text>
+
+                <!-- Pattern Dress Form / Jacket Lapel Silhouette -->
+                <g transform="translate(52, 102)">
+                  <rect x="0" y="0" width="256" height="264" fill="#25282B" stroke="#3D4147"/>
+                  <path d="M128 34 C146 34 156 46 156 62 L182 88 L170 228 H86 L74 88 L100 62 C100 46 110 34 128 34 Z" stroke="#F8F5EE" stroke-width="2" fill="#1E2022"/>
+                  <path d="M128 34 V228" stroke="#8C2D38" stroke-width="1.5" stroke-dasharray="4 4"/>
+                  <path d="M104 64 L128 112 L152 64" stroke="#B08448" stroke-width="2"/>
+                  <circle cx="128" cy="142" r="3" fill="#B08448"/>
+                  <circle cx="128" cy="168" r="3" fill="#B08448"/>
+                  <text x="20" y="248" fill="#D2CCC0" font-family="Onest, sans-serif" font-size="12">ИНДИВИДУАЛЬНЫЕ ЛЕКАЛА И ПОСАДКА</text>
+                </g>
+
+                <!-- Shears + Spool + Shoe Last -->
+                <g transform="translate(332, 102)">
+                  <rect x="0" y="0" width="256" height="124" fill="#25282B" stroke="#3D4147"/>
+                  <text x="18" y="28" fill="#B08448" font-family="Onest, sans-serif" font-size="11" letter-spacing="1">ПОРТНОВСКИЙ ЦЕХ</text>
+                  <!-- Brass shears motif -->
+                  <circle cx="48" cy="76" r="14" stroke="#B08448" stroke-width="2.5"/>
+                  <circle cx="48" cy="100" r="11" stroke="#B08448" stroke-width="2.5"/>
+                  <path d="M62 78 L156 90 L60 94" stroke="#F8F5EE" stroke-width="2.5" stroke-linecap="round"/>
+                  <!-- Burgundy spool -->
+                  <rect x="184" y="54" width="38" height="48" rx="3" fill="#8C2D38"/>
+                  <rect x="180" y="48" width="46" height="8" rx="2" fill="#B08448"/>
+                  <rect x="180" y="100" width="46" height="8" rx="2" fill="#B08448"/>
+                </g>
+
+                <g transform="translate(332, 242)">
+                  <rect x="0" y="0" width="256" height="124" fill="#25282B" stroke="#8C2D38"/>
+                  <text x="18" y="28" fill="#F8F5EE" font-family="Onest, sans-serif" font-size="11" letter-spacing="1">ОБУВНОЕ ОТДЕЛЕНИЕ</text>
+                  <!-- Shoe profile + sole stitch -->
+                  <path d="M36 92 C48 64 78 58 102 72 C126 84 166 84 198 86 C214 87 222 95 220 104 H34 Z" fill="#B08448" fill-opacity="0.22" stroke="#F8F5EE" stroke-width="2"/>
+                  <path d="M34 104 H220" stroke="#8C2D38" stroke-width="4" stroke-dasharray="6 3"/>
+                  <rect x="34" y="106" width="34" height="8" fill="#B08448"/>
+                </g>
+              </svg>
+            </div>
+            <div class="atelier-card-caption">
+              <span>Фабричная база оборудования · Профессиональная фурнитура и колодки</span>
+            </div>
+          </div>
+
+          <div class="craft-cards-stack">
+            <article class="craft-card spotlight-card">
+              <span class="brass-tag">01 · ПОШИВ ПО МЕРКАМ</span>
+              <h3>Деловая, повседневная и форменная одежда</h3>
+              <p>Снимаем точные мерки, помогаем с расходом ткани, выполняем промежуточную примерку и аккуратно отпариваем изделие к выдаче.</p>
+            </article>
+            <article class="craft-card spotlight-card">
+              <span class="brass-tag">02 · ПОДГОНКА И РЕСТАВРАЦИЯ</span>
+              <h3>Вторая жизнь любимого пальто, платья или куртки</h3>
+              <p>Укорачиваем рукава и низ с сохранением оригинальной отделки, меняем подкладку и подбираем молнии точно в цвет ткани.</p>
+            </article>
+            <article class="craft-card spotlight-card">
+              <span class="brass-tag">03 · РЕМОНТ ОБУВИ В ТОМ ЖЕ ЗДАНИИ</span>
+              <h3>Набойки, прошивка, молнии и уход за кожей</h3>
+              <p>Не нужно искать две разные мастерские в Слуцке: приносите одежду и сезонную обувь за один визит на ул. Ленина, 177.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <span>ПОШИВ ПО МЕРКАМ</span>
+        <span>ПОДГОНКА ПО ФИГУРЕ</span>
+        <span>ВЕРХНЯЯ ОДЕЖДА И КОЖА</span>
+        <span>ЗАМЕНА МОЛНИЙ И ПОДКЛАДКИ</span>
+        <span>НАБОЙКИ И ПРОШИВКА ОБУВИ</span>
+        <span>СЛУЦК · ЛЕНИНА, 177</span>
+        <span>ПОШИВ ПО МЕРКАМ</span>
+        <span>ПОДГОНКА ПО ФИГУРЕ</span>
+        <span>ВЕРХНЯЯ ОДЕЖДА И КОЖА</span>
+        <span>ЗАМЕНА МОЛНИЙ И ПОДКЛАДКИ</span>
+        <span>НАБОЙКИ И ПРОШИВКА ОБУВИ</span>
+        <span>СЛУЦК · ЛЕНИНА, 177</span>
+      </div>
+    </div>
+
+    <!-- INTERACTIVE ATELIER & SHOE-REPAIR CONFIGURATOR -->
+    <section class="section section-alt" id="calc">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="brass-tag">КАЛЬКУЛЯТОР МАСТЕРСКОЙ</span>
+            <h2 class="section-title">Рассчитайте ориентир стоимости в <em>BYN</em></h2>
+          </div>
+          <p class="section-lead">
+            Выберите направление, сложность работы и желаемый срок готовности — итоговую строку можно сразу передать в форму записи.
+          </p>
+        </div>
+
+        <div class="calc-tabs" id="calc-tabs" role="tablist" aria-label="Направления ателье"></div>
+
+        <div class="calc-body">
+          <div class="calc-left">
+            <div class="calc-services-card">
+              <span class="brass-tag" id="calc-code">МАСТЕРСКАЯ 01</span>
+              <p class="calc-cat-desc" id="calc-cat-desc"></p>
+              <div class="calc-items-list" id="calc-items-list"></div>
+            </div>
+
+            <div class="calc-selectors">
+              <div>
+                <span class="calc-sublabel">Сложность и материал</span>
+                <div class="selector-grid" id="calc-complexity"></div>
+              </div>
+              <div>
+                <span class="calc-sublabel">Срочность выполнения</span>
+                <div class="selector-grid" id="calc-urgency"></div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="calc-summary spotlight-card">
+            <span class="brass-tag">ЛИСТ ЗАКАЗА · СЛУЦК</span>
+            <h3 id="summary-title">—</h3>
+            <p class="summary-note" id="summary-note">—</p>
+
+            <div class="summary-price-panel">
+              <span>Предварительная оценка</span>
+              <strong id="summary-price">от 120 BYN</strong>
+            </div>
+
+            <dl class="summary-dl">
+              <div>
+                <dt>Срок готовности</dt>
+                <dd id="summary-days">5–8 раб. дней</dd>
+              </div>
+              <div>
+                <dt>Приём заказов</dt>
+                <dd>ул. Ленина, 177</dd>
+              </div>
+            </dl>
+
+            <button type="button" class="btn btn-burgundy btn-magnetic btn-full" id="apply-calc-btn">
+              Записаться с этим расчётом
+            </button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS & REVIEWS -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="brass-tag">ПОРЯДОК РАБОТЫ</span>
+            <h2 class="section-title">Четыре шага от примерки до готового изделия</h2>
+          </div>
+        </div>
+
+        <div class="process-track" id="process-track">
+          <div class="process-line" aria-hidden="true">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+          <div class="process-grid" id="process-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="brass-tag">ОТЗЫВЫ КЛИЕНТОВ</span>
+            <h2 class="section-title">Репутация, проверенная жителями Слуцка</h2>
+          </div>
+        </div>
+        <div class="reviews-grid" id="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- LEAD FORM & CONTACTS -->
+    <section class="section" id="lead-form-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="brass-tag">ПРИЁМНАЯ МАСТЕРСКОЙ</span>
+          <h2 class="section-title">Запишитесь на примерку или <em>уточните</em> цену по телефону</h2>
+          <p class="section-lead">
+            Оставьте заявку — мастер или приёмщик перезвонит, подскажет ориентир стоимости и удобное время визита на ул. Ленина, 177.
+          </p>
+
+          <div class="contact-meta-list">
+            <div class="contact-meta-item">
+              <span>Городской телефон</span>
+              <a href="tel:+375179558315">+375 (17) 955-83-15</a>
+            </div>
+            <div class="contact-meta-item">
+              <span>Адрес в Слуцке</span>
+              <strong>ул. Ленина, 177</strong>
+              <a
+                class="map-link"
+                href="https://yandex.by/maps/?text=Слуцк%2C%20ул.%20Ленина%2C%20177"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Открыть на Яндекс.Картах →
+              </a>
+            </div>
+            <div class="contact-meta-item">
+              <span>График работы</span>
+              <strong>Пн–Пт: 08:30–18:00 · Сб: 09:00–15:00</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card spotlight-card">
+          <h3>Заявка в ателье и обувную мастерскую</h3>
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-name"
+                name="name"
+                type="text"
+                placeholder="Например, Елена"
+                required
+                minlength="2"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                data-phone-rb
+                placeholder="+375 (29) 123-45-67"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Услуга (пошив, подгонка или ремонт обуви)</label>
+              <input
+                class="ws-input"
+                id="lead-service"
+                name="service"
+                type="text"
+                placeholder="Например, подгонка пальто или набойки"
+              />
+            </div>
+
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input
+                  class="ws-checkbox"
+                  id="lead-consent"
+                  name="consent"
+                  type="checkbox"
+                  value="1"
+                  required
+                />
+                <span>
+                  Даю согласие на обработку персональных данных в соответствии с
+                  <button type="button" class="ws-link-btn" data-open-privacy>
+                    Политикой конфиденциальности
+                  </button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+
+            <button class="ws-submit-btn btn-magnetic" type="submit">Отправить заявку</button>
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Слуцкая фабрика пошива одежды · Ателье и ремонт обуви</strong>
+        <p>г. Слуцк, ул. Ленина, 177 · Тел.: +375 (17) 955-83-15</p>
+      </div>
+      <div class="footer-legal">
+        <p>Демо-концепт (не является публичной офертой)</p>
+        <button type="button" class="ws-link-btn footer-privacy-btn" data-open-privacy>
+          Политика конфиденциальности (Закон РБ № 99-З)
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Фиксированная мобильная панель: только честные каналы (городской телефон, расчёт, заявка) -->
+  <nav class="ws-mobile-bar" aria-label="Быстрая связь">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375179558315">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-calc" href="#calc">Цены BYN</a>
+    <a class="ws-mobile-action ws-mobile-lead" href="#lead-form-section">Записаться</a>
+  </nav>
+
+  <!-- Модалка Политики конфиденциальности -->
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных» и определяет порядок обработки данных пользователей сайта.
+        </p>
+        <h3>1. Оператор персональных данных</h3>
+        <p data-privacy-operator>
+          Демо-концепт для «Слуцкая фабрика пошива одежды», г. Слуцк, ул. Ленина, 177, тел. +375 (17) 955-83-15.
+          В продакшен-версии здесь указываются официальное наименование юрлица и УНП.
+        </p>
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, номер телефона (+375) и описание требуемого пошива или ремонта;</li>
+          <li>Цель обработки — консультация по срокам, стоимости в BYN и запись в мастерскую.</li>
+        </ul>
+        <h3>3. Правовые основания и сроки хранения</h3>
+        <p>
+          Обработка осуществляется на основании добровольного согласия субъекта персональных данных (отметка
+          чекбокса под формой) и прекращается после достижения цели обработки либо по требованию пользователя.
+        </p>
+        <h3>4. Права субъекта персональных данных</h3>
+        <p>
+          Вы вправе в любой момент отозвать согласие или потребовать удаления ваших данных, обратившись по телефону
+          +375 (17) 955-83-15.
+        </p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
