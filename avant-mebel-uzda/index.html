@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Авант Мебель — Салон мебели в Узде | Шкафы, кухни и столовые группы в BYN</title>
+  <meta
+    name="description"
+    content="Мебельный салон «Авант Мебель» в Узде (ул. Новицкого, 15): шкафы-купе от 790 BYN, кухни под размер, гостиные, столы и стулья. Замер, доставка и сборка по Узде и району. +375 (29) 771-82-51."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Авант Мебель — Салон мебели в Узде | Каталог и расчёт в BYN" />
+  <meta
+    property="og:description"
+    content="Шкафы-купе, кухни, прихожие, столы и стулья в Узде на ул. Новицкого, 15. Интерактивный расчёт бюджета в BYN с доставкой и сборкой."
+  />
+  <meta property="og:image" content="./assets/hero-showroom.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Oranienbaum&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Перейти к каталогу и расчёту</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Авант Мебель — на главную">
+        <svg width="36" height="36" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+          <rect width="48" height="48" rx="8" fill="#211A15"/>
+          <rect x="9" y="10" width="30" height="28" stroke="#A67D46" stroke-width="2"/>
+          <line x1="24" y1="10" x2="24" y2="38" stroke="#F7F4EE" stroke-width="1.8"/>
+          <line x1="20" y1="22" x2="20" y2="27" stroke="#A67D46" stroke-width="2"/>
+          <line x1="28" y1="22" x2="28" y2="27" stroke="#A67D46" stroke-width="2"/>
+        </svg>
+        <span class="brand-stack">
+          <span class="brand-name">Авант Мебель</span>
+          <span class="brand-sub">Шоурум · Узда</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Навигация по сайту">
+        <a href="#catalog">Каталог</a>
+        <a href="#calc">Калькулятор BYN</a>
+        <a href="#process">Этапы работы</a>
+        <a href="#lead-form-section">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375297718251">+375 (29) 771-82-51</a>
+        <a class="btn btn-brass btn-sm magnetic-cta" href="#lead-form-section">Записаться на замер</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="mobile-drawer-links">
+        <a href="#catalog">Гид по категориям</a>
+        <a href="#calc">Калькулятор бюджета в BYN</a>
+        <a href="#process">Этапы и вопросы</a>
+        <a href="#lead-form-section">Заявка и шоурум на Новицкого, 15</a>
+        <a href="tel:+375297718251">Позвонить: +375 (29) 771-82-51</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <div class="hero-top-meta">
+          <span><strong>г. Узда</strong> · ул. Новицкого, 15</span>
+          <span>Корпусная и интерьерная мебель · <strong>Замер, доставка, сборка</strong></span>
+        </div>
+        <div class="meta-line" aria-hidden="true"></div>
+
+        <div class="hero-grid">
+          <div>
+            <h1 class="hero-title">
+              Мебель под ваш интерьер в <span>Узде</span> — с понятной сметой в BYN
+            </h1>
+            <p class="hero-lead">
+              В шоуруме «Авант Мебель» на ул. Новицкого, 15 подбираем шкафы-купе, кухни, прихожие, столы и стулья без навязанных переплат: точный замер, выбор декоров вживую и сборка под ключ по Узде и району.
+            </p>
+            <div class="hero-ctas">
+              <a class="btn btn-brass magnetic-cta" href="#calc">Рассчитать бюджет в BYN</a>
+              <a class="btn btn-outline" href="tel:+375297718251">Позвонить +375 (29) 771-82-51</a>
+            </div>
+            <div class="hero-kpi-strip">
+              <div>
+                <span class="kpi-num tabular">от 790 BYN</span>
+                <span class="kpi-label">Шкафы-купе под размер</span>
+              </div>
+              <div>
+                <span class="kpi-num tabular">14 дней</span>
+                <span class="kpi-label">Средний срок выпуска</span>
+              </div>
+              <div>
+                <span class="kpi-num tabular">до 30 км</span>
+                <span class="kpi-label">Выезд по Узденскому району</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual-col">
+            <div class="hero-frame" id="hero-visual">
+              <img
+                src="./assets/hero-showroom.jpg"
+                alt="Интерьер шоурума Авант Мебель с кухней из ореха, обеденным столом и стульями в дневном свете"
+              />
+            </div>
+            <div class="hero-plaque">
+              <span class="plaque-kicker">Салон · Ул. Новицкого, 15</span>
+              <span class="plaque-text">Живые образцы фасадов, столешниц и фурнитуры</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="showroom-marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span class="marquee-item">Шкафы-купе на заказ <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Кухни под размер <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Гостиные и прихожие <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Столы и стулья в наличии <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Узда · ул. Новицкого, 15 <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Шкафы-купе на заказ <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Кухни под размер <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Гостиные и прихожие <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Столы и стулья в наличии <span class="marquee-dot"></span></span>
+        <span class="marquee-item">Узда · ул. Новицкого, 15 <span class="marquee-dot"></span></span>
+      </div>
+    </div>
+
+    <section class="section" id="catalog">
+      <div class="container split-rail-layout">
+        <aside class="sticky-rail" aria-label="Гид по категориям салона">
+          <p class="section-kicker">Гид по ассортименту</p>
+          <h2 class="section-title">Четыре направления салона</h2>
+          <p class="section-lead">
+            Переключайте категорию — покажем ключевые параметры, сроки и ориентиры цен в BYN.
+          </p>
+
+          <div class="cat-tabs" id="cat-tabs" role="tablist" aria-label="Категории мебели"></div>
+
+          <div class="rail-spec-box" id="rail-spec-box">
+            <div class="rail-spec-top">
+              <span class="rail-price tabular" id="rail-price">от 790 BYN</span>
+              <span class="rail-time" id="rail-time">12–16 дней</span>
+            </div>
+            <p class="rail-summary" id="rail-summary"></p>
+            <ul class="rail-spec-list" id="rail-specs"></ul>
+            <button type="button" class="btn btn-walnut btn-sm magnetic-cta" id="jump-to-calc">
+              Рассчитать эту категорию в калькуляторе
+            </button>
+          </div>
+        </aside>
+
+        <div class="rail-content-col">
+          <div class="showroom-photo-card" id="showroom-photo-card">
+            <img
+              src="./assets/wardrobe-craft.jpg"
+              alt="Встроенный шкаф и прихожая из дымчатого ореха с латунными ручками"
+            />
+          </div>
+
+          <div class="showroom-cards-grid" id="showroom-cards"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-stone" id="calc">
+      <div class="container">
+        <p class="section-kicker">Интерактивная смета в белорусских рублях</p>
+        <h2 class="section-title">Рассчитайте ориентировочный бюджет заказа</h2>
+        <p class="section-lead">
+          Выберите категорию мебели, габарит, материал фасадов и формат доставки — готовый расчёт можно сразу передать в заявку.
+        </p>
+
+        <div class="calc-layout">
+          <div class="calc-controls">
+            <div>
+              <h3 class="calc-step-label">1. Категория мебели</h3>
+              <div class="calc-grid-2" id="calc-categories"></div>
+            </div>
+
+            <div>
+              <h3 class="calc-step-label">2. Габариты / длина изделия</h3>
+              <div class="calc-grid-2" id="calc-sizes"></div>
+            </div>
+
+            <div>
+              <h3 class="calc-step-label">3. Материал и фурнитура</h3>
+              <div class="calc-grid-3" id="calc-materials"></div>
+            </div>
+
+            <div>
+              <h3 class="calc-step-label">4. Доставка и сборка (Узда и район)</h3>
+              <div class="calc-grid-3" id="calc-deliveries"></div>
+            </div>
+          </div>
+
+          <aside class="calc-ledger spotlight-card" aria-label="Итоговая смета в BYN">
+            <p class="ledger-kicker">Предварительный расчёт</p>
+            <h3 class="ledger-title">Спецификация заказа</h3>
+            <div class="ledger-rows" id="ledger-rows"></div>
+            <div class="ledger-total-wrap">
+              <span class="ledger-total-label">Ориентир по бюджету</span>
+              <strong class="ledger-total-val tabular" id="calc-total">от 790 BYN</strong>
+            </div>
+            <p class="ledger-note">
+              Точная стоимость фиксируется в BYN после замера помещения или осмотра готового комплекта в салоне.
+            </p>
+            <div class="ledger-actions">
+              <button type="button" class="btn btn-brass magnetic-cta" id="apply-calc-btn">
+                Передать расчёт в заявку
+              </button>
+              <a class="btn btn-ghost-light" href="tel:+375297718251">
+                Обсудить по телефону +375 (29) 771-82-51
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <p class="section-kicker">Прозрачный порядок работы</p>
+        <h2 class="section-title">От визита в салон до сборки дома</h2>
+
+        <div class="process-track" id="process-track">
+          <div class="process-line-bg" aria-hidden="true">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+          <div class="process-grid">
+            <article class="process-step">
+              <span class="step-roman">I</span>
+              <h3>Подбор в шоуруме</h3>
+              <p>Сравниваете декоры на ул. Новицкого, 15 и получаете предварительную вилку бюджета в BYN.</p>
+            </article>
+            <article class="process-step">
+              <span class="step-roman">II</span>
+              <h3>Замер в Узде и районе</h3>
+              <p>Приезжаем на адрес, снимаем точные размеры стен, углов, выводов электрики и сантехники.</p>
+            </article>
+            <article class="process-step">
+              <span class="step-roman">III</span>
+              <h3>Фиксация сметы</h3>
+              <p>Утверждаем чертёж и закрепляем итоговую цену и срок изготовления без скрытых доплат.</p>
+            </article>
+            <article class="process-step">
+              <span class="step-roman">IV</span>
+              <h3>Доставка и сборка</h3>
+              <p>Заносим мебель, регулируем все фасады и доводчики и убираем за собой упаковку.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="faq-wrap">
+          <div>
+            <p class="section-kicker">Ответы на вопросы</p>
+            <h2 class="section-title">Что спрашивают чаще всего</h2>
+            <p class="section-lead">
+              Если не нашли нужный размер или комплектацию в каталоге, позвоните — подберём решение под ваш бюджет.
+            </p>
+          </div>
+
+          <div class="faq-list" id="faq-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-stone" id="lead-form-section">
+      <div class="container">
+        <p class="section-kicker">Салон и выездной замер</p>
+        <h2 class="section-title">Записаться в шоурум или вызвать замерщика</h2>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-row">
+              <span class="contact-label">Адрес салона</span>
+              <span class="contact-value">г. Узда, ул. Новицкого, 15</span>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Телефон</span>
+              <a class="contact-value" href="tel:+375297718251">+375 (29) 771-82-51</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Режим работы</span>
+              <span class="contact-value">Вт–Сб 10:00–19:00, Вс 10:00–16:00</span>
+            </div>
+            <div>
+              <a
+                class="btn btn-outline"
+                href="https://yandex.by/maps/?text=%D0%A3%D0%B7%D0%B4%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%9D%D0%BE%D0%B2%D0%B8%D1%86%D0%BA%D0%BE%D0%B3%D0%BE%2C%2015"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Построить маршрут на Яндекс.Картах
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap">
+            <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+              <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+              <div class="ws-field">
+                <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+                <input
+                  class="ws-input"
+                  id="lead-name"
+                  name="name"
+                  type="text"
+                  placeholder="Например, Сергей"
+                  required
+                  minlength="2"
+                  autocomplete="name"
+                />
+              </div>
+
+              <div class="ws-field">
+                <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+                <input
+                  class="ws-input"
+                  id="lead-phone"
+                  name="phone"
+                  type="tel"
+                  inputmode="tel"
+                  data-phone-rb
+                  placeholder="+375 (29) 123-45-67"
+                  required
+                  autocomplete="tel"
+                />
+              </div>
+
+              <div class="ws-field">
+                <label class="ws-label" for="lead-service">Интересующая мебель или параметры расчёта</label>
+                <input
+                  class="ws-input"
+                  id="lead-service"
+                  name="service"
+                  type="text"
+                  placeholder="Например, шкаф-купе 2.2 м в прихожую, замер в Узде"
+                />
+              </div>
+
+              <div class="ws-consent">
+                <label class="ws-checkbox-label">
+                  <input
+                    class="ws-checkbox"
+                    id="lead-consent"
+                    name="consent"
+                    type="checkbox"
+                    value="1"
+                    required
+                  />
+                  <span>
+                    Даю согласие на обработку персональных данных в соответствии с
+                    <button type="button" class="ws-link-btn" data-open-privacy>
+                      Политикой конфиденциальности
+                    </button>
+                    (Закон РБ № 99-З).
+                  </span>
+                </label>
+              </div>
+
+              <button class="ws-submit-btn magnetic-cta" type="submit">Отправить заявку</button>
+
+              <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Демо-концепт сайта для салона «Авант Мебель» (г. Узда, ул. Новицкого, 15) — не является публичной офертой.</span>
+      <button type="button" class="footer-privacy-btn" data-open-privacy>Политика конфиденциальности (Закон РБ № 99-З)</button>
+    </div>
+  </footer>
+
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных» и определяет порядок обработки данных пользователей сайта.
+        </p>
+        <h3>1. Оператор персональных данных</h3>
+        <p data-privacy-operator>
+          Демо-концепт для мебельного салона «Авант Мебель» (г. Узда, ул. Новицкого, 15). В продакшен-версии сайта здесь размещаются полные реквизиты и УНП организации.
+        </p>
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, контактный номер телефона (+375) и параметры запрашиваемой мебели;</li>
+          <li>Цель обработки — консультация, согласование замера и расчёт стоимости в BYN.</li>
+        </ul>
+        <h3>3. Правовые основания и права субъекта</h3>
+        <p>
+          Обработка осуществляется на основании добровольного согласия (отметка чекбокса под формой). Вы вправе в любой момент отозвать согласие или запросить удаление данных по телефону +375 (29) 771-82-51.
+        </p>
+      </div>
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="ws-mobile-bar" aria-label="Быстрые действия">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375297718251">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-calc" href="#calc">Калькулятор</a>
+    <a class="ws-mobile-action ws-mobile-lead" href="#lead-form-section">Заявка</a>
+  </nav>
+</body>
+</html>
