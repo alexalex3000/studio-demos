@@ -1,0 +1,606 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Воложинская пивоварня — ресторан, крафтовая варка и гриль в Воложине</title>
+  <meta
+    name="description"
+    content="Воложинская пивоварня в Воложине (Партизанская ул., 4А): свежее пенное собственного производства, горячие блюда с мангала, банкеты и честный прайс в BYN. Бронь стола по телефону +375 (29) 791-36-25."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Воложинская пивоварня — варочный цех и кухня в Воложине" />
+  <meta
+    property="og:description"
+    content="6 кранов собственной варки, блюда на берёзовых углях и расчёт стола или банкета в BYN. Партизанская ул., 4А."
+  />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,700&family=Golos+Text:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Воложинская пивоварня — на главную">
+        <svg class="brand-emblem" width="38" height="38" viewBox="0 0 42 42" fill="none" aria-hidden="true">
+          <circle cx="21" cy="21" r="19.5" stroke="#B86524" stroke-width="1.5"/>
+          <path d="M14 14H27V27C27 30.3 24.3 33 21 33H20C16.7 33 14 30.3 14 27V14Z" stroke="#F5EFE4" stroke-width="1.7"/>
+          <path d="M27 17H30.5C31.9 17 33 18.1 33 19.5V23.5C33 24.9 31.9 26 30.5 26H27" stroke="#F5EFE4" stroke-width="1.7"/>
+          <path d="M14 19.5H27" stroke="#B86524" stroke-width="1.7"/>
+        </svg>
+        <span class="brand-stack">
+          <span class="brand-name">Воложинская</span>
+          <span class="brand-sub">пивоварня · с 12:00</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#menu">Меню и краны</a>
+        <a href="#brewhouse">Варочный цех</a>
+        <a href="#estimator">Расчёт стола</a>
+        <a href="#lead-form-section">Бронь</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375297913625">+375 (29) 791-36-25</a>
+        <a class="btn btn-copper btn-sm magnetic-btn" href="#lead-form-section">Забронировать</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню навигации"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#menu" class="drawer-link">Меню и краны</a>
+        <a href="#brewhouse" class="drawer-link">Варочный цех</a>
+        <a href="#estimator" class="drawer-link">Расчёт стола в BYN</a>
+        <a href="#lead-form-section" class="drawer-link">Контакты и бронь</a>
+        <a href="tel:+375297913625" class="drawer-link">+375 (29) 791-36-25</a>
+        <a href="#lead-form-section" class="btn btn-copper drawer-cta">Забронировать стол</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-top-meta">
+            <span>ВОЛОЖИН · ПАРТИЗАНСКАЯ УЛ., 4А</span>
+            <span class="meta-line" aria-hidden="true"></span>
+            <span>КУХНЯ НА УГЛЯХ И СВОЯ ВАРКА</span>
+          </div>
+
+          <h1 class="hero-title">
+            Живое <em>ремесленное</em> пиво и горячий мангал в сердце Воложина
+          </h1>
+
+          <div class="hero-copy">
+            <p class="hero-lead">
+              Варим честные сорта небольшими партиями прямо за стеной зала, жарим рёбра и фермерские колбасы на берёзовых дровах и собираем большие компании за дубовыми столами.
+            </p>
+            <div class="hero-cta-row">
+              <a class="btn btn-copper magnetic-btn" href="#lead-form-section">Забронировать стол</a>
+              <a class="btn btn-outline" href="tel:+375297913625">Позвонить · 791-36-25</a>
+            </div>
+          </div>
+
+          <div class="hero-kpis">
+            <div class="kpi-item">
+              <strong class="kpi-num" data-final-text="6">6</strong>
+              <span>кранов собственной варки</span>
+            </div>
+            <div class="kpi-item">
+              <strong class="kpi-num" data-final-text="21">21</strong>
+              <span>день холодного созревания</span>
+            </div>
+            <div class="kpi-item">
+              <strong class="kpi-num" data-final-text="7.5 BYN">7.5 BYN</strong>
+              <span>бокал 0.5 л с крана</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media-col">
+          <figure class="hero-frame spotlight-card">
+            <div class="hero-art-card" role="img" aria-label="Иллюстрация варочного цеха Воложинской пивоварни: медный котёл, шесть кранов и дубовая бочка">
+              <svg class="hero-art-svg" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="brewCopper" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#D9823B"/>
+                    <stop offset="55%" stop-color="#B86524"/>
+                    <stop offset="100%" stop-color="#763812"/>
+                  </linearGradient>
+                  <linearGradient id="brewAmber" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#E5A24C"/>
+                    <stop offset="100%" stop-color="#9E4A16"/>
+                  </linearGradient>
+                  <radialGradient id="brewGlow" cx="50%" cy="42%" r="54%">
+                    <stop offset="0%" stop-color="rgba(223,159,107,0.28)"/>
+                    <stop offset="100%" stop-color="rgba(31,24,20,0)"/>
+                  </radialGradient>
+                </defs>
+                <rect width="640" height="480" fill="#1F1814"/>
+                <rect width="640" height="480" fill="url(#brewGlow)"/>
+                <!-- Architectural grid hairlines -->
+                <line x1="40" y1="48" x2="600" y2="48" stroke="rgba(245,239,228,0.12)" stroke-width="1"/>
+                <line x1="40" y1="350" x2="600" y2="350" stroke="rgba(245,239,228,0.12)" stroke-width="1"/>
+                <line x1="210" y1="48" x2="210" y2="350" stroke="rgba(245,239,228,0.08)" stroke-width="1"/>
+                <line x1="430" y1="48" x2="430" y2="350" stroke="rgba(245,239,228,0.08)" stroke-width="1"/>
+
+                <!-- Copper Brew Kettle Silhouette -->
+                <path d="M126 178C126 126 168 92 220 92C272 92 314 126 314 178V282C314 295 304 306 290 306H150C136 306 126 295 126 282V178Z" fill="url(#brewCopper)" fill-opacity="0.22" stroke="#DF9F6B" stroke-width="1.6"/>
+                <path d="M188 92V66H252V92" stroke="#DF9F6B" stroke-width="1.6"/>
+                <rect x="196" y="54" width="48" height="12" rx="3" stroke="#B86524" stroke-width="1.5"/>
+                <circle cx="220" cy="196" r="34" stroke="#F5EFE4" stroke-opacity="0.45" stroke-width="1.2"/>
+                <circle cx="220" cy="196" r="24" stroke="#B86524" stroke-width="1.2" stroke-dasharray="4 4"/>
+                <path d="M148 282H292" stroke="#DF9F6B" stroke-opacity="0.55" stroke-width="1.4"/>
+
+                <!-- Craft Pint Glasses -->
+                <g transform="translate(362, 134)">
+                  <path d="M14 28H110L98 172C97 180 90 186 82 186H42C34 186 27 180 26 172L14 28Z" fill="url(#brewAmber)" fill-opacity="0.88" stroke="#F5EFE4" stroke-width="1.8"/>
+                  <path d="M12 28C12 16 26 10 38 14C46 4 74 4 82 14C96 10 112 16 112 28C112 36 104 40 94 38C82 44 68 42 58 38C46 44 30 42 22 38C15 39 12 34 12 28Z" fill="#F5EFE4"/>
+                  <line x1="36" y1="68" x2="40" y2="152" stroke="rgba(250,246,238,0.35)" stroke-width="2" stroke-linecap="round"/>
+                </g>
+
+                <!-- Hop Botanical Motif -->
+                <g transform="translate(490, 88)" opacity="0.85">
+                  <path d="M24 0C38 12 48 28 48 48C48 64 36 78 24 88C12 78 0 64 0 48C0 28 10 12 24 0Z" fill="#394F3A" stroke="#DF9F6B" stroke-width="1.2"/>
+                  <path d="M8 34L24 44L40 34M6 52L24 62L42 52" stroke="#DF9F6B" stroke-width="1.1"/>
+                </g>
+
+                <!-- Technical Stamp -->
+                <text x="44" y="36" fill="#DF9F6B" font-family="Golos Text, sans-serif" font-size="11" letter-spacing="2.4" font-weight="600">ВАРОЧНЫЙ ЦЕХ · ВОЛОЖИН · 6 КРАНОВ</text>
+                <text x="44" y="334" fill="#C8BCA9" font-family="Cormorant Garamond, serif" font-style="italic" font-size="22">Лагер 11,5% · Медный эль · Дубовый стаут</text>
+              </svg>
+              <div class="art-card-chips">
+                <span>Светлый лагер · 7.50 BYN</span>
+                <span>Медный эль · 8.50 BYN</span>
+                <span>Гриль-доска · 76 BYN</span>
+              </div>
+            </div>
+            <figcaption class="hero-plaque">
+              <span class="plaque-tag">Ежедневно с 12:00</span>
+              <strong>Партизанская, 4А</strong>
+              <span>Подача с крана без длинной логистики</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>ВОЛОЖИН · ПАРТИЗАНСКАЯ УЛ., 4А</span>
+        <span class="marquee-dot">◆</span>
+        <span>СВЕЖАЯ ВАРКА КАЖДУЮ НЕДЕЛЮ</span>
+        <span class="marquee-dot">◆</span>
+        <span>МАНГАЛ НА БЕРЁЗОВЫХ УГЛЯХ</span>
+        <span class="marquee-dot">◆</span>
+        <span>БАНКЕТЫ И ВСТРЕЧИ КОМПАНИЙ</span>
+        <span class="marquee-dot">◆</span>
+        <span>ЧЕСТНЫЙ ПРАЙС В BYN</span>
+        <span class="marquee-dot">◆</span>
+        <span>ВОЛОЖИН · ПАРТИЗАНСКАЯ УЛ., 4А</span>
+        <span class="marquee-dot">◆</span>
+        <span>СВЕЖАЯ ВАРКА КАЖДУЮ НЕДЕЛЮ</span>
+        <span class="marquee-dot">◆</span>
+        <span>МАНГАЛ НА БЕРЁЗОВЫХ УГЛЯХ</span>
+        <span class="marquee-dot">◆</span>
+        <span>БАНКЕТЫ И ВСТРЕЧИ КОМПАНИЙ</span>
+        <span class="marquee-dot">◆</span>
+        <span>ЧЕСТНЫЙ ПРАЙС В BYN</span>
+        <span class="marquee-dot">◆</span>
+      </div>
+    </div>
+
+    <!-- SPLIT STICKY RAIL: MENU & KITCHEN SHOWCASE -->
+    <section class="section menu-section" id="menu">
+      <div class="container split-rail-layout">
+        <aside class="sticky-rail">
+          <span class="section-kicker">Меню и барная карта</span>
+          <h2 class="section-title">Вкус, который держится на <em>свежем солоде</em> и жаре углей</h2>
+          <p class="section-lead" id="menu-category-caption">
+            Шесть кранов собственной варки на мягкой воложинской воде и классические безалкогольные лимонады.
+          </p>
+
+          <div class="menu-tabs" role="tablist" aria-label="Разделы меню">
+            <button type="button" class="menu-tab is-active" role="tab" aria-selected="true" data-menu-tab="craft">
+              Крафтовые сорта и напитки
+            </button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" data-menu-tab="grill">
+              Горячее с мангала
+            </button>
+            <button type="button" class="menu-tab" role="tab" aria-selected="false" data-menu-tab="snacks">
+              Закуски к столу
+            </button>
+          </div>
+
+          <div class="rail-photo-wrap spotlight-card">
+            <div class="rail-art-card" role="img" aria-label="Карточка фирменной кухни на дубовых досках и дегустационного сета">
+              <svg class="rail-art-svg" viewBox="0 0 560 320" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="560" height="320" fill="#2A211B"/>
+                <rect x="18" y="18" width="524" height="284" rx="8" stroke="rgba(223,159,107,0.28)" stroke-width="1"/>
+                <!-- Oak Serving Board -->
+                <rect x="44" y="66" width="310" height="176" rx="22" fill="#3D2A1E" stroke="#B86524" stroke-width="1.5"/>
+                <circle cx="332" cy="154" r="9" fill="#2A211B" stroke="#B86524" stroke-width="1.2"/>
+                <!-- Grill Ribs & Sausages Abstract Geometry -->
+                <rect x="70" y="92" width="128" height="44" rx="10" fill="#964E17" stroke="#DF9F6B" stroke-width="1.2"/>
+                <line x1="88" y1="98" x2="96" y2="130" stroke="#1F1814" stroke-width="2.5"/>
+                <line x1="114" y1="98" x2="122" y2="130" stroke="#1F1814" stroke-width="2.5"/>
+                <line x1="140" y1="98" x2="148" y2="130" stroke="#1F1814" stroke-width="2.5"/>
+                <line x1="166" y1="98" x2="174" y2="130" stroke="#1F1814" stroke-width="2.5"/>
+                <rect x="74" y="156" width="112" height="22" rx="11" fill="#B86524"/>
+                <rect x="86" y="188" width="112" height="22" rx="11" fill="#A0521B"/>
+                <!-- Sauce Bowls -->
+                <circle cx="258" cy="116" r="24" fill="#F5EFE4" stroke="#B86524" stroke-width="2"/>
+                <circle cx="258" cy="116" r="16" fill="#B86524"/>
+                <circle cx="258" cy="184" r="24" fill="#F5EFE4" stroke="#394F3A" stroke-width="2"/>
+                <circle cx="258" cy="184" r="16" fill="#394F3A"/>
+                <!-- 4 Tasting Glasses -->
+                <g transform="translate(384, 78)">
+                  <rect x="0" y="0" width="132" height="152" rx="8" fill="#1F1814" stroke="rgba(245,239,228,0.16)"/>
+                  <circle cx="38" cy="48" r="18" fill="#E5A24C" stroke="#F5EFE4" stroke-width="1.5"/>
+                  <circle cx="94" cy="48" r="18" fill="#B86524" stroke="#F5EFE4" stroke-width="1.5"/>
+                  <circle cx="38" cy="106" r="18" fill="#DF9F6B" stroke="#F5EFE4" stroke-width="1.5"/>
+                  <circle cx="94" cy="106" r="18" fill="#4B2B1B" stroke="#F5EFE4" stroke-width="1.5"/>
+                </g>
+                <text x="44" y="46" fill="#DF9F6B" font-family="Golos Text, sans-serif" font-size="11" letter-spacing="2" font-weight="600">МАНГАЛ НА БЕРЁЗОВЫХ УГЛЯХ · ПОДАЧА НА ДУБЕ</text>
+                <text x="44" y="280" fill="#F5EFE4" font-family="Cormorant Garamond, serif" font-size="22" font-style="italic">Дегустация 4 кранов + горячие рёбра с угля</text>
+              </svg>
+            </div>
+            <div class="rail-photo-note">
+              <span>Подача на дубовых досках</span>
+              <strong>От 16 BYN за дегустационный сет</strong>
+            </div>
+          </div>
+        </aside>
+
+        <div class="menu-ledger" id="menu-ledger">
+          <!-- Позиции отрисовываются из SITE_CONFIG.menuCategories -->
+        </div>
+      </div>
+    </section>
+
+    <!-- BREWHOUSE PROCESS -->
+    <section class="section brewhouse-section" id="brewhouse">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <span class="section-kicker">Варочный цех и зал</span>
+            <h2 class="section-title">От медного котла до бокала — <em>двадцать метров</em>, не больше</h2>
+          </div>
+          <p class="section-lead">
+            Никакой пастеризации и консервантов для долгой дороги. Напиток выдерживается в танках при +2 °C и подаётся прямо к вашему столу.
+          </p>
+        </div>
+
+        <div class="process-track" id="process-track">
+          <div class="process-line-bg" aria-hidden="true">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-step">
+              <span class="step-roman">I</span>
+              <h3>Солод и вода</h3>
+              <p>Используем светлый ячменный, карамельный и пшеничный солод, без несоложёных удешевляющих добавок.</p>
+            </article>
+            <article class="process-step">
+              <span class="step-roman">II</span>
+              <h3>Медный варочник</h3>
+              <p>Отвариваем затор небольшими партиями и задаём ароматный хмель в три этапа для чистого профиля.</p>
+            </article>
+            <article class="process-step">
+              <span class="step-roman">III</span>
+              <h3>Холодная выдержка</h3>
+              <p>Лагеры созревают от 21 дня в прохладных танках — поэтому вкус остаётся ровным, мягким и не тяжёлым.</p>
+            </article>
+            <article class="process-step">
+              <span class="step-roman">IV</span>
+              <h3>Огонь и стол</h3>
+              <p>Параллельно разжигаем мангал: мясо, драники в чугунке и гренки выходят к гостям горячими.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="guest-notes-grid">
+          <blockquote class="guest-note spotlight-card">
+            <p>«Заезжали компанией в пятницу вечером: брали большую гриль-доску и дегустационный сет на четверых. Рёбра мягкие, медный эль свежий, счёт полностью совпал с меню».</p>
+            <footer>Андрей К. · ужин компанией</footer>
+          </blockquote>
+          <blockquote class="guest-note spotlight-card">
+            <p>«Отмечали день рождения на 14 человек. Заранее согласовали стол в BYN, к нашему приходу всё было накрыто — без суеты и доплат на месте».</p>
+            <footer>Елена В. · банкет в зале</footer>
+          </blockquote>
+          <blockquote class="guest-note spotlight-card">
+            <p>«Уютный зал из дерева без громкого шума, можно спокойно поговорить. Очень вкусные гренки и домашний квас для тех, кто за рулём».</p>
+            <footer>Дмитрий С. · визит в выходные</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE TABLE / BANQUET ESTIMATOR -->
+    <section class="section estimator-section" id="estimator">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <span class="section-kicker">Планирование визита</span>
+            <h2 class="section-title">Прикиньте счёт за <em>стол или банкет</em> в BYN</h2>
+          </div>
+          <p class="section-lead">
+            Выберите формат встречи и добавьте фирменные доски к столу — ориентир по счёту сразу подставится в заявку на бронь.
+          </p>
+        </div>
+
+        <div class="calc-layout">
+          <div class="calc-controls">
+            <div>
+              <h3 class="calc-heading">1. Формат посадки и компании</h3>
+              <div class="calc-formats" id="calc-formats">
+                <!-- Из JS -->
+              </div>
+            </div>
+
+            <div>
+              <h3 class="calc-heading">2. Добавить к столу заранее (по желанию)</h3>
+              <div class="calc-addons" id="calc-addons">
+                <!-- Из JS -->
+              </div>
+            </div>
+          </div>
+
+          <aside class="calc-ledger spotlight-card" aria-live="polite">
+            <div class="ledger-head">
+              <span class="ledger-kicker">Ориентир по счёту</span>
+              <h3 class="ledger-title" id="ledger-title">Ужин на 2–4 гостя</h3>
+              <p class="ledger-desc" id="ledger-desc">Уютный столик у зала или ближе к бару</p>
+            </div>
+
+            <div class="ledger-numbers">
+              <div>
+                <span class="ledger-label">Примерный чек</span>
+                <div class="ledger-price" id="ledger-price">от 85 BYN</div>
+              </div>
+              <div>
+                <span class="ledger-label">На одного гостя</span>
+                <div class="ledger-per-guest" id="ledger-per-guest">~ 28 BYN</div>
+              </div>
+            </div>
+
+            <ul class="ledger-includes" id="ledger-includes">
+              <!-- Из JS -->
+            </ul>
+
+            <button type="button" class="btn btn-copper magnetic-btn ledger-cta" id="apply-estimate-btn">
+              Закрепить бронь с этим расчётом
+            </button>
+            <p class="ledger-footnote">
+              Окончательный заказ блюд и напитков всегда корректируется на месте или при подтверждении брони по телефону.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT, FAQ & LEAD FORM -->
+    <section class="section contact-section" id="lead-form-section">
+      <div class="container contact-grid">
+        <div class="contact-info-col">
+          <span class="section-kicker">Воложин · Партизанская ул., 4А</span>
+          <h2 class="section-title">Забронировать столик или <em>уточнить</em> детали банкета</h2>
+
+          <div class="contact-details">
+            <div class="contact-detail-row">
+              <span class="detail-label">Телефон бронирования</span>
+              <a class="detail-value detail-phone" href="tel:+375297913625">+375 (29) 791-36-25</a>
+            </div>
+            <div class="contact-detail-row">
+              <span class="detail-label">Адрес в городе</span>
+              <span class="detail-value">г. Воложин, Партизанская ул., 4А</span>
+              <a
+                class="detail-map-link"
+                href="https://yandex.by/maps/?text=Воложин%2C%20Партизанская%20улица%2C%204А"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Построить маршрут в Яндекс Картах →
+              </a>
+            </div>
+            <div class="contact-detail-row">
+              <span class="detail-label">Режим работы</span>
+              <span class="detail-value">Пн–Чт 12:00–23:00 · Пт–Вс 12:00–01:00</span>
+            </div>
+          </div>
+
+          <div class="faq-block">
+            <h3 class="faq-heading">Частые вопросы гостей</h3>
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary>Нужна ли предоплата для обычного ужина?</summary>
+                <p>Для столика до 6 человек предоплата не нужна — достаточно оставить заявку или позвонить, и мы закрепим стол на выбранное время.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Есть ли безалкогольные напитки и блюда для детей?</summary>
+                <p>Да, подаём домашний квас, морсы, картофель, куриное филе на гриле и драники без острых специй.</p>
+              </details>
+              <details class="faq-item">
+                <summary>За сколько дней лучше бронировать банкет на 15+ гостей?</summary>
+                <p>На выходные и праздничные даты рекомендуем обращаться за 5–7 дней, чтобы согласовать меню и зарезервировать нужную посадку.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card spotlight-card">
+          <div class="form-card-head">
+            <span class="form-kicker">Онлайн-бронь</span>
+            <h3>Оставить заявку на столик</h3>
+            <p>Перезвоним в рабочее время, чтобы подтвердить дату и количество гостей.</p>
+          </div>
+
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-name"
+                name="name"
+                type="text"
+                placeholder="Например, Дмитрий"
+                required
+                minlength="2"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                data-phone-rb
+                placeholder="+375 (29) 791-36-25"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Формат и пожелания к столу</label>
+              <input
+                class="ws-input"
+                id="lead-service"
+                name="service"
+                type="text"
+                placeholder="Например, столик на 4 гостя в пятницу на 19:00"
+              />
+            </div>
+
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input
+                  class="ws-checkbox"
+                  id="lead-consent"
+                  name="consent"
+                  type="checkbox"
+                  value="1"
+                  required
+                />
+                <span>
+                  Даю согласие на обработку персональных данных в соответствии с
+                  <button type="button" class="ws-link-btn" data-open-privacy>
+                    Политикой конфиденциальности
+                  </button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+
+            <button class="ws-submit-btn magnetic-btn" type="submit">Подтвердить бронь</button>
+
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Воложинская пивоварня</strong>
+        <p>г. Воложин, Партизанская ул., 4А · Тел.: <a href="tel:+375297913625">+375 (29) 791-36-25</a></p>
+      </div>
+
+      <div class="footer-meta">
+        <p class="demo-badge">Демо-концепт (не является публичной офертой)</p>
+        <button type="button" class="footer-privacy-link" data-open-privacy>
+          Политика конфиденциальности (Закон РБ № 99-З)
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRIVACY MODAL (Закон РБ № 99-З) -->
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных» и определяет порядок обработки данных пользователей сайта.
+        </p>
+
+        <h3>1. Оператор персональных данных</h3>
+        <p data-privacy-operator>
+          Демо-концепт сайта для «Воложинская пивоварня», г. Воложин, Партизанская ул., 4А, тел. +375 (29) 791-36-25. В рабочей версии здесь размещаются УНП и официальные реквизиты заведения.
+        </p>
+
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, контактный номер телефона (+375) и комментарий по бронированию стола;</li>
+          <li>Цель обработки — обратная связь, резерв столика и согласование меню в BYN.</li>
+        </ul>
+
+        <h3>3. Правовые основания и сроки хранения</h3>
+        <p>
+          Обработка осуществляется на основании добровольного согласия субъекта персональных данных (отметка
+          чекбокса под формой) и прекращается после выполнения бронирования либо по требованию пользователя.
+        </p>
+
+        <h3>4. Права субъекта персональных данных</h3>
+        <p>
+          Вы вправе в любой момент отозвать согласие, запросить информацию об обработке, потребовать уточнения
+          или удаления ваших данных, обратившись по контактному телефону на сайте.
+        </p>
+      </div>
+
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE QUICK CONTACT BAR -->
+  <nav class="ws-mobile-bar" aria-label="Быстрая связь с пивоварней">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375297913625">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-calc" href="#estimator">Счёт в BYN</a>
+    <a class="ws-mobile-action ws-mobile-book" href="#lead-form-section">Бронь стола</a>
+  </nav>
+</body>
+</html>

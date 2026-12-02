@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Пандахаус — жалюзи, рольшторы и системы День-Ночь в Борисове</title>
+  <meta
+    name="description"
+    content="Пандахаус в Борисове (ул. Чапаева, 11): изготовление и монтаж рулонных штор, систем День-Ночь, алюминиевых жалюзи и плиссе по точным замерам. Бесплатный замер в Борисове, цены в BYN."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Пандахаус — жалюзи и рольшторы на заказ в Борисове" />
+  <meta
+    property="og:description"
+    content="Онлайн-калькулятор в BYN, бесплатный выезд замерщика с каталогом тканей по Борисову и гарантия 24 месяца."
+  />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Onest:wght@400;500;600;700&family=Oranienbaum&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="./site.config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Пандахаус — на главную">
+        <svg class="brand-emblem" width="36" height="36" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <rect x="1" y="1" width="38" height="38" stroke="#1A1D20" stroke-width="1.5"/>
+          <rect x="8" y="8" width="24" height="24" stroke="#4D6B53" stroke-width="1.5"/>
+          <line x1="8" y1="14" x2="32" y2="14" stroke="#1A1D20" stroke-width="2"/>
+          <line x1="8" y1="20" x2="32" y2="20" stroke="#B68945" stroke-width="2"/>
+          <line x1="8" y1="26" x2="32" y2="26" stroke="#1A1D20" stroke-width="2"/>
+        </svg>
+        <span class="brand-stack">
+          <span class="brand-name">ПАНДАХАУС</span>
+          <span class="brand-sub">БОРИСОВ · СОЛНЦЕЗАЩИТА</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#systems">Системы</a>
+        <a href="#configurator">Калькулятор BYN</a>
+        <a href="#process">Замер и монтаж</a>
+        <a href="#lead-form-section">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+375445532765">+375 (44) 553-27-65</a>
+        <a class="btn btn-primary btn-sm magnetic-btn" href="#lead-form-section">Вызвать замерщика</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Открыть меню навигации"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#systems" class="drawer-link">Системы и ткани</a>
+        <a href="#configurator" class="drawer-link">Калькулятор стоимости в BYN</a>
+        <a href="#process" class="drawer-link">Замер и монтаж</a>
+        <a href="#lead-form-section" class="drawer-link">Контакты и запись</a>
+        <a href="tel:+375445532765" class="drawer-link">+375 (44) 553-27-65</a>
+        <a href="#lead-form-section" class="btn btn-primary drawer-cta">Вызвать замерщика</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ARCHITECTURAL 1PX GRID HERO -->
+    <section class="hero">
+      <div class="container hero-grid-frame">
+        <div class="hero-left-cell">
+          <div class="hero-top-meta">
+            <span>БОРИСОВ · УЛ. ЧАПАЕВА, 11</span>
+            <span class="meta-line" aria-hidden="true"></span>
+            <span>ИНЖЕНЕРНЫЙ ПОДБОР ПОД ОКНО</span>
+          </div>
+
+          <h1 class="hero-title">
+            Жалюзи и рольшторы, подогнанные под проём с точностью до миллиметра
+          </h1>
+
+          <div class="hero-copy">
+            <p class="hero-lead">
+              Изготавливаем рулонные шторы, системы «День-Ночь», алюминиевые жалюзи и плиссе на заказ в Борисове. Приезжаем с каталогом тканей бесплатно, монтируем аккуратно без лишней пыли.
+            </p>
+            <div class="hero-cta-row">
+              <a class="btn btn-primary magnetic-btn" href="#configurator">Рассчитать в калькуляторе</a>
+              <a class="btn btn-outline" href="tel:+375445532765">Позвонить · 553-27-65</a>
+            </div>
+          </div>
+
+          <div class="hero-spec-strip">
+            <div class="spec-cell">
+              <strong class="kpi-num" data-final-text="0 BYN">0 BYN</strong>
+              <span>выезд замерщика по Борисову</span>
+            </div>
+            <div class="spec-cell">
+              <strong class="kpi-num" data-final-text="4 дня">4 дня</strong>
+              <span>средний срок изготовления</span>
+            </div>
+            <div class="spec-cell">
+              <strong class="kpi-num" data-final-text="24 мес">24 мес</strong>
+              <span>гарантия на механизмы</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right-cell">
+          <figure class="hero-frame spotlight-card">
+            <div class="arch-window-card" role="img" aria-label="Архитектурный чертёж оконного проёма с системой День-Ночь и образцами тканей Пандахаус">
+              <svg class="arch-svg" viewBox="0 0 600 480" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <rect width="600" height="480" fill="#FFFFFF"/>
+                <!-- 1px architectural blueprint grid -->
+                <path d="M0 60H600M0 180H600M0 300H600M0 420H600M120 0V480M300 0V480M480 0V480" stroke="#E5E5DF" stroke-width="1"/>
+                <!-- Window outer frame -->
+                <rect x="84" y="64" width="432" height="316" fill="#F6F6F3" stroke="#1A1D20" stroke-width="2"/>
+                <!-- Left Sash: Day-Night Zebra Stripes -->
+                <rect x="104" y="84" width="184" height="276" fill="#FFFFFF" stroke="#1A1D20" stroke-width="1.5"/>
+                <rect x="104" y="84" width="184" height="18" fill="#1A1D20"/>
+                <g fill="#4D6B53" fill-opacity="0.22">
+                  <rect x="110" y="114" width="172" height="22"/>
+                  <rect x="110" y="156" width="172" height="22"/>
+                  <rect x="110" y="198" width="172" height="22"/>
+                  <rect x="110" y="240" width="172" height="22"/>
+                </g>
+                <g fill="#4D6B53">
+                  <rect x="110" y="136" width="172" height="14"/>
+                  <rect x="110" y="178" width="172" height="14"/>
+                  <rect x="110" y="220" width="172" height="14"/>
+                  <rect x="110" y="262" width="172" height="14"/>
+                </g>
+                <!-- Chain pull -->
+                <line x1="278" y1="102" x2="278" y2="310" stroke="#B68945" stroke-width="2" stroke-dasharray="3 3"/>
+                <rect x="273" y="302" width="10" height="18" fill="#B68945"/>
+
+                <!-- Right Sash: Blackout Roller Half-Drawn -->
+                <rect x="312" y="84" width="184" height="276" fill="#EAF0EB" stroke="#1A1D20" stroke-width="1.5"/>
+                <rect x="312" y="84" width="184" height="18" fill="#1A1D20"/>
+                <rect x="316" y="102" width="176" height="148" fill="#4D6B53"/>
+                <line x1="316" y1="250" x2="492" y2="250" stroke="#B68945" stroke-width="4"/>
+                <!-- Dimension callouts -->
+                <line x1="84" y1="408" x2="516" y2="408" stroke="#1A1D20" stroke-width="1"/>
+                <line x1="84" y1="400" x2="84" y2="416" stroke="#1A1D20" stroke-width="1"/>
+                <line x1="516" y1="400" x2="516" y2="416" stroke="#1A1D20" stroke-width="1"/>
+                <rect x="234" y="396" width="132" height="24" fill="#FFFFFF"/>
+                <text x="300" y="412" text-anchor="middle" fill="#1A1D20" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">Ш 1400 × В 1450 ММ</text>
+                <text x="84" y="42" fill="#4D6B53" font-family="IBM Plex Mono, monospace" font-size="11" font-weight="600">ЧЕРТЁЖ УЗЛА · СТВОРКА UNI-2 + BLACKOUT</text>
+              </svg>
+            </div>
+            <figcaption class="arch-caption">
+              <div>
+                <span class="mono-tag">КАТАЛОГ ТКАНЕЙ НА ВЫЕЗДЕ</span>
+                <strong>Более 180 фактур: от льна до 100% Блэкаута</strong>
+              </div>
+              <span class="caption-price">от 44 BYN</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- KINETIC MARQUEE -->
+    <div class="marquee-band" aria-hidden="true">
+      <div class="marquee-track">
+        <span>БОРИСОВ · УЛ. ЧАПАЕВА, 11</span>
+        <span class="marquee-sep">/</span>
+        <span>ЗАМЕР ПО ГОРОДУ 0 BYN</span>
+        <span class="marquee-sep">/</span>
+        <span>РУЛОННЫЕ ШТОРЫ UNI И MINI</span>
+        <span class="marquee-sep">/</span>
+        <span>ДЕНЬ-НОЧЬ · АЛЮМИНИЙ · ПЛИССЕ</span>
+        <span class="marquee-sep">/</span>
+        <span>ГАРАНТИЯ 24 МЕСЯЦА</span>
+        <span class="marquee-sep">/</span>
+        <span>БОРИСОВ · УЛ. ЧАПАЕВА, 11</span>
+        <span class="marquee-sep">/</span>
+        <span>ЗАМЕР ПО ГОРОДУ 0 BYN</span>
+        <span class="marquee-sep">/</span>
+        <span>РУЛОННЫЕ ШТОРЫ UNI И MINI</span>
+        <span class="marquee-sep">/</span>
+        <span>ДЕНЬ-НОЧЬ · АЛЮМИНИЙ · ПЛИССЕ</span>
+        <span class="marquee-sep">/</span>
+        <span>ГАРАНТИЯ 24 МЕСЯЦА</span>
+        <span class="marquee-sep">/</span>
+      </div>
+    </div>
+
+    <!-- SYSTEMS ARCHITECTURAL MATRIX -->
+    <section class="section systems-section" id="systems">
+      <div class="container">
+        <div class="section-head-grid">
+          <div>
+            <span class="mono-kicker">01 // КАТАЛОГ СИСТЕМ</span>
+            <h2 class="section-title">Четыре решения для квартир, домов и офисов в Борисове</h2>
+          </div>
+          <p class="section-lead">
+            Переключайте типы солнцезащиты, чтобы сравнить степень затемнения, способ крепления к ПВХ-профилю и стартовую цену в BYN.
+          </p>
+        </div>
+
+        <div class="systems-tabs" role="tablist" aria-label="Типы жалюзи и рольштор">
+          <button type="button" class="sys-tab is-active" role="tab" aria-selected="true" data-sys-id="roller">
+            <span class="mono-code">SYS-01</span>
+            <span>Рулонные шторы</span>
+          </button>
+          <button type="button" class="sys-tab" role="tab" aria-selected="false" data-sys-id="daynight">
+            <span class="mono-code">SYS-02</span>
+            <span>День-Ночь</span>
+          </button>
+          <button type="button" class="sys-tab" role="tab" aria-selected="false" data-sys-id="aluminum">
+            <span class="mono-code">SYS-03</span>
+            <span>Горизонтальные алюминиевые</span>
+          </button>
+          <button type="button" class="sys-tab" role="tab" aria-selected="false" data-sys-id="plisse">
+            <span class="mono-code">SYS-04</span>
+            <span>Плиссе и римские</span>
+          </button>
+        </div>
+
+        <div class="system-panel spotlight-card" id="system-panel">
+          <div class="system-visual">
+            <svg class="swatch-svg" viewBox="0 0 420 260" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="420" height="260" fill="#F6F6F3"/>
+              <path d="M0 52H420M0 104H420M0 156H420M0 208H420M105 0V260M210 0V260M315 0V260" stroke="#E2E2DC" stroke-width="1"/>
+              <!-- Fabric Swatch Cards -->
+              <rect x="34" y="34" width="110" height="170" fill="#FFFFFF" stroke="#1A1D20" stroke-width="1.5"/>
+              <rect x="44" y="44" width="90" height="106" fill="#E8E5DC"/>
+              <text x="44" y="176" fill="#1A1D20" font-family="IBM Plex Mono, monospace" font-size="10">01 / ЛЁН</text>
+
+              <rect x="155" y="44" width="110" height="170" fill="#FFFFFF" stroke="#1A1D20" stroke-width="1.5"/>
+              <rect x="165" y="54" width="90" height="106" fill="#4D6B53"/>
+              <text x="165" y="186" fill="#1A1D20" font-family="IBM Plex Mono, monospace" font-size="10">02 / ШАЛФЕЙ</text>
+
+              <rect x="276" y="34" width="110" height="170" fill="#FFFFFF" stroke="#1A1D20" stroke-width="1.5"/>
+              <rect x="286" y="44" width="90" height="106" fill="#2A2F35"/>
+              <text x="286" y="176" fill="#1A1D20" font-family="IBM Plex Mono, monospace" font-size="10">03 / BLACKOUT</text>
+            </svg>
+          </div>
+
+          <div class="system-details">
+            <span class="mono-code" id="sys-code">SYS-01</span>
+            <h3 class="sys-title" id="sys-name">Рулонные шторы (UNI / Mini)</h3>
+            <p class="sys-tagline" id="sys-tagline">
+              Плотная намотка полотна вдоль стекла с боковыми направляющими или без сверления ПВХ-профиля.
+            </p>
+
+            <div class="sys-specs-grid" id="sys-specs-grid">
+              <!-- Из JS -->
+            </div>
+
+            <p class="sys-notes" id="sys-notes">
+              Универсальное решение для спален, детских и кухонь. Пылеотталкивающая пропитка ткани не выгорает на южной стороне.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE WINDOW SHADING CONFIGURATOR -->
+    <section class="section calc-section" id="configurator">
+      <div class="container">
+        <div class="section-head-grid">
+          <div>
+            <span class="mono-kicker">02 // КОНФИГУРАТОР СТОИМОСТИ</span>
+            <h2 class="section-title">Рассчитайте ориентировочный бюджет в BYN</h2>
+          </div>
+          <p class="section-lead">
+            Укажите тип системы, количество створок и плотность ткани. Выезд мастера на замер по Борисову — бесплатно.
+          </p>
+        </div>
+
+        <div class="calc-grid">
+          <div class="calc-controls">
+            <div class="calc-block">
+              <h3 class="calc-label">1. Система солнцезащиты</h3>
+              <div class="calc-system-list" id="calc-system-list">
+                <!-- Из JS -->
+              </div>
+            </div>
+
+            <div class="calc-two-col">
+              <div class="calc-block">
+                <h3 class="calc-label">2. Количество створок</h3>
+                <div class="sash-stepper">
+                  <button type="button" class="stepper-btn" id="sash-minus" aria-label="Уменьшить количество створок">−</button>
+                  <div class="stepper-value">
+                    <strong id="sash-count-display">2</strong>
+                    <span>створки</span>
+                  </div>
+                  <button type="button" class="stepper-btn" id="sash-plus" aria-label="Увеличить количество створок">+</button>
+                </div>
+                <div class="sash-presets" id="sash-presets">
+                  <button type="button" class="preset-btn is-active" data-sashes="2">1 окно (2 створки)</button>
+                  <button type="button" class="preset-btn" data-sashes="4">2 окна (4 створки)</button>
+                  <button type="button" class="preset-btn" data-sashes="6">Квартира (6 створок)</button>
+                </div>
+              </div>
+
+              <div class="calc-block">
+                <h3 class="calc-label">3. Плотность ткани / ламелей</h3>
+                <div class="fabric-options" id="fabric-options">
+                  <!-- Из JS -->
+                </div>
+              </div>
+            </div>
+
+            <div class="calc-block">
+              <label class="install-toggle">
+                <input type="checkbox" id="include-install" checked />
+                <span>
+                  <strong>Добавить профессиональный монтаж мастером</strong>
+                  <span>+12 BYN за створку · точная выставка уровня и регулировка цепочки</span>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <aside class="calc-ledger spotlight-card" aria-live="polite">
+            <div class="ledger-header">
+              <span class="mono-tag">СМЕТА КОНФИГУРАЦИИ</span>
+              <h3 class="ledger-title" id="ledger-title">Рулонные шторы (UNI / Mini)</h3>
+              <p class="ledger-subtitle" id="ledger-subtitle">2 створки · Стандарт (50–70%) · с монтажом</p>
+            </div>
+
+            <div class="ledger-price-row">
+              <div>
+                <span class="ledger-label">Итого ориентировочно</span>
+                <div class="ledger-price" id="ledger-price">от 120 BYN</div>
+              </div>
+              <div class="ledger-measure-badge">
+                <span>Замер в Борисове</span>
+                <strong>0 BYN</strong>
+              </div>
+            </div>
+
+            <ul class="ledger-specs" id="ledger-specs">
+              <!-- Из JS -->
+            </ul>
+
+            <button type="button" class="btn btn-primary magnetic-btn ledger-cta" id="apply-calc-btn">
+              Записаться на бесплатный замер
+            </button>
+            <p class="ledger-footnote">
+              Точная стоимость в BYN фиксируется в бланке замера после выбора конкретной ткани из каталога на месте.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS & FAQ -->
+    <section class="section process-section" id="process">
+      <div class="container">
+        <div class="section-head-grid">
+          <div>
+            <span class="mono-kicker">03 // ПОРЯДОК РАБОТЫ</span>
+            <h2 class="section-title">От замера до чистого монтажа за 4 шага</h2>
+          </div>
+          <p class="section-lead">
+            Работаем по Борисову и району без предоплаты «вслепую» — сначала привозим образцы, замеряем и называем точную цену.
+          </p>
+        </div>
+
+        <div class="process-track" id="process-track">
+          <div class="process-line-bg" aria-hidden="true">
+            <div class="process-line-fill" id="process-line-fill"></div>
+          </div>
+
+          <div class="process-grid">
+            <article class="process-step">
+              <span class="step-num">01</span>
+              <h3>Выезд с каталогом</h3>
+              <p>Приезжаем в удобное время в Борисове, привозим 180+ реальных образцов тканей и показываем их при вашем свете.</p>
+            </article>
+            <article class="process-step">
+              <span class="step-num">02</span>
+              <h3>Точный расчёт в BYN</h3>
+              <p>Снимаем размеры до миллиметра, подбираем короб или открытую систему и фиксируем итоговую сумму.</p>
+            </article>
+            <article class="process-step">
+              <span class="step-num">03</span>
+              <h3>Изготовление 3–5 дней</h3>
+              <p>Собираем изделия под ваши створки с проверкой ровности намотки и плавности хода цепочки.</p>
+            </article>
+            <article class="process-step">
+              <span class="step-num">04</span>
+              <h3>Чистый монтаж и гарантия</h3>
+              <p>Устанавливаем за 30–60 минут, убираем упаковку и оставляем гарантию 24 месяца на фурнитуру.</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="faq-block">
+          <h3 class="faq-heading">Частые технические вопросы</h3>
+          <div class="faq-grid">
+            <details class="faq-item" open>
+              <summary>Можно ли повесить рольшторы без сверления пластиковых окон?</summary>
+              <p>Да, кассетные системы UNI-2 и мини-рольшторы надёжно фиксируются на вспененный скотч или навесные кронштейны без нарушения герметичности профиля.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Подойдут ли шторы для откидных створок на проветривании?</summary>
+              <p>Да, мы ставим боковые направляющие или леску натяжения — полотно прижимается к стеклу и не провисает при открытии на проветривание.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Сколько стоит выезд замерщика в Борисовский район?</summary>
+              <p>По городу Борисову выезд мастера и расчёт полностью бесплатны. Для выезда в район стоимость дороги уточняем заранее по телефону.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Как ухаживать за тканями и алюминиевыми ламелями?</summary>
+              <p>Ткани с антистатической пропиткой достаточно очищать сухой щёткой или пылесосом с мягкой насадкой, алюминиевые ламели можно протирать влажной салфеткой.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTS & LEAD FORM -->
+    <section class="section contact-section" id="lead-form-section">
+      <div class="container contact-grid">
+        <div class="contact-info-col">
+          <span class="mono-kicker">04 // КОНТАКТЫ И ЗАМЕР</span>
+          <h2 class="section-title">Пандахаус в Борисове — вызовите мастера на удобное время</h2>
+
+          <div class="contact-matrix">
+            <div class="contact-cell">
+              <span class="cell-label">Телефон</span>
+              <a class="cell-value cell-phone" href="tel:+375445532765">+375 (44) 553-27-65</a>
+            </div>
+            <div class="contact-cell">
+              <span class="cell-label">Адрес</span>
+              <span class="cell-value">г. Борисов, ул. Чапаева, 11</span>
+              <a
+                class="cell-map-link"
+                href="https://yandex.by/maps/?text=Борисов%2C%20улица%20Чапаева%2C%2011"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Открыть маршрут на карте →
+              </a>
+            </div>
+            <div class="contact-cell">
+              <span class="cell-label">График</span>
+              <span class="cell-value">Пн–Сб 09:00–19:00 · Вс — по записи</span>
+            </div>
+            <div class="contact-cell">
+              <span class="cell-label">Выезд на замер</span>
+              <span class="cell-value">Бесплатно по г. Борисову</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-card spotlight-card">
+          <div class="form-head">
+            <span class="mono-tag">ЗАЯВКА НА ЗАМЕР</span>
+            <h3>Заказать звонок и расчёт</h3>
+            <p>Оставьте телефон — согласуем удобный час для визита с каталогом тканей.</p>
+          </div>
+
+          <form class="ws-form" id="lead-form" action="send.php" method="POST" novalidate>
+            <input type="text" name="website" class="ws-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-name">Ваше имя <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-name"
+                name="name"
+                type="text"
+                placeholder="Например, Ольга"
+                required
+                minlength="2"
+                autocomplete="name"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-phone">Телефон (РБ) <span class="ws-required">*</span></label>
+              <input
+                class="ws-input"
+                id="lead-phone"
+                name="phone"
+                type="tel"
+                inputmode="tel"
+                data-phone-rb
+                placeholder="+375 (44) 553-27-65"
+                required
+                autocomplete="tel"
+              />
+            </div>
+
+            <div class="ws-field">
+              <label class="ws-label" for="lead-service">Система и количество створок</label>
+              <input
+                class="ws-input"
+                id="lead-service"
+                name="service"
+                type="text"
+                placeholder="Например, День-Ночь на 3 створки"
+              />
+            </div>
+
+            <div class="ws-consent">
+              <label class="ws-checkbox-label">
+                <input
+                  class="ws-checkbox"
+                  id="lead-consent"
+                  name="consent"
+                  type="checkbox"
+                  value="1"
+                  required
+                />
+                <span>
+                  Даю согласие на обработку персональных данных в соответствии с
+                  <button type="button" class="ws-link-btn" data-open-privacy>
+                    Политикой конфиденциальности
+                  </button>
+                  (Закон РБ № 99-З).
+                </span>
+              </label>
+            </div>
+
+            <button class="ws-submit-btn magnetic-btn" type="submit">Вызвать замерщика</button>
+
+            <div class="ws-form-status" id="lead-form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Пандахаус</strong>
+        <p>г. Борисов, ул. Чапаева, 11 · Тел.: <a href="tel:+375445532765">+375 (44) 553-27-65</a></p>
+      </div>
+
+      <div class="footer-meta">
+        <p class="demo-badge">Демо-концепт (не является публичной офертой)</p>
+        <button type="button" class="footer-privacy-link" data-open-privacy>
+          Политика конфиденциальности (Закон РБ № 99-З)
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PRIVACY MODAL (Закон РБ № 99-З) -->
+  <div class="ws-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="ws-modal-backdrop" data-close-privacy></div>
+    <div class="ws-modal-dialog">
+      <button type="button" class="ws-modal-close" data-close-privacy aria-label="Закрыть окно">×</button>
+
+      <h2 class="ws-modal-title" id="privacy-modal-title">Политика обработки персональных данных</h2>
+
+      <div class="ws-modal-body">
+        <p>
+          Настоящая Политика разработана в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З
+          «О защите персональных данных» и определяет порядок обработки данных пользователей сайта.
+        </p>
+
+        <h3>1. Оператор персональных данных</h3>
+        <p data-privacy-operator>
+          Демо-концепт сайта для «Пандахаус», г. Борисов, ул. Чапаева, 11, тел. +375 (44) 553-27-65. В продакшн-версии здесь указываются УНП и официальные реквизиты компании.
+        </p>
+
+        <h3>2. Какие данные собираются и зачем</h3>
+        <ul>
+          <li>Имя, номер телефона (+375) и параметры расчёта оконных систем;</li>
+          <li>Цель обработки — консультация, запись на бесплатный замер в Борисове и расчёт стоимости в BYN.</li>
+        </ul>
+
+        <h3>3. Правовые основания и сроки хранения</h3>
+        <p>
+          Обработка осуществляется на основании добровольного согласия субъекта персональных данных (отметка
+          чекбокса под формой) и прекращается после выполнения заявки либо по требованию пользователя.
+        </p>
+
+        <h3>4. Права субъекта персональных данных</h3>
+        <p>
+          Вы вправе в любой момент отозвать согласие, запросить информацию об обработке, потребовать уточнения
+          или удаления ваших данных по контактному телефону на сайте.
+        </p>
+      </div>
+
+      <div class="ws-modal-footer">
+        <button type="button" class="ws-submit-btn" data-close-privacy>Понятно</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MOBILE QUICK CONTACT BAR -->
+  <nav class="ws-mobile-bar" aria-label="Быстрая связь с Пандахаус">
+    <a class="ws-mobile-action ws-mobile-call" href="tel:+375445532765">Позвонить</a>
+    <a class="ws-mobile-action ws-mobile-calc" href="#configurator">Расчёт BYN</a>
+    <a class="ws-mobile-action ws-mobile-book" href="#lead-form-section">Замер 0 BYN</a>
+  </nav>
+</body>
+</html>
