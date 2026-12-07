@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ателье «Ремонт одежды» в Слуцке — ул. Криничная, 4</title>
+  <meta name="description" content="Ателье по пошиву и ремонту одежды в Слуцке, ул. Криничная, 4. Подгонка по фигуре, замена молний, пошив, укорачивание брюк. Тел. +375 (29) 365-63-04." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <header class="hdr"><div class="container row"><a href="#top" class="brand">АТЕЛЬЕ <span class="mono">СЛУЦК</span></a><nav class="nav"><a href="#rules">Услуги</a><a href="#calc">Смета</a><a href="#faq">FAQ</a></nav><a href="#booking" class="btn-brass magnetic">Записаться</a></div></header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container h-grid">
+        <div>
+          <div class="mono brass hero-fade">Г. СЛУЦК · УЛ. КРИНИЧНАЯ, 4</div>
+          <h1 class="h1"><span class="w-mask"><span class="w-in">Аккуратный</span></span> <span class="w-mask"><span class="w-in">ремонт</span></span> <span class="w-mask"><span class="w-in"><em>и пошив</em></span></span> <span class="w-mask"><span class="w-in">в Слуцке</span></span></h1>
+          <p class="lead hero-fade">Подгонка одежды по фигуре, укорачивание брюк и джинсов, замена молний, ремонт верхней одежды и индивидуальный пошив на ул. Криничной, 4.</p>
+          <div class="btns hero-fade"><a href="#booking" class="btn-brass btn-lg magnetic">Записаться на примерку</a><a href="#calc" class="btn-out btn-lg magnetic">Оценить работу</a></div>
+        </div>
+        <div class="frame" data-parallax><img src="./assets/hero.jpg" alt="Ателье по ремонту и пошиву одежды в Слуцке" class="hero-img" /></div>
+      </div>
+    </section>
+
+    <div class="dual-m" aria-hidden="true">
+      <div class="m1"><span>ПОДГОНКА ПО ФИГУРЕ · ЗАМЕНА МОЛНИЙ · УКОРАЧИВАНИЕ ДЖИНСОВ · ИНДИВИДУАЛЬНЫЙ ПОШИВ · СЛУЦК КРИНИЧНАЯ 4 · </span><span>ПОДГОНКА ПО ФИГУРЕ · ЗАМЕНА МОЛНИЙ · УКОРАЧИВАНИЕ ДЖИНСОВ · ИНДИВИДУАЛЬНЫЙ ПОШИВ · СЛУЦК КРИНИЧНАЯ 4 · </span></div>
+      <div class="m2"><span>+375 (29) 365-63-04 · БЕРЕЖНЫЙ РЕМОНТ ОДЕЖДЫ · ТОЧНАЯ ПОСАДКА · </span><span>+375 (29) 365-63-04 · БЕРЕЖНЫЙ РЕМОНТ ОДЕЖДЫ · ТОЧНАЯ ПОСАДКА · </span></div>
+    </div>
+
+    <section id="rules" class="sec">
+      <div class="container">
+        <div class="head reveal-head"><span class="mono brass">ПРЕЙСКУРАНТ</span><h2>Основные работы ателье</h2></div>
+        <div class="rule-list">
+          <div class="rule-row"><span>01</span><div><h3>Подгонка по фигуре и длине</h3><p>Укоротить брюки, джинсы, рукава, посадить платье или пиджак по спинке.</p></div><strong>от 14 BYN</strong></div>
+          <div class="rule-row"><span>02</span><div><h3>Замена молний и фурнитуры</h3><p>Молнии в куртках, пуховиках, юбках и джинсах, замена подкладки, кнопок.</p></div><strong>от 12 BYN</strong></div>
+          <div class="rule-row"><span>03</span><div><h3>Индивидуальный пошив</h3><p>Пошив юбок, платьев, брюк и домашнего текстиля по вашим меркам.</p></div><strong>от 65 BYN</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="calc" class="sec sec-cream">
+      <div class="container calc-g">
+        <div>
+          <div class="head left reveal-head"><h2>Калькулятор стоимости</h2></div>
+          <div class="pills" id="sl-t">
+            <button type="button" class="pill active" data-p="14" data-n="Укоротить брюки / джинсы">Укоротить низ (14 BYN)</button>
+            <button type="button" class="pill" data-p="22" data-n="Замена молнии в куртке">Замена молнии (22 BYN)</button>
+            <button type="button" class="pill" data-p="65" data-n="Индивидуальный пошив">Пошив (от 65 BYN)</button>
+          </div>
+          <label class="c-chk"><input type="checkbox" id="sl-urg" /> Срочно (+30%)</label>
+        </div>
+        <div class="sum-box">
+          <div class="big">от <span id="sl-tot">14</span> BYN</div>
+          <p id="sl-desc">Укоротить брюки / джинсы</p>
+          <a href="#booking" class="btn-brass btn-full magnetic">Записаться</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="container faq-w">
+        <div class="head reveal-head"><h2>Вопросы</h2></div>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Где находится ателье в Слуцке?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">г. Слуцк, ул. Криничная, 4.</div></div></div>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Как уточнить цену и время визита?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">Позвоните по номеру +375 (29) 365-63-04.</div></div></div>
+      </div>
+    </section>
+
+    <section id="booking" class="sec sec-dark">
+      <div class="container b-grid">
+        <div><h2>Запись в ателье</h2><p>г. Слуцк, ул. Криничная, 4 · <a href="tel:+375293656304"><strong>+375 (29) 365-63-04</strong></a></p></div>
+        <form class="form" id="lead-form" novalidate>
+          <input type="text" id="lead-name" placeholder="Ваше имя" required />
+          <input type="tel" id="lead-phone" placeholder="+375 (29) 365-63-04" required />
+          <input type="text" id="lead-note" value="Укоротить брюки / джинсы" />
+          <label class="cons"><input type="checkbox" checked required /><span>Согласие на обработку данных (<button type="button" class="link-btn" id="open-privacy">Закон РБ № 99-З</button>)</span></label>
+          <button type="submit" class="btn-brass btn-lg btn-full">Отправить</button>
+          <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container f-row"><span>© Ателье «Ремонт одежды», г. Слуцк, ул. Криничная, 4</span><button type="button" class="link-btn" id="footer-privacy">Политика (Закон РБ № 99-З)</button></div></footer>
+  <div class="mobile-bar"><a href="tel:+375293656304">Позвонить</a><a href="https://t.me/+375293656304" target="_blank" rel="noopener">Telegram</a><a href="viber://chat?number=%2B375293656304">Viber</a></div>
+  <div class="modal-backdrop" id="privacy-modal" hidden><div class="modal-box" role="dialog" aria-modal="true"><div class="modal-head"><h3>Персональные данные</h3><button type="button" class="modal-close" id="close-privacy">✕</button></div><p>Данные используются для записи в ателье (г. Слуцк, ул. Криничная, 4) по Закону РБ № 99-З.</p></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
