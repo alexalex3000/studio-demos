@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Фитнес-центр «Оса» в Молодечно — ТЦ «Тройка», 4 этаж</title>
+  <meta name="description" content="Фитнес-центр и тренажёрный зал «Оса» в Молодечно, ул. Великий Гостинец, 143 (ТЦ «Тройка», 4 этаж). Ежедневно 08:30–22:00." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <header class="hdr">
+    <div class="container row">
+      <a href="#top" class="brand">ОСА <span>МОЛОДЕЧНО</span></a>
+      <nav class="nav"><a href="#dirs">Направления</a><a href="#calc">Абонемент</a><a href="#faq">FAQ</a></nav>
+      <a href="#booking" class="btn-amber magnetic">Пробное занятие</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container h-grid">
+        <div>
+          <div class="tag hero-fade">ТЦ «ТРОЙКА», 4 ЭТАЖ · ЕЖЕДНЕВНО 08:30–22:00</div>
+          <h1 class="h1"><span class="w-mask"><span class="w-in">Фитнес</span></span> <span class="w-mask"><span class="w-in">и</span></span> <span class="w-mask"><span class="w-in accent">энергия</span></span> <span class="w-mask"><span class="w-in">каждый день</span></span></h1>
+          <p class="lead hero-fade">Тренажёрный зал, аэробика, пилатес, йога, бокс и спортивное питание на Великом Гостинце, 143 в Молодечно.</p>
+          <div class="btns hero-fade"><a href="#booking" class="btn-amber btn-lg magnetic">Записаться</a><a href="#calc" class="btn-out btn-lg magnetic">Рассчитать карту</a></div>
+        </div>
+        <div class="frame" data-parallax><img src="./assets/hero.jpg" alt="Фитнес-центр Оса в Молодечно" class="hero-img" /></div>
+      </div>
+    </section>
+
+    <div class="dual-m" aria-hidden="true">
+      <div class="m1"><span>ТРЕНАЖЁРНЫЙ ЗАЛ · ЙОГА · ПИЛАТЕС · АЭРОБИКА · БОКС · СПОРТПИТ · МОЛОДЕЧНО ТЦ ТРОЙКА 4 ЭТАЖ · </span><span>ТРЕНАЖЁРНЫЙ ЗАЛ · ЙОГА · ПИЛАТЕС · АЭРОБИКА · БОКС · СПОРТПИТ · МОЛОДЕЧНО ТЦ ТРОЙКА 4 ЭТАЖ · </span></div>
+      <div class="m2"><span>ЕЖЕДНЕВНО 08:30–22:00 · +375 (29) 273-58-27 · УДОБНОЕ РАСПИСАНИЕ · </span><span>ЕЖЕДНЕВНО 08:30–22:00 · +375 (29) 273-58-27 · УДОБНОЕ РАСПИСАНИЕ · </span></div>
+    </div>
+
+    <section id="dirs" class="sec">
+      <div class="container">
+        <div class="head reveal-head"><h2>Три формата тренировок в «Осе»</h2></div>
+        <div class="tilt-3">
+          <article class="card" data-tilt><div class="glare"></div><h3>Силовой и кардио зал</h3><p>Тренировки на выносливость, рельеф и силу каждый день с 08:30 до 22:00.</p></article>
+          <article class="card" data-tilt><div class="glare"></div><h3>Йога, пилатес и аэробика</h3><p>Групповые залы для гибкости, здоровой спины и активного жиросжигания.</p></article>
+          <article class="card" data-tilt><div class="glare"></div><h3>Бокс и спортпит</h3><p>Секция бокса для тонуса и координации, а также спортивное питание на месте.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="calc" class="sec sec-alt">
+      <div class="container calc-g">
+        <div>
+          <div class="head left reveal-head"><h2>Калькулятор абонемента</h2></div>
+          <div class="pills" id="os-t">
+            <button type="button" class="pill active" data-p="68" data-n="Тренажёрный зал">Зал (68 BYN)</button>
+            <button type="button" class="pill" data-p="78" data-n="Групповые: йога/пилатес/бокс">Групповые (78 BYN)</button>
+            <button type="button" class="pill" data-p="92" data-n="Полный безлимит">Всё включено (92 BYN)</button>
+          </div>
+        </div>
+        <div class="sum-box">
+          <div class="big"><span id="os-tot">68</span> BYN</div>
+          <p id="os-desc">Тренажёрный зал</p>
+          <a href="#booking" class="btn-amber btn-full magnetic">Забронировать</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="container faq-w">
+        <div class="head reveal-head"><h2>Частые вопросы</h2></div>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Где находится фитнес-центр «Оса»?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">г. Молодечно, ул. Великий Гостинец, 143, ТЦ «Тройка», 4 этаж.</div></div></div>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>В какое время открыт зал?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">Ежедневно с 08:30 до 22:00.</div></div></div>
+      </div>
+    </section>
+
+    <section id="booking" class="sec sec-dark">
+      <div class="container b-grid">
+        <div><h2>Ждём вас в «Осе»</h2><p>ТЦ «Тройка», 4 этаж · <a href="tel:+375292735827"><strong>+375 (29) 273-58-27</strong></a></p></div>
+        <form class="form" id="lead-form" novalidate>
+          <input type="text" id="lead-name" placeholder="Ваше имя" required />
+          <input type="tel" id="lead-phone" placeholder="+375 (29) 273-58-27" required />
+          <input type="text" id="lead-note" value="Тренажёрный зал" />
+          <label class="cons"><input type="checkbox" checked required /><span>Согласие на обработку данных (<button type="button" class="link-btn" id="open-privacy">Закон РБ № 99-З</button>)</span></label>
+          <button type="submit" class="btn-amber btn-lg btn-full">Записаться</button>
+          <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container f-row"><span>© Фитнес-центр «Оса», г. Молодечно, ул. Великий Гостинец, 143</span><button type="button" class="link-btn" id="footer-privacy">Политика (Закон РБ № 99-З)</button></div></footer>
+  <div class="mobile-bar"><a href="tel:+375292735827">Позвонить</a><a href="https://t.me/+375292735827" target="_blank" rel="noopener">Telegram</a><a href="viber://chat?number=%2B375292735827">Viber</a></div>
+  <div class="modal-backdrop" id="privacy-modal" hidden><div class="modal-box" role="dialog" aria-modal="true"><div class="modal-head"><h3>Персональные данные</h3><button type="button" class="modal-close" id="close-privacy">✕</button></div><p>Данные используются для записи в фитнес-центр «Оса» (г. Молодечно, ул. Великий Гостинец, 143) по Закону РБ № 99-З.</p></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
