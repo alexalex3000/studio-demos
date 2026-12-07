@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Кафе «Мечта» в Воложине — Обеды, домашняя кухня и банкеты</title>
+  <meta name="description" content="Кафе «Мечта» в Воложине, ул. Партизанская, 8А. Ежедневно 11:00–23:00. Комплексные обеды, ужины, семейные праздники и банкеты." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <header class="sage-header">
+    <div class="container row">
+      <a href="#top" class="brand">МЕЧТА <span>ВОЛОЖИН</span></a>
+      <nav class="nav"><a href="#menu">Кухня</a><a href="#calc">Калькулятор</a><a href="#faq">Вопросы</a></nav>
+      <a href="#booking" class="btn-sage magnetic">Забронировать</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="poster-hero">
+      <div class="container center">
+        <div class="pill hero-fade">г. Воложин · ул. Партизанская, 8А · Ежедневно 11:00–23:00</div>
+        <h1 class="h1"><span class="w-mask"><span class="w-in">Уютное</span></span> <span class="w-mask"><span class="w-in">кафе</span></span> <span class="w-mask"><span class="w-in"><em>«Мечта»</em></span></span> <span class="w-mask"><span class="w-in">в Воложине</span></span></h1>
+        <p class="sub hero-fade">Сытные обеды, тёплые ужины, ароматный кофе и банкетный зал для семейных праздников, юбилеев и дружеских встреч.</p>
+        <div class="btns hero-fade"><a href="#booking" class="btn-sage btn-lg magnetic">Заказать столик</a><a href="#calc" class="btn-out btn-lg magnetic">Рассчитать банкет</a></div>
+        <div class="arch" data-parallax><img src="./assets/hero.jpg" alt="Кафе Мечта в Воложине" class="hero-img" /></div>
+      </div>
+    </section>
+
+    <div class="dual-m" aria-hidden="true">
+      <div class="m-r1"><span>КОМПЛЕКСНЫЕ ОБЕДЫ · ДОМАШНЯЯ КУХНЯ · БАНКЕТЫ И ЮБИЛЕИ · ВОЛОЖИН УЛ. ПАРТИЗАНСКАЯ 8А · </span><span>КОМПЛЕКСНЫЕ ОБЕДЫ · ДОМАШНЯЯ КУХНЯ · БАНКЕТЫ И ЮБИЛЕИ · ВОЛОЖИН УЛ. ПАРТИЗАНСКАЯ 8А · </span></div>
+      <div class="m-r2"><span>ЕЖЕДНЕВНО 11:00–23:00 · +375 (17) 726-28-00 · ЕДА НА ВЫНОС · СЕМЕЙНЫЙ ОТДЫХ · </span><span>ЕЖЕДНЕВНО 11:00–23:00 · +375 (17) 726-28-00 · ЕДА НА ВЫНОС · СЕМЕЙНЫЙ ОТДЫХ · </span></div>
+    </div>
+
+    <section id="menu" class="sec">
+      <div class="container">
+        <div class="head reveal-head"><span>МЕНЮ И ЗАЛ</span><h2>Что ждёт гостей каждый день</h2></div>
+        <div class="tilt-3">
+          <article class="card" data-tilt><div class="glare"></div><h3>Дневные обеды</h3><p>Горячие первые блюда, мясное горячее с гарниром и свежие салаты по доступной цене.</p><span class="tag">с 11:00</span></article>
+          <article class="card" data-tilt><div class="glare"></div><h3>Вечернее меню</h3><p>Белорусская и классическая кухня, закуски на компанию, чай, кофе и десерты.</p><span class="tag">до 23:00</span></article>
+          <article class="card" data-tilt><div class="glare"></div><h3>Торжества и банкеты</h3><p>Поможем составить меню на юбилей, день рождения или корпоратив без лишних хлопот.</p><span class="tag">Предзаказ</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="calc" class="sec sec-tint">
+      <div class="container calc-g">
+        <div>
+          <div class="head left reveal-head"><span>ОЦЕНКА</span><h2>Калькулятор стола или банкета</h2></div>
+          <div class="pills" id="mv-type">
+            <button type="button" class="pill active" data-per="16" data-name="Обед / ужин">Обед / ужин (16 BYN)</button>
+            <button type="button" class="pill" data-per="52" data-name="Банкет / юбилей">Банкет (52 BYN)</button>
+          </div>
+          <label class="r-lbl" for="mv-g">Гостей: <strong id="mv-g-val">6</strong></label>
+          <input type="range" id="mv-g" min="2" max="40" value="6" />
+        </div>
+        <div class="sum-box">
+          <span>ИТОГО</span>
+          <div class="big"><span id="mv-tot">96</span> BYN</div>
+          <p id="mv-desc">Обед / ужин · 6 гостей</p>
+          <a href="#booking" class="btn-sage btn-full magnetic">Забронировать</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="container faq-w">
+        <div class="head reveal-head"><h2>Вопросы</h2></div>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Где находится кафе «Мечта» в Воложине?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">г. Воложин, ул. Партизанская, 8А.</div></div></div>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>В какое время открыто кафе?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">Ежедневно с 11:00 до 23:00.</div></div></div>
+      </div>
+    </section>
+
+    <section id="booking" class="sec sec-dark">
+      <div class="container b-grid">
+        <div><span>БРОНЬ</span><h2>Приходите в кафе «Мечта»</h2><p>г. Воложин, ул. Партизанская, 8А · <a href="tel:+375177262800"><strong>+375 (17) 726-28-00</strong></a></p></div>
+        <form class="form" id="lead-form" novalidate>
+          <input type="text" id="lead-name" placeholder="Ваше имя" required />
+          <input type="tel" id="lead-phone" placeholder="+375 (17) 726-28-00" required />
+          <input type="text" id="lead-note" value="Обед / ужин · 6 гостей" />
+          <label class="cons"><input type="checkbox" checked required /><span>Согласие на обработку данных (<button type="button" class="link-btn" id="open-privacy">Закон РБ № 99-З</button>)</span></label>
+          <button type="submit" class="btn-sage btn-lg btn-full">Отправить</button>
+          <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container f-row"><span>© Кафе «Мечта», г. Воложин, ул. Партизанская, 8А</span><button type="button" class="link-btn" id="footer-privacy">Политика (Закон РБ № 99-З)</button></div></footer>
+  <div class="mobile-bar"><a href="tel:+375177262800">Позвонить</a><a href="https://t.me/+375177262800" target="_blank" rel="noopener">Telegram</a><a href="viber://chat?number=%2B375177262800">Viber</a></div>
+  <div class="modal-backdrop" id="privacy-modal" hidden><div class="modal-box" role="dialog" aria-modal="true"><div class="modal-head"><h3>Персональные данные</h3><button type="button" class="modal-close" id="close-privacy">✕</button></div><p>Данные используются для бронирования в кафе «Мечта» (г. Воложин, ул. Партизанская, 8А) по Закону РБ № 99-З.</p></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
