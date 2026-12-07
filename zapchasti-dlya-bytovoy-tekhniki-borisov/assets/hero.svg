@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" fill="none">
+  <rect width="640" height="460" fill="#111111"/>
+  <path d="M0 115 H640 M0 230 H640 M0 345 H640 M160 0 V460 M320 0 V460 M480 0 V460" stroke="#262626" stroke-width="1"/>
+  <circle cx="320" cy="230" r="110" stroke="#F59E0B" stroke-width="6" fill="rgba(245,158,11,0.08)"/>
+  <circle cx="320" cy="230" r="64" stroke="#F4F3EE" stroke-width="4" stroke-dasharray="14 10"/>
+  <circle cx="320" cy="230" r="18" fill="#F59E0B"/>
+  <text x="320" y="68" fill="#F59E0B" font-family="monospace" font-size="20" font-weight="700" text-anchor="middle">ТЕХНОЗАПЧАСТЬ · БОРИСОВ · ТРУСОВА 32</text>
+</svg>
