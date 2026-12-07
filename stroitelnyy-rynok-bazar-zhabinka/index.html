@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Строительный рынок «БазаР» в Жабинке — Стройматериалы, отделка и насосы</title>
+  <meta name="description" content="Строительный рынок «БазаР» в Жабинке, ул. Короткина, 6. Строительные и отделочные материалы, хозтовары, насосное оборудование оптом и в розницу." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <header class="hdr"><div class="container row"><a href="#top" class="brand">БАЗАР <span class="mono">ЖАБИНКА // BY</span></a><nav class="nav"><a href="#cats">01 Каталог</a><a href="#calc">02 Смета</a><a href="#faq">03 Вопросы</a></nav><a href="#booking" class="btn-orange magnetic">Уточнить наличие</a></div></header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container h-grid">
+        <div>
+          <div class="mono orange hero-fade">00 // ЖАБИНКА · УЛ. КОРОТКИНА, 6 · ОПТ И РОЗНИЦА</div>
+          <h1 class="h1"><span class="w-mask"><span class="w-in">СТРОЙМАТЕРИАЛЫ</span></span> <span class="w-mask"><span class="w-in orange">И ОТДЕЛКА</span></span> <span class="w-mask"><span class="w-in">В ЖАБИНКЕ</span></span></h1>
+          <p class="lead hero-fade">Строительные и отделочные материалы, хозяйственные товары и насосное оборудование в наличии. Работаем ежедневно: Пн–Пт 09:00–17:00, Сб до 15:00, Вс до 13:00.</p>
+          <div class="btns hero-fade"><a href="#booking" class="btn-orange btn-lg magnetic">Заказать подбор</a><a href="#calc" class="btn-out btn-lg magnetic">Оценить объём</a></div>
+        </div>
+        <div class="frame" data-parallax><img src="./assets/hero.svg" alt="Строительный рынок БазаР в Жабинке" class="hero-img" /></div>
+      </div>
+    </section>
+
+    <div class="dual-m" aria-hidden="true">
+      <div class="m1"><span>СТРОЙМАТЕРИАЛЫ · ОТДЕЛОЧНЫЕ МАТЕРИАЛЫ · ХОЗТОВАРЫ · НАСОСНОЕ ОБОРУДОВАНИЕ · ЖАБИНКА КОРОТКИНА 6 · </span><span>СТРОЙМАТЕРИАЛЫ · ОТДЕЛОЧНЫЕ МАТЕРИАЛЫ · ХОЗТОВАРЫ · НАСОСНОЕ ОБОРУДОВАНИЕ · ЖАБИНКА КОРОТКИНА 6 · </span></div>
+      <div class="m2"><span>ОПТ И РОЗНИЦА · +375 (33) 609-00-24 · ПН–ПТ 09:00–17:00 · СБ 09:00–15:00 · ВС 09:00–13:00 · </span><span>ОПТ И РОЗНИЦА · +375 (33) 609-00-24 · ПН–ПТ 09:00–17:00 · СБ 09:00–15:00 · ВС 09:00–13:00 · </span></div>
+    </div>
+
+    <section id="cats" class="sec">
+      <div class="container">
+        <div class="head reveal-head"><span class="mono orange">01 // АССОРТИМЕНТ</span><h2>Три ключевые группы товаров</h2></div>
+        <div class="swiss-3">
+          <article class="cell" data-tilt><div class="glare"></div><span class="mono">01 / СТРОЙКА</span><h3>Общестрой и смеси</h3><p>Сухие строительные смеси, цемент, грунтовки, крепёж и расходники для ремонта и стройки.</p></article>
+          <article class="cell" data-tilt><div class="glare"></div><span class="mono">02 / ОТДЕЛКА</span><h3>Отделочные материалы</h3><p>Материалы для внутренних и фасадных работ, лакокрасочная продукция и инструмент.</p></article>
+          <article class="cell" data-tilt><div class="glare"></div><span class="mono">03 / ИНЖЕНЕРИЯ</span><h3>Насосы и хозтовары</h3><p>Насосное оборудование для дома и участка, садовый и хозяйственный инвентарь.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="calc" class="sec sec-dark">
+      <div class="container calc-g">
+        <div>
+          <div class="head left reveal-head"><span class="mono orange">02 // СМЕТА</span><h2>Предварительный расчёт заказа</h2></div>
+          <div class="pills" id="bz-t">
+            <button type="button" class="pill active" data-p="180" data-n="Мелкий ремонт / расходники">Мелкий ремонт</button>
+            <button type="button" class="pill" data-p="480" data-n="Отделка комнаты">Отделка комнаты</button>
+            <button type="button" class="pill" data-p="390" data-n="Насосное оборудование">Насос / водоснабжение</button>
+          </div>
+          <label class="c-chk"><input type="checkbox" id="bz-opt" /> Оптовый заказ / комплектуем объект целиком (-10%)</label>
+        </div>
+        <div class="sum-box">
+          <span class="mono orange">ОРИЕНТИРОВОЧНО</span>
+          <div class="big">от <span id="bz-tot">180</span> BYN</div>
+          <p id="bz-desc">Мелкий ремонт / расходники</p>
+          <a href="#booking" class="btn-orange btn-full magnetic">Уточнить по списку</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="sec">
+      <div class="container faq-w">
+        <div class="head reveal-head"><h2>Вопросы</h2></div>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Где находится рынок «БазаР» в Жабинке?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">г. Жабинка, ул. Короткина, 6.</div></div></div>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Работаете ли вы по выходным?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">Да: в субботу 09:00–15:00, в воскресенье 09:00–13:00.</div></div></div>
+      </div>
+    </section>
+
+    <section id="booking" class="sec sec-dark">
+      <div class="container b-grid">
+        <div><span class="mono orange">03 // ЗАЯВКА</span><h2>Соберём заказ по вашему списку</h2><p>г. Жабинка, ул. Короткина, 6 · <a href="tel:+375336090024"><strong>+375 (33) 609-00-24</strong></a></p></div>
+        <form class="form" id="lead-form" novalidate>
+          <input type="text" id="lead-name" placeholder="Ваше имя" required />
+          <input type="tel" id="lead-phone" placeholder="+375 (33) 609-00-24" required />
+          <input type="text" id="lead-note" value="Мелкий ремонт / расходники" />
+          <label class="cons"><input type="checkbox" checked required /><span>Согласие на обработку данных (<button type="button" class="link-btn" id="open-privacy">Закон РБ № 99-З</button>)</span></label>
+          <button type="submit" class="btn-orange btn-lg btn-full">Отправить</button>
+          <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container f-row"><span>© Строительный рынок «БазаР», г. Жабинка, ул. Короткина, 6</span><button type="button" class="link-btn" id="footer-privacy">Политика (Закон РБ № 99-З)</button></div></footer>
+  <div class="mobile-bar"><a href="tel:+375336090024">Позвонить</a><a href="https://t.me/+375336090024" target="_blank" rel="noopener">Telegram</a><a href="viber://chat?number=%2B375336090024">Viber</a></div>
+  <div class="modal-backdrop" id="privacy-modal" hidden><div class="modal-box" role="dialog" aria-modal="true"><div class="modal-head"><h3>Персональные данные</h3><button type="button" class="modal-close" id="close-privacy">✕</button></div><p>Данные используются для консультации по наличию товаров на рынке «БазаР» (г. Жабинка, ул. Короткина, 6) по Закону РБ № 99-З.</p></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
