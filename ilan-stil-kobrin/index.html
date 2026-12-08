@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Салон «Илан-Стиль» в Кобрине — Стрижки и сложные окрашивания</title>
+  <meta name="description" content="Парикмахерская «Илан-Стиль» в Кобрине, ул. Суворова, 33. Мужские, женские и детские стрижки, сложные техники окрашивания. Тел. +375 (29) 726-47-90." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <header class="hdr"><div class="container row"><a href="#top" class="brand">ИЛАН-СТИЛЬ</a><nav class="nav"><a href="#tabs">Прайс</a><a href="#booking">Запись</a><a href="#faq">Вопросы</a></nav><a href="tel:+375297264790" class="tel">+375 (29) 726-47-90</a></div></header>
+
+  <main id="top">
+    <section class="manifesto-hero">
+      <div class="container center">
+        <span class="eyebrow">КОБРИН · УЛ. СУВОРОВА, 33</span>
+        <h1 class="h1"><span class="w-mask"><span class="w-in">Авторские</span></span> <span class="w-mask"><span class="w-in">стрижки</span></span> <span class="w-mask"><span class="w-in"><em>и сложные</em></span></span> <span class="w-mask"><span class="w-in"><em>окрашивания</em></span></span></h1>
+        <div class="oval-wrap morph-frame" data-parallax><img src="./assets/hero.jpg" alt="Салон Илан-Стиль в Кобрине" class="hero-img" /></div>
+        <p class="scroll-fill hero-quote">Чистая форма стрижки, которая держится без долгой укладки, и деликатное окрашивание с заботой о качестве волос.</p>
+      </div>
+    </section>
+
+    <section id="tabs" class="sec sec-tint">
+      <div class="container narrow">
+        <div class="tab-bar" role="tablist">
+          <button type="button" class="tab active" data-k="cuts" role="tab" aria-selected="true">Стрижки</button>
+          <button type="button" class="tab" data-k="color" role="tab" aria-selected="false">Окрашивание</button>
+          <button type="button" class="tab" data-k="care" role="tab" aria-selected="false">Уход и укладка</button>
+        </div>
+        <div class="tab-list" id="il-list"></div>
+      </div>
+    </section>
+
+    <section id="booking" class="sec">
+      <div class="container narrow center-box">
+        <span class="eyebrow">ЗАПИСЬ В САЛОН</span>
+        <h2>Выберите услугу и оставьте телефон</h2>
+        <form class="center-form" id="lead-form" novalidate>
+          <input type="text" id="lead-name" placeholder="Ваше имя" required />
+          <input type="tel" id="lead-phone" placeholder="+375 (29) 726-47-90" required />
+          <input type="text" id="lead-note" value="Женская стрижка + укладка" />
+          <label class="cons"><input type="checkbox" checked required /><span>Согласие на обработку данных (<button type="button" class="link-btn" id="open-privacy">Закон РБ № 99-З</button>)</span></label>
+          <button type="submit" class="btn-ink btn-lg magnetic">Записаться на ул. Суворова, 33</button>
+          <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="sec sec-tint">
+      <div class="container narrow">
+        <h2>Вопросы</h2>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Где находится «Илан-Стиль» в Кобрине?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">г. Кобрин, ул. Суворова, 33.</div></div></div>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Делаете ли вы мужские и детские стрижки?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">Да, принимаем женщин, мужчин и детей, а также выполняем сложные техники окрашивания.</div></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container f-row"><span>© «Илан-Стиль», г. Кобрин, ул. Суворова, 33</span><button type="button" class="link-btn" id="footer-privacy">Политика (Закон РБ № 99-З)</button></div></footer>
+  <div class="mobile-bar"><a href="tel:+375297264790">Позвонить</a><a href="https://t.me/+375297264790" target="_blank" rel="noopener">Telegram</a><a href="viber://chat?number=%2B375297264790">Viber</a></div>
+  <div class="modal-backdrop" id="privacy-modal" hidden><div class="modal-box" role="dialog" aria-modal="true"><div class="modal-head"><h3>Персональные данные</h3><button type="button" class="modal-close" id="close-privacy">✕</button></div><p>Данные используются для записи в салон «Илан-Стиль» (г. Кобрин, ул. Суворова, 33) по Закону РБ № 99-З.</p></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
