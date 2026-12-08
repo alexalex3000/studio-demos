@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Баня № 4 в Столбцах — Социалистический пер., 19 | Сб–Вс 08:00–20:00</title>
+  <meta name="description" content="Баня № 4 в г. Столбцы (УП «Столбцовское ОКС»), Социалистический пер., 19. Расписание выходных сеансов, тарифы в BYN и запись по телефону +375 (17) 175-22-54.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@500;700&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- NO Top Header! Opens directly into Interactive Weekend Workbench -->
+  <main class="wb-shell">
+    <section id="workbench" class="wb-stage">
+      <div class="container wb-grid">
+        <!-- Left: Immediate Title + Interactive Session Workbench -->
+        <div class="wb-panel">
+          <div class="wb-top-tags">
+            <span class="badge-pine">СТОЛБЦЫ · СОЦИАЛИСТИЧЕСКИЙ ПЕР., 19</span>
+            <span class="badge-amber">СБ–ВС · 08:00–20:00</span>
+          </div>
+          <h1 class="wb-title" data-split-words>Баня № 4 — планировщик визита на выходные</h1>
+          <p class="wb-lead">Выберите день, удобную смену и принадлежности — стоимость в BYN обновится сразу.</p>
+
+          <div class="wb-controls">
+            <div class="ctrl-block">
+              <span class="ctrl-label">1. День посещения</span>
+              <div class="pill-row" role="group" aria-label="День посещения">
+                <button type="button" class="pill-btn is-active" data-day="Суббота">Суббота</button>
+                <button type="button" class="pill-btn" data-day="Воскресенье">Воскресенье</button>
+              </div>
+            </div>
+
+            <div class="ctrl-block">
+              <span class="ctrl-label">2. Смена парной</span>
+              <div class="pill-row" role="group" aria-label="Смена">
+                <button type="button" class="pill-btn is-active" data-slot="Утро (08:00–12:00)">08:00–12:00</button>
+                <button type="button" class="pill-btn" data-slot="День (12:00–16:00)">12:00–16:00</button>
+                <button type="button" class="pill-btn" data-slot="Вечер (16:00–20:00)">16:00–20:00</button>
+              </div>
+            </div>
+
+            <div class="ctrl-block split-ctrl">
+              <div>
+                <label class="ctrl-label" for="guestRange">3. Гостей: <strong id="guestVal">2</strong></label>
+                <input type="range" id="guestRange" min="1" max="8" value="2">
+              </div>
+              <div class="addon-checks">
+                <label><input type="checkbox" id="addonBroom" value="8"> Берёзовый веник (+8 BYN)</label>
+                <label><input type="checkbox" id="addonSheet" value="5"> Простыня напрокат (+5 BYN)</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="wb-summary-bar">
+            <div>
+              <span class="ctrl-label">ИТОГОВАЯ ОЦЕНКА (10 BYN / ЧЕЛ)</span>
+              <strong class="total-byn" id="wbTotal">20 BYN</strong>
+            </div>
+            <button type="button" class="btn-amber" id="transferSessionBtn">Забронировать смену →</button>
+          </div>
+        </div>
+
+        <!-- Right: Visual Card + Instant Reference -->
+        <aside class="wb-aside">
+          <div class="svg-card" data-parallax-box>
+            <img src="assets/hero.svg" alt="Баня № 4 Столбцы" loading="eager">
+          </div>
+          <div class="quick-facts" id="tariffs">
+            <h2>Справка и тарифы</h2>
+            <dl class="tariff-dl">
+              <div><dt>Общее отделение (взрослый)</dt><dd>10 BYN</dd></div>
+              <div><dt>Льготный / детский билет</dt><dd>6 BYN</dd></div>
+              <div><dt>Веник дубовый / берёзовый</dt><dd>8–10 BYN</dd></div>
+              <div><dt>Телефон для справок</dt><dd><a href="tel:+375171752254">+375 (17) 175-22-54</a></dd></div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Compact Facts Strip + Inline Booking (No Generic FAQ Accordion!) -->
+    <section id="booking" class="wb-lower">
+      <div class="container lower-grid">
+        <div class="rules-panel">
+          <span class="badge-pine">ПАМЯТКА ПОСЕТИТЕЛЮ</span>
+          <h2>Что важно знать перед визитом</h2>
+          <ul class="rules-list">
+            <li><strong>Режим работы:</strong> только по субботам и воскресеньям с 08:00 до 20:00 (УП «Столбцовское ОКС»).</li>
+            <li><strong>Живая подача пара:</strong> печь топится заранее к открытию первой утренней смены.</li>
+            <li><strong>Актуальный график:</strong> в праздничные дни время сеансов уточняйте по телефону +375 (17) 175-22-54.</li>
+          </ul>
+          <p class="scroll-note" data-scroll-fill>
+            Настоящий жар парной, просторная моечная и спокойная атмосфера выходного дня в Столбцах.
+          </p>
+        </div>
+
+        <form class="wb-form" id="wbForm" novalidate>
+          <h3>Запрос на посещение</h3>
+          <div class="f-row">
+            <label for="wbName">Имя</label>
+            <input type="text" id="wbName" placeholder="Ваше имя" required>
+          </div>
+          <div class="f-row">
+            <label for="wbPhone">Телефон (+375)</label>
+            <input type="tel" id="wbPhone" placeholder="+375 (17) 000-00-00" required autocomplete="tel">
+          </div>
+          <div class="f-row">
+            <label for="wbDetails">Выбранная смена и комментарий</label>
+            <input type="text" id="wbDetails" placeholder="Суббота, 08:00–12:00, 2 гостя">
+          </div>
+          <label class="consent-line">
+            <input type="checkbox" id="wbConsent" required>
+            <span>Соглашаюсь на обработку данных согласно <button type="button" class="link-btn" id="openLegalBtn">Закону РБ № 99-З</button></span>
+          </label>
+          <p class="wb-err" id="wbErr" role="alert" hidden></p>
+          <button type="submit" class="btn-amber full-btn">Отправить запрос</button>
+          <div class="wb-ok" id="wbOk" hidden>
+            <strong>Демо-запрос зафиксирован!</strong> Справки по графику: <a href="tel:+375171752254">+375 (17) 175-22-54</a>.
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wb-footer">
+    <div class="container wb-footer-row">
+      <span>Баня № 4 · г. Столбцы, Социалистический пер., 19</span>
+      <button type="button" class="link-btn" id="footerLegalBtn">Политика (Закон РБ № 99-З)</button>
+    </div>
+  </footer>
+
+  <!-- Floating Bottom Pill Dock Navigation (Desktop & Mobile!) -->
+  <nav class="floating-dock" aria-label="Навигация">
+    <a href="#workbench" class="dock-item">Планировщик</a>
+    <a href="#tariffs" class="dock-item">Тарифы</a>
+    <a href="#booking" class="dock-item">Заявка</a>
+    <a href="tel:+375171752254" class="dock-item dock-cta">Позвонить</a>
+  </nav>
+
+  <div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle">Обработка персональных данных</h3>
+        <button type="button" class="modal-close" id="closeLegalBtn" aria-label="Закрыть">&times;</button>
+      </div>
+      <p>Демонстрационный макет соблюдает Закон Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных». Контактные данные не сохраняются и не передаются третьим лицам.</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="site.config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
