@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beauty_Lab — Парикмахерская и салон красоты в Марьиной Горке</title>
+  <meta name="description" content="Салон красоты Beauty_Lab в Марьиной Горке: стрижки, уход «Счастье для волос», маникюр Shellac, визаж и депиляция ежедневно 09:00–21:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Architecture 3: Horizontal Scroll Chapter Track -->
+  <div class="hud-bar">
+    <div class="hud-left">
+      <span class="hud-dot" aria-hidden="true"></span>
+      <strong>BEAUTY_LAB</strong>
+      <span class="hud-city">Марьина Горка · 09:00–21:00</span>
+    </div>
+    <div class="hud-chapters" role="navigation" aria-label="Главы">
+      <a href="#ch1" class="ch-link">01 Студия</a>
+      <a href="#ch2" class="ch-link">02 Волосы</a>
+      <a href="#ch3" class="ch-link">03 Ногти и образ</a>
+      <a href="#ch4" class="ch-link">04 Запись</a>
+    </div>
+    <a href="tel:+375297762275" class="hud-phone">+375 (29) 776-22-75</a>
+  </div>
+
+  <main class="h-viewport" id="hViewport">
+    <div class="h-track" id="hTrack">
+      <!-- Chapter 1: Cover -->
+      <section class="h-panel panel-cover" id="ch1">
+        <div class="cover-grid">
+          <div class="cover-copy">
+            <span class="brass-tag">ГЛАВА 01 / САЛОН КРАСОТЫ В МАРЬИНОЙ ГОРКЕ</span>
+            <h1 class="syne-h1" data-split-words>
+              Волосы, ногти и образ в одном пространстве Beauty_Lab
+            </h1>
+            <p class="cover-lead">
+              Работаем ежедневно с 09:00 до 21:00. Пролистайте вправо (или скролльте вниз), чтобы выбрать уход «Счастье для волос», маникюр Shellac или записаться к стилисту.
+            </p>
+            <div class="cover-actions">
+              <a href="#ch4" class="btn-brass">Записаться сейчас →</a>
+              <a href="tel:+375297762275" class="btn-line">+375 (29) 776-22-75</a>
+            </div>
+          </div>
+          <div class="cover-media">
+            <img src="assets/hero.jpg" alt="Салон красоты Beauty_Lab в Марьиной Горке" loading="eager">
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 2: Hair Care -->
+      <section class="h-panel panel-hair" id="ch2">
+        <div class="panel-inner">
+          <span class="brass-tag">ГЛАВА 02 / ПАРИКМАХЕРСКИЙ ЗАЛ</span>
+          <h2>Стрижки и ритуал «Счастье для волос»</h2>
+          <p class="panel-sub">Нажмите на процедуры, чтобы добавить их в общую оценку визита:</p>
+
+          <div class="service-grid">
+            <button type="button" class="lab-item" data-item="Женская стрижка + укладка" data-price="36">
+              <div>
+                <strong>Женская стрижка и укладка</strong>
+                <small>Мытьё, подбор формы и брашинг</small>
+              </div>
+              <span class="lab-price">36 BYN</span>
+            </button>
+
+            <button type="button" class="lab-item" data-item="Уход «Счастье для волос»" data-price="68">
+              <div>
+                <strong>Уход «Счастье для волос»</strong>
+                <small>Глубокое восстановление блеска и плотности</small>
+              </div>
+              <span class="lab-price">68 BYN</span>
+            </button>
+
+            <button type="button" class="lab-item" data-item="Сложное окрашивание волос" data-price="135">
+              <div>
+                <strong>Окрашивание и тонирование</strong>
+                <small>Индивидуальная формула цвета</small>
+              </div>
+              <span class="lab-price">135 BYN</span>
+            </button>
+
+            <button type="button" class="lab-item" data-item="Мужская стрижка" data-price="24">
+              <div>
+                <strong>Мужская стрижка</strong>
+                <small>Аккуратная форма и укладка</small>
+              </div>
+              <span class="lab-price">24 BYN</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 3: Nails & Stylist -->
+      <section class="h-panel panel-nails" id="ch3">
+        <div class="panel-inner">
+          <span class="brass-tag">ГЛАВА 03 / НОГТЕВОЙ СЕРВИС И ВИЗАЖ</span>
+          <h2>Маникюр Shellac, наращивание и уход</h2>
+          <div class="service-grid">
+            <button type="button" class="lab-item" data-item="Маникюр с покрытием Shellac" data-price="42">
+              <div>
+                <strong>Маникюр с покрытием Shellac</strong>
+                <small>Комбинированная обработка и выравнивание</small>
+              </div>
+              <span class="lab-price">42 BYN</span>
+            </button>
+
+            <button type="button" class="lab-item" data-item="Наращивание / акрил" data-price="58">
+              <div>
+                <strong>Наращивание ногтей</strong>
+                <small>Моделирование формы и длины</small>
+              </div>
+              <span class="lab-price">58 BYN</span>
+            </button>
+
+            <button type="button" class="lab-item" data-item="Вечерний макияж / визаж" data-price="75">
+              <div>
+                <strong>Макияж и услуги стилиста</strong>
+                <small>Стойкий образ к мероприятию</small>
+              </div>
+              <span class="lab-price">75 BYN</span>
+            </button>
+
+            <button type="button" class="lab-item" data-item="Депиляция / уход" data-price="30">
+              <div>
+                <strong>Депиляция / уход за кожей</strong>
+                <small>Деликатные процедуры в отдельном кабинете</small>
+              </div>
+              <span class="lab-price">30 BYN</span>
+            </button>
+          </div>
+
+          <div class="track-total-bar">
+            <div>
+              <span class="brass-tag">ВЫБРАНО В МАРШРУТЕ</span>
+              <strong id="blTotal">0 BYN</strong>
+            </div>
+            <a href="#ch4" class="btn-brass" id="toBookingBtn">Оформить запись →</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Chapter 4: Booking -->
+      <section class="h-panel panel-book" id="ch4">
+        <div class="book-wrap">
+          <div class="book-info">
+            <span class="brass-tag">ГЛАВА 04 / ОНЛАЙН-ЗАПИСЬ</span>
+            <h2>Beauty_Lab · Марьина Горка</h2>
+            <p>Ежедневно 09:00–21:00</p>
+            <p><a href="tel:+375297762275">+375 (29) 776-22-75</a></p>
+            <button type="button" class="brass-link" id="openLegalBtn">Политика обработки данных (Закон РБ № 99-З)</button>
+          </div>
+
+          <form class="bl-form" id="blForm" novalidate>
+            <div class="bl-field">
+              <label for="blName">Ваше имя</label>
+              <input type="text" id="blName" placeholder="Например, Екатерина" required>
+            </div>
+            <div class="bl-field">
+              <label for="blPhone">Телефон (+375)</label>
+              <input type="tel" id="blPhone" placeholder="+375 (29) 000-00-00" required autocomplete="tel">
+            </div>
+            <div class="bl-field">
+              <label for="blComment">Процедуры и желаемое время</label>
+              <input type="text" id="blComment" placeholder="Например: маникюр Shellac, суббота 14:00">
+            </div>
+            <label class="bl-consent">
+              <input type="checkbox" id="blConsent" required>
+              <span>Соглашаюсь на обработку данных согласно Закону РБ № 99-З</span>
+            </label>
+            <p class="bl-err" id="blErr" role="alert" hidden></p>
+            <button type="submit" class="btn-brass full-w">Отправить заявку</button>
+            <div class="bl-ok" id="blOk" hidden>
+              <strong>Демо-заявка принята!</strong> Запись по телефону: <a href="tel:+375297762275">+375 (29) 776-22-75</a>.
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div class="mobile-bottom-bar">
+    <a href="tel:+375297762275" class="mb-btn">Позвонить</a>
+    <a href="#ch4" class="mb-btn mb-brass">Записаться</a>
+  </div>
+
+  <div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle">Обработка персональных данных</h3>
+        <button type="button" class="modal-close" id="closeLegalBtn" aria-label="Закрыть">&times;</button>
+      </div>
+      <p>Демонстрационная страница Beauty_Lab соблюдает Закон Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных». Введённые поля не передаются третьим лицам.</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="site.config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
