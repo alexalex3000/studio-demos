@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ремонт мобильных телефонов в Вилейке — ул. 17 Сентября, 29</title>
+  <meta name="description" content="Сервисная мастерская в Вилейке (ул. 17 Сентября, 29): ремонт смартфонов, планшетов и ноутбуков, замена дисплейных модулей, разъёмов и пайка плат.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Architecture 5: Left Vertical Sidebar App-Shell (NO Top Header!) -->
+  <div class="app-shell">
+    <aside class="side-rail">
+      <div class="rail-brand">
+        <span class="rail-badge">ВИЛЕЙКА · 17 СЕНТЯБРЯ, 29</span>
+        <strong class="brand-name">Сервис-мастерская</strong>
+        <p>Телефоны · Планшеты · Ноутбуки</p>
+      </div>
+
+      <nav class="rail-nav" aria-label="Разделы">
+        <a href="#catalog" class="rail-link is-active">01 · Каталог услуг</a>
+        <a href="#basket" class="rail-link">02 · Смета ремонта</a>
+        <a href="#intake" class="rail-link">03 · Заявка мастеру</a>
+      </nav>
+
+      <div class="rail-photo">
+        <img src="assets/hero.jpg" alt="Мастерская ремонта телефонов и ноутбуков в Вилейке" loading="eager">
+      </div>
+
+      <div class="rail-meta">
+        <div>
+          <span class="meta-k">График работы</span>
+          <strong>Пн–Пт 09:00–18:00</strong>
+          <small>Сб 09:00–15:00 · Вс выходной</small>
+        </div>
+        <div>
+          <span class="meta-k">Телефон</span>
+          <a href="tel:+375298790338" class="rail-phone">+375 (29) 879-03-38</a>
+        </div>
+      </div>
+    </aside>
+
+    <main class="workspace">
+      <header class="ws-intro" id="catalog">
+        <div>
+          <span class="ws-kicker">МАСТЕРСКАЯ В ВИЛЕЙКЕ · УЛ. 17 СЕНТЯБРЯ, 29</span>
+          <h1 class="ws-title" data-split-words>Ремонт телефонов, планшетов и ноутбуков с честной диагностикой</h1>
+        </div>
+        <div class="ws-tabs" role="tablist" aria-label="Категории">
+          <button type="button" class="ws-tab is-active" data-cat="phones" role="tab" aria-selected="true">Смартфоны</button>
+          <button type="button" class="ws-tab" data-cat="laptops" role="tab" aria-selected="false">Ноутбуки</button>
+          <button type="button" class="ws-tab" data-cat="tablets" role="tab" aria-selected="false">Планшеты и прошивка</button>
+        </div>
+      </header>
+
+      <section class="ws-grid">
+        <div class="service-deck" id="serviceDeck"></div>
+
+        <aside class="basket-panel" id="basket">
+          <span class="ws-kicker">ВАША СМЕТА В BYN</span>
+          <h2>Выбранные работы</h2>
+          <ul class="basket-list" id="basketList">
+            <li class="empty-msg">Нажмите «+ Добавить» на нужной услуге слева</li>
+          </ul>
+          <div class="basket-total-row">
+            <span>Предварительно:</span>
+            <strong id="basketTotal">0 BYN</strong>
+          </div>
+          <button type="button" class="btn-cobalt full-w" id="applyBasketBtn">Перенести в заявку ↓</button>
+        </aside>
+      </section>
+
+      <section class="ws-intake" id="intake">
+        <div class="intake-grid">
+          <div class="intake-notes">
+            <span class="ws-kicker">ПОДХОД К РАБОТЕ</span>
+            <h2>Берёмся и за сложный компонентный ремонт</h2>
+            <div class="note-cards">
+              <article>
+                <strong>Восстановление после неудачного ремонта</strong>
+                <p>Проверяем цепь питания, меняем контроллеры зарядки и восстанавливаем шлейфы под микроскопом.</p>
+              </article>
+              <article>
+                <strong>Согласование цены до пайки</strong>
+                <p>После первичного осмотра на ул. 17 Сентября, 29 сразу называем точную сумму в BYN и срок готовности.</p>
+              </article>
+            </div>
+          </div>
+
+          <form class="intake-form" id="vlForm" novalidate>
+            <h3>Оставить заявку</h3>
+            <div class="inp-row">
+              <label for="vlName">Ваше имя</label>
+              <input type="text" id="vlName" placeholder="Например, Сергей" required>
+            </div>
+            <div class="inp-row">
+              <label for="vlPhone">Телефон (+375)</label>
+              <input type="tel" id="vlPhone" placeholder="+375 (29) 000-00-00" required autocomplete="tel">
+            </div>
+            <div class="inp-row">
+              <label for="vlNote">Модель устройства и проблема</label>
+              <textarea id="vlNote" rows="3" placeholder="Например: iPhone 12, замена аккумулятора"></textarea>
+            </div>
+            <label class="consent-label">
+              <input type="checkbox" id="vlConsent" required>
+              <span>Соглашаюсь на обработку данных согласно <button type="button" class="cobalt-link" id="openLegalBtn">Закону РБ № 99-З</button></span>
+            </label>
+            <p class="vl-err" id="vlErr" role="alert" hidden></p>
+            <button type="submit" class="btn-cobalt full-w">Отправить заявку</button>
+            <div class="vl-ok" id="vlOk" hidden>
+              <strong>Демо-заявка принята!</strong> Позвонить мастеру: <a href="tel:+375298790338">+375 (29) 879-03-38</a>.
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <footer class="ws-footer">
+        <span>Мастерская ремонта · г. Вилейка, ул. 17 Сентября, 29</span>
+        <button type="button" class="cobalt-link" id="footerLegalBtn">Политика (Закон РБ № 99-З)</button>
+      </footer>
+    </main>
+  </div>
+
+  <div class="mobile-bottom-bar">
+    <a href="tel:+375298790338" class="mb-link">Позвонить</a>
+    <a href="#intake" class="mb-link mb-cobalt">Заявка</a>
+  </div>
+
+  <div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modalTitle">Обработка персональных данных</h3>
+        <button type="button" class="modal-x" id="closeLegalBtn" aria-label="Закрыть">&times;</button>
+      </div>
+      <p>Демонстрационная страница соблюдает Закон Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных». Введённые поля не передаются третьим лицам.</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="site.config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
