@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Салон красоты «V-Studio» в Жабинке — ул. Наганова, 16</title>
+  <meta name="description" content="Салон красоты V-Studio в г. Жабинка (ул. Наганова, 16): женские и мужские стрижки, окрашивание, укладки, маникюр и уход за бровями.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Architecture 1: Pinned 50/50 Split-Screen (NO Top Navbar!) -->
+  <div class="split-layout">
+    <!-- Left Pinned 100vh Poster Column -->
+    <aside class="pinned-left">
+      <div class="left-inner">
+        <div class="left-top">
+          <span class="terracotta-kicker">ЖАБИНКА · УЛ. НАГАНОВА, 16</span>
+          <strong class="brand-wordmark">V-Studio</strong>
+        </div>
+
+        <div class="poster-frame">
+          <img src="assets/hero.jpg" alt="Интерьер салона красоты V-Studio в Жабинке" loading="eager">
+        </div>
+
+        <div class="left-bottom">
+          <div class="left-meta">
+            <span>Ежедневно 09:00–20:00</span>
+            <a href="tel:+375292338044">+375 (29) 233-80-44</a>
+          </div>
+          <a href="#booking" class="btn-terracotta">Записаться на визит ↓</a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Scrolling Editorial Column -->
+    <main class="scroll-right">
+      <section class="intro-chapter">
+        <span class="terracotta-kicker">САЛОН КРАСОТЫ В ЖАБИНКЕ</span>
+        <h1 class="split-h1" data-split-words>
+          Естественный цвет, точная форма стрижки и спокойный уход
+        </h1>
+        <p class="intro-lead">
+          В «V-Studio» на ул. Наганова, 16 мастера работают по предварительной записи без спешки и конвейера — от повседневной укладки до сложного окрашивания и маникюра.
+        </p>
+        <p class="scroll-quote" data-scroll-fill>
+          Красивый образ держится на здоровых волосах, чистой геометрии и оттенке, который выглядит живо при дневном свете.
+        </p>
+      </section>
+
+      <section class="menu-chapter">
+        <div class="chapter-head">
+          <h2>Выберите процедуры для расчёта</h2>
+          <span class="hint-text">Нажмите на пункты, чтобы собрать визит</span>
+        </div>
+
+        <div class="pick-list" id="pickList">
+          <button type="button" class="pick-row" data-name="Женская стрижка + укладка" data-price="38">
+            <div>
+              <strong>Женская стрижка и укладка</strong>
+              <small>Подбор формы по типу лица и текстуре волос</small>
+            </div>
+            <span class="pick-price">38 BYN</span>
+          </button>
+
+          <button type="button" class="pick-row" data-name="Сложное окрашивание / Airtouch" data-price="145">
+            <div>
+              <strong>Сложное окрашивание / Airtouch</strong>
+              <small>Плавный переход без резких границ при отрастании</small>
+            </div>
+            <span class="pick-price">145 BYN</span>
+          </button>
+
+          <button type="button" class="pick-row" data-name="Маникюр с покрытием гель-лак" data-price="42">
+            <div>
+              <strong>Маникюр с покрытием гель-лак</strong>
+              <small>Укрепление базой и однотонное покрытие</small>
+            </div>
+            <span class="pick-price">42 BYN</span>
+          </button>
+
+          <button type="button" class="pick-row" data-name="Оформление и окрашивание бровей" data-price="25">
+            <div>
+              <strong>Оформление и окрашивание бровей</strong>
+              <small>Коррекция пинцетом/воском и стойкий пигмент</small>
+            </div>
+            <span class="pick-price">25 BYN</span>
+          </button>
+
+          <button type="button" class="pick-row" data-name="Восстанавливающий уход для волос" data-price="48">
+            <div>
+              <strong>Восстанавливающий уход для волос</strong>
+              <small>Питание и блеск после окрашивания</small>
+            </div>
+            <span class="pick-price">48 BYN</span>
+          </button>
+        </div>
+
+        <div class="selected-bar">
+          <div>
+            <span class="bar-label">ИТОГ ПО ВЫБРАННЫМ УСЛУГАМ</span>
+            <strong id="vTotal">0 BYN</strong>
+          </div>
+          <button type="button" class="btn-outline-dark" id="applyServicesBtn">Перенести в форму</button>
+        </div>
+      </section>
+
+      <section class="booking-chapter" id="booking">
+        <span class="terracotta-kicker">ОНЛАЙН-ЗАПИСЬ · УЛ. НАГАНОВА, 16</span>
+        <h2>Оставьте заявку на удобный день</h2>
+        <form class="v-form" id="vForm" novalidate>
+          <div class="vf-row">
+            <label for="vName">Ваше имя</label>
+            <input type="text" id="vName" placeholder="Например, Анна" required>
+          </div>
+          <div class="vf-row">
+            <label for="vPhone">Телефон (+375)</label>
+            <input type="tel" id="vPhone" placeholder="+375 (29) 000-00-00" required autocomplete="tel">
+          </div>
+          <div class="vf-row">
+            <label for="vServices">Выбранные услуги и время</label>
+            <input type="text" id="vServices" placeholder="Например: стрижка + маникюр, пятница после 15:00">
+          </div>
+          <label class="v-consent">
+            <input type="checkbox" id="vConsent" required>
+            <span>Соглашаюсь на обработку персональных данных согласно <button type="button" class="v-link" id="openLegalBtn">Закону РБ № 99-З</button></span>
+          </label>
+          <p class="v-err" id="vErr" role="alert" hidden></p>
+          <button type="submit" class="btn-terracotta full-w">Отправить заявку</button>
+          <div class="v-ok" id="vOk" hidden>
+            <strong>Демо-заявка принята!</strong>
+            <p>Запись напрямую: <a href="tel:+375292338044">+375 (29) 233-80-44</a>.</p>
+          </div>
+        </form>
+
+        <footer class="v-footer">
+          <span>Салон красоты «V-Studio» · г. Жабинка, ул. Наганова, 16</span>
+          <button type="button" class="v-link" id="footerLegalBtn">Политика (Закон РБ № 99-З)</button>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <div class="mobile-bottom-bar">
+    <a href="tel:+375292338044" class="mb-item">Позвонить</a>
+    <a href="#booking" class="mb-item mb-accent">Записаться</a>
+  </div>
+
+  <div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="modalTitle">Обработка персональных данных</h3>
+        <button type="button" class="modal-x" id="closeLegalBtn" aria-label="Закрыть">&times;</button>
+      </div>
+      <p>Демонстрационная страница «V-Studio» соблюдает Закон Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных». Введённые контактные данные не сохраняются и не передаются третьим лицам.</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="site.config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
