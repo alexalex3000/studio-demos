@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Салон красоты в Смолевичах — Советская ул., 115</title>
+  <meta name="description" content="Салон красоты и парикмахерская в Смолевичах на ул. Советской, 115: стрижки, окрашивание, укладки, брови и ресницы. Тел. +375 (33) 355-47-68.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Architecture 2: 3-Column Broadsheet Print Grid -->
+  <header class="masthead">
+    <div class="container mast-top">
+      <span class="mono">СМОЛЕВИЧИ · СОВЕТСКАЯ УЛ., 115</span>
+      <span class="mast-name">САЛОН КРАСОТЫ</span>
+      <a href="tel:+375333554768" class="mono mast-tel">+375 (33) 355-47-68</a>
+    </div>
+    <div class="container mast-sub">
+      <span>ПН–ПТ 09:00–20:00 · СБ–ВС 09:00–18:00</span>
+      <span>СТРИЖКИ · ОКРАШИВАНИЕ · БРОВИ И РЕСНИЦЫ</span>
+      <span>ПРАЙС В BYN</span>
+    </div>
+  </header>
+
+  <main class="container broadsheet">
+    <!-- Column 1: Price Schedule -->
+    <aside class="col-left">
+      <div class="info-block">
+        <span class="mono">01 / ОСНОВНОЙ ПРАЙС</span>
+        <h2>Популярные услуги</h2>
+        <ul class="rate-list">
+          <li><span>Женская стрижка + сушка</span><strong>от 30 BYN</strong></li>
+          <li><span>Мужская стрижка</span><strong>от 22 BYN</strong></li>
+          <li><span>Окрашивание в один тон</span><strong>от 85 BYN</strong></li>
+          <li><span>Коррекция и окрашивание бровей</span><strong>от 24 BYN</strong></li>
+          <li><span>Ламинирование ресниц</span><strong>от 45 BYN</strong></li>
+        </ul>
+      </div>
+      <div class="info-block">
+        <span class="mono">02 / УДОБНАЯ ЗАПИСЬ</span>
+        <p>Находимся на Советской, 115 — удобно заехать по пути с работы или в выходной. Подберём окно к одному или сразу двум мастерам.</p>
+      </div>
+    </aside>
+
+    <!-- Column 2: Photo + Editorial Story -->
+    <section class="col-mid">
+      <span class="mono">ПАРИКМАХЕРСКИЙ ЗАЛ И БРОВИ</span>
+      <h1 class="mid-h1" data-split-words>
+        Аккуратные стрижки, живой цвет и ухоженный взгляд каждый день
+      </h1>
+      <figure class="mid-photo">
+        <img src="assets/hero.jpg" alt="Салон красоты на Советской 115 в Смолевичах" loading="eager">
+        <figcaption class="mono">Светлый зал на Советской, 115 · Смолевичи</figcaption>
+      </figure>
+      <p class="mid-quote" data-scroll-fill>
+        Мы ценим естественность: стрижка держит форму без долгой укладки, а брови и ресницы подчёркивают черты лица.
+      </p>
+    </section>
+
+    <!-- Column 3: Interactive Service Basket & Form -->
+    <aside class="col-right" id="book">
+      <div class="calc-sheet">
+        <span class="mono">КАЛЬКУЛЯТОР ВИЗИТА</span>
+        <h2>Отметьте процедуры</h2>
+
+        <div class="check-stack">
+          <label class="srv-check"><input type="checkbox" value="30" data-label="Женская стрижка"> <span>Женская стрижка</span><strong>30 BYN</strong></label>
+          <label class="srv-check"><input type="checkbox" value="85" data-label="Окрашивание волос"> <span>Окрашивание волос</span><strong>85 BYN</strong></label>
+          <label class="srv-check"><input type="checkbox" value="24" data-label="Оформление бровей"> <span>Оформление бровей</span><strong>24 BYN</strong></label>
+          <label class="srv-check"><input type="checkbox" value="45" data-label="Ламинирование ресниц"> <span>Ламинирование ресниц</span><strong>45 BYN</strong></label>
+        </div>
+
+        <div class="total-line">
+          <span class="mono">ИТОГО В BYN</span>
+          <strong id="smTotal">0 BYN</strong>
+        </div>
+
+        <form class="sm-form" id="smForm" novalidate>
+          <div class="sm-field">
+            <label for="smName">Имя</label>
+            <input type="text" id="smName" placeholder="Ваше имя" required>
+          </div>
+          <div class="sm-field">
+            <label for="smPhone">Телефон (+375)</label>
+            <input type="tel" id="smPhone" placeholder="+375 (33) 000-00-00" required autocomplete="tel">
+          </div>
+          <div class="sm-field">
+            <label for="smNote">Услуги и время</label>
+            <input type="text" id="smNote" placeholder="Например: стрижка и брови, среда 17:00">
+          </div>
+          <label class="sm-consent">
+            <input type="checkbox" id="smConsent" required>
+            <span>Соглашаюсь на обработку данных согласно <button type="button" class="sienna-link" id="openLegalBtn">Закону РБ № 99-З</button></span>
+          </label>
+          <p class="sm-err" id="smErr" role="alert" hidden></p>
+          <button type="submit" class="btn-sienna">Записаться</button>
+          <div class="sm-ok" id="smOk" hidden>
+            <strong>Демо-заявка принята!</strong> Телефон салона: <a href="tel:+375333554768">+375 (33) 355-47-68</a>.
+          </div>
+        </form>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="container mast-footer">
+    <span>Салон красоты · г. Смолевичи, Советская ул., 115</span>
+    <button type="button" class="sienna-link" id="footerLegalBtn">Политика (Закон РБ № 99-З)</button>
+  </footer>
+
+  <div class="mobile-bottom-bar">
+    <a href="tel:+375333554768" class="mb-btn">Позвонить</a>
+    <a href="#book" class="mb-btn mb-sienna">Записаться</a>
+  </div>
+
+  <div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle">Обработка персональных данных</h3>
+        <button type="button" class="modal-x" id="closeLegalBtn" aria-label="Закрыть">&times;</button>
+      </div>
+      <p>Демонстрационная страница соблюдает Закон Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных». Введённые поля не передаются третьим лицам.</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="site.config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
