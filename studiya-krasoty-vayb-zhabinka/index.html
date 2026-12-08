@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Студия красоты «ВАйБ» в Жабинке — ул. Будённого, 8</title>
+  <meta name="description" content="Студия красоты и массажа «ВАйБ» (ИП Вабищевич) в г. Жабинка, ул. Будённого, 8: уход, массаж, брови и ресницы. Запись по телефону +375 (29) 874-00-02.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Architecture 1: Pinned 50/50 Split-Screen (NO Top Header!) -->
+  <div class="split-shell">
+    <aside class="pinned-poster">
+      <div class="poster-inner">
+        <div>
+          <span class="sage-tag">ЖАБИНКА · УЛ. БУДЁННОГО, 8</span>
+          <strong class="brand-logo">Студия «ВАйБ»</strong>
+        </div>
+        <div class="poster-photo">
+          <img src="assets/hero.jpg" alt="Интерьер студии красоты ВАйБ в Жабинке" loading="eager">
+        </div>
+        <div class="poster-foot">
+          <div class="foot-meta">
+            <span>ИП Вабищевич · По записи</span>
+            <a href="tel:+375298740002">+375 (29) 874-00-02</a>
+          </div>
+          <a href="#booking" class="btn-sage">Записаться в студию ↓</a>
+        </div>
+      </div>
+    </aside>
+
+    <main class="editorial-scroll">
+      <section class="story-section">
+        <span class="sage-tag">КРАСОТА И ВОССТАНОВЛЕНИЕ</span>
+        <h1 class="sage-h1" data-split-words>
+          Камерная студия красоты и релакс-массажа в Жабинке
+        </h1>
+        <p class="sage-lead">
+          Спокойное пространство на ул. Будённого, 8, где заботятся о вашем самочувствии и естественной эстетике без лишней суеты.
+        </p>
+        <p class="scroll-quote" data-scroll-fill>
+          Настоящий уход ощущается сразу: мягкий свет, внимательный мастер и результат, который держится неделями.
+        </p>
+      </section>
+
+      <section class="services-section">
+        <div class="sec-head">
+          <h2>Соберите ваш визит в BYN</h2>
+          <span>Отметьте нужные процедуры</span>
+        </div>
+
+        <div class="proc-list">
+          <button type="button" class="proc-btn" data-name="Расслабляющий массаж спины и шеи (45 мин)" data-price="45">
+            <div>
+              <strong>Расслабляющий массаж спины и шеи</strong>
+              <small>Снятие зажимов и усталости · 45 минут</small>
+            </div>
+            <span class="proc-price">45 BYN</span>
+          </button>
+
+          <button type="button" class="proc-btn" data-name="Общий оздоровительный массаж (60 мин)" data-price="65">
+            <div>
+              <strong>Общий оздоровительный массаж</strong>
+              <small>Глубокая проработка мышц · 60 минут</small>
+            </div>
+            <span class="proc-price">65 BYN</span>
+          </button>
+
+          <button type="button" class="proc-btn" data-name="Архитектура и окрашивание бровей" data-price="28">
+            <div>
+              <strong>Архитектура и окрашивание бровей</strong>
+              <small>Подбор формы, коррекция и стойкий краситель</small>
+            </div>
+            <span class="proc-price">28 BYN</span>
+          </button>
+
+          <button type="button" class="proc-btn" data-name="Уходовая программа для лица" data-price="55">
+            <div>
+              <strong>Уходовая программа для лица</strong>
+              <small>Увлажнение, мягкий массаж и восстановление тонуса</small>
+            </div>
+            <span class="proc-price">55 BYN</span>
+          </button>
+        </div>
+
+        <div class="sum-strip">
+          <div>
+            <span class="sage-tag">ПРЕДВАРИТЕЛЬНАЯ СУММА</span>
+            <strong id="vbTotal">0 BYN</strong>
+          </div>
+          <button type="button" class="btn-outline" id="applyVbBtn">Добавить в заявку</button>
+        </div>
+      </section>
+
+      <section class="booking-section" id="booking">
+        <span class="sage-tag">ЗАПИСЬ · +375 (29) 874-00-02</span>
+        <h2>Оставьте заявку на удобное время</h2>
+        <form class="vb-form" id="vbForm" novalidate>
+          <div class="vb-row">
+            <label for="vbName">Ваше имя</label>
+            <input type="text" id="vbName" placeholder="Например, Марина" required>
+          </div>
+          <div class="vb-row">
+            <label for="vbPhone">Телефон (+375)</label>
+            <input type="tel" id="vbPhone" placeholder="+375 (29) 000-00-00" required autocomplete="tel">
+          </div>
+          <div class="vb-row">
+            <label for="vbNote">Процедуры и желаемый день</label>
+            <input type="text" id="vbNote" placeholder="Например: массаж спины, суббота утром">
+          </div>
+          <label class="vb-consent">
+            <input type="checkbox" id="vbConsent" required>
+            <span>Соглашаюсь на обработку данных согласно <button type="button" class="sage-link" id="openLegalBtn">Закону РБ № 99-З</button></span>
+          </label>
+          <p class="vb-err" id="vbErr" role="alert" hidden></p>
+          <button type="submit" class="btn-sage full-w">Отправить заявку</button>
+          <div class="vb-ok" id="vbOk" hidden>
+            <strong>Демо-заявка принята!</strong> Телефон студии: <a href="tel:+375298740002">+375 (29) 874-00-02</a>.
+          </div>
+        </form>
+
+        <footer class="vb-footer">
+          <span>Студия красоты «ВАйБ» (ИП Вабищевич) · г. Жабинка, ул. Будённого, 8</span>
+          <button type="button" class="sage-link" id="footerLegalBtn">Политика (Закон РБ № 99-З)</button>
+        </footer>
+      </section>
+    </main>
+  </div>
+
+  <div class="mobile-bottom-bar">
+    <a href="tel:+375298740002" class="mb-item">Позвонить</a>
+    <a href="#booking" class="mb-item mb-sage">Записаться</a>
+  </div>
+
+  <div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle">Обработка персональных данных</h3>
+        <button type="button" class="modal-x" id="closeLegalBtn" aria-label="Закрыть">&times;</button>
+      </div>
+      <p>Демонстрационная страница «ВАйБ» соблюдает Закон Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных». Введённые поля не передаются третьим лицам.</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="site.config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
