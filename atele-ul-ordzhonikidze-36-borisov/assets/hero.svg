@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 720" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="640" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#241B17"/>
+      <stop offset="100%" stop-color="#120D0B"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="120" y1="80" x2="520" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0D8AE"/>
+      <stop offset="50%" stop-color="#D6B27A"/>
+      <stop offset="100%" stop-color="#9A7643"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="720" rx="28" fill="url(#bgGrad)"/>
+  <rect x="24" y="24" width="592" height="672" rx="20" stroke="url(#goldGrad)" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Architectural Arch & Tailor Silhouette -->
+  <path d="M130 620V290C130 185 215 100 320 100C425 100 510 185 510 290V620" stroke="url(#goldGrad)" stroke-width="2" stroke-opacity="0.65"/>
+  <path d="M168 620V300C168 216 236 148 320 148C404 148 472 216 472 300V620" stroke="url(#goldGrad)" stroke-width="1" stroke-dasharray="6 8" stroke-opacity="0.5"/>
+  <!-- Fur Collar & Coat Silhouette -->
+  <path d="M250 220C275 198 365 198 390 220L435 268L415 545H225L205 268L250 220Z" stroke="url(#goldGrad)" stroke-width="2.2" fill="#1F1612"/>
+  <path d="M250 220C280 265 360 265 390 220" stroke="url(#goldGrad)" stroke-width="2"/>
+  <path d="M320 254V545" stroke="url(#goldGrad)" stroke-width="1.5" stroke-opacity="0.7"/>
+  <circle cx="302" cy="335" r="4.5" fill="url(#goldGrad)"/>
+  <circle cx="302" cy="395" r="4.5" fill="url(#goldGrad)"/>
+  <circle cx="302" cy="455" r="4.5" fill="url(#goldGrad)"/>
+  <!-- Tailor Scissors / Needle Accent -->
+  <path d="M235 162L405 162" stroke="url(#goldGrad)" stroke-width="1.2" stroke-opacity="0.55"/>
+  <circle cx="320" cy="162" r="14" fill="#18120F" stroke="url(#goldGrad)" stroke-width="1.5"/>
+  <circle cx="320" cy="162" r="4" fill="url(#goldGrad)"/>
+  <text x="320" y="605" text-anchor="middle" fill="#D6B27A" font-family="Georgia, serif" font-size="18" letter-spacing="4">БОРИСОВ · АТЕЛЬЕ</text>
+</svg>
