@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flower Shop Минск — Букеты на ул. Уманской | +375 (33) 320-55-33</title>
+  <meta name="description" content="Цветочный магазин в Минске на ул. Уманской: авторские сезонные букеты, монобукеты, доставка по городу и быстрая сборка к вашему визиту.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Architecture 2: Broadsheet / 3-Column Asymmetric Print Grid -->
+  <header class="masthead">
+    <div class="container masthead-top">
+      <span class="mono">МИНСК · УЛ. УМАНСКАЯ</span>
+      <span class="masthead-title">FLOWER SHOP</span>
+      <a href="tel:+375333205533" class="mono mast-tel">+375 (33) 320-55-33</a>
+    </div>
+    <div class="container masthead-sub">
+      <span>ЕЖЕДНЕВНО 09:00–21:00</span>
+      <span>СВЕЖАЯ ПОСТАВКА ВТОРНИК И ПЯТНИЦА</span>
+      <span>ЦЕНЫ В BYN</span>
+    </div>
+  </header>
+
+  <main class="container broadsheet-grid">
+    <!-- Column 1 (22%): Dispatch Notes & Care -->
+    <aside class="col-dispatch">
+      <div class="dispatch-block">
+        <span class="mono">01 / СЕЗОННАЯ ВИТРИНА</span>
+        <h2>Что в наличии сегодня</h2>
+        <ul class="bloom-list">
+          <li><span>Садовые розы (51 см)</span><strong>от 8 BYN/шт</strong></li>
+          <li><span>Ранункулюсы и эвкалипт</span><strong>от 14 BYN</strong></li>
+          <li><span>Хризантема кустовая</span><strong>от 9 BYN</strong></li>
+          <li><span>Монобукет «Уманский»</span><strong>от 65 BYN</strong></li>
+        </ul>
+      </div>
+
+      <div class="dispatch-block">
+        <span class="mono">02 / ДОСТАВКА И САМОВЫВОЗ</span>
+        <p>Собираем букет за 25 минут к вашему приезду на ул. Уманскую или отправляем курьером по Минску в течение 90 минут.</p>
+      </div>
+
+      <div class="dispatch-block">
+        <span class="mono">03 / ПАМЯТКА СВЕЖЕСТИ</span>
+        <p>К каждому заказу прилагаем подкормку и инструкцию по подрезке стебля, чтобы цветы радовали до 10 дней.</p>
+      </div>
+    </aside>
+
+    <!-- Column 2 (46%): Editorial Story & Visual -->
+    <section class="col-center">
+      <span class="mono">АВТОРСКАЯ ФЛОРИСТИКА БЕЗ ШАБЛОНОВ</span>
+      <h1 class="broadsheet-h1" data-split-words>
+        Живые сезонные букеты, собранные под настроение и повод
+      </h1>
+      <figure class="center-photo">
+        <img src="assets/hero.jpg" alt="Сезонный букет Flower Shop Минск" loading="eager">
+        <figcaption class="mono">Сборный букет в текстурном крафте · Фото витрины</figcaption>
+      </figure>
+      <p class="story-lead" data-scroll-fill>
+        Мы не держим готовых застоявшихся корзин — каждый букет флорист собирает с нуля из свежей срезки, согласуя палитру по фото перед отправкой.
+      </p>
+    </section>
+
+    <!-- Column 3 (32%): Interactive Bouquet Builder + Order Form -->
+    <aside class="col-order" id="order">
+      <div class="builder-card">
+        <span class="mono">КОНФИГУРАТОР БУКЕТА</span>
+        <h2>Соберите заказ в BYN</h2>
+
+        <div class="opt-group">
+          <span class="opt-label">Размер композиции</span>
+          <div class="size-pills">
+            <button type="button" class="size-pill is-active" data-size="Комплимент (S)" data-price="55">S · 55 BYN</button>
+            <button type="button" class="size-pill" data-size="Классика (M)" data-price="85">M · 85 BYN</button>
+            <button type="button" class="size-pill" data-size="Премиум (L)" data-price="130">L · 130 BYN</button>
+          </div>
+        </div>
+
+        <div class="opt-group">
+          <span class="opt-label">Оформление</span>
+          <div class="wrap-pills">
+            <button type="button" class="wrap-pill is-active" data-wrap="Матовый крафт" data-extra="0">Крафт (+0)</button>
+            <button type="button" class="wrap-pill" data-wrap="Шляпная коробка" data-extra="20">Коробка (+20 BYN)</button>
+          </div>
+        </div>
+
+        <label class="card-check">
+          <input type="checkbox" id="addPostcard" value="5">
+          <span>Добавить открытку с текстом (+5 BYN)</span>
+        </label>
+
+        <div class="builder-total">
+          <span class="mono">ИТОГОВАЯ ОЦЕНКА</span>
+          <strong id="flowerTotal">55 BYN</strong>
+        </div>
+
+        <form class="order-form" id="flForm" novalidate>
+          <div class="fl-field">
+            <label for="flName">Имя</label>
+            <input type="text" id="flName" placeholder="Ваше имя" required>
+          </div>
+          <div class="fl-field">
+            <label for="flPhone">Телефон (+375)</label>
+            <input type="tel" id="flPhone" placeholder="+375 (33) 000-00-00" required autocomplete="tel">
+          </div>
+          <div class="fl-field">
+            <label for="flComment">Пожелания по цветам и времени</label>
+            <input type="text" id="flComment" placeholder="Комплимент (S), Матовый крафт">
+          </div>
+          <label class="fl-consent">
+            <input type="checkbox" id="flConsent" required>
+            <span>Соглашаюсь на обработку данных согласно <button type="button" class="fl-link" id="openLegalBtn">Закону РБ № 99-З</button></span>
+          </label>
+          <p class="fl-err" id="flErr" role="alert" hidden></p>
+          <button type="submit" class="btn-botanical">Заказать букет</button>
+          <div class="fl-ok" id="flOk" hidden>
+            <strong>Демо-заказ зафиксирован!</strong> Позвонить флористу: <a href="tel:+375333205533">+375 (33) 320-55-33</a>.
+          </div>
+        </form>
+      </div>
+    </aside>
+  </main>
+
+  <footer class="container broadsheet-footer">
+    <span>Flower Shop Минск · ул. Уманская</span>
+    <button type="button" class="fl-link" id="footerLegalBtn">Политика (Закон РБ № 99-З)</button>
+  </footer>
+
+  <div class="mobile-bottom-bar">
+    <a href="tel:+375333205533" class="mb-btn">Позвонить</a>
+    <a href="#order" class="mb-btn mb-green">Заказать букет</a>
+  </div>
+
+  <div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle">Обработка персональных данных</h3>
+        <button type="button" class="modal-x" id="closeLegalBtn" aria-label="Закрыть">&times;</button>
+      </div>
+      <p>Демонстрационная страница Flower Shop Минск соблюдает Закон Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных». Введённые поля не сохраняются и не передаются третьим лицам.</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="site.config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
