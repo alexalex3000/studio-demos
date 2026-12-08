@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lcd1 Слуцк — Ремонт телефонов в ТЦ «Маяк» (10:00–22:00)</title>
+  <meta name="description" content="Сервисный пункт Lcd1 в Слуцке (ул. Парижской Коммуны, 2, ТЦ «Маяк»): замена дисплеев, разъёмов, аккумуляторов, ремонт планшетов и аксессуары ежедневно до 22:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Architecture 4: Workbench-First + Floating Bottom Pill Dock (NO Top Header!) -->
+  <main class="wb-main">
+    <section id="workbench" class="wb-hero">
+      <div class="container wb-grid">
+        <div class="wb-card">
+          <div class="tag-row">
+            <span class="tag-amber">LCD1 · СЛУЦК · ТЦ «МАЯК»</span>
+            <span class="tag-dark">ЕЖЕДНЕВНО 10:00–22:00</span>
+          </div>
+          <h1 class="wb-h1" data-split-words>Экспресс-оценка ремонта телефона и планшета</h1>
+          <p class="wb-sub">Работаем без выходных до 22:00 на Парижской Коммуны, 2. Выберите тип устройства и поломку — узнайте ориентир в BYN.</p>
+
+          <div class="wb-ctrls">
+            <div>
+              <span class="ctrl-k">1. Устройство</span>
+              <div class="btn-group">
+                <button type="button" class="grp-btn is-active" data-dev="Смартфон" data-mult="1">Смартфон</button>
+                <button type="button" class="grp-btn" data-dev="Планшет" data-mult="1.25">Планшет</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="ctrl-k">2. Неисправность</span>
+              <div class="btn-group">
+                <button type="button" class="grp-btn is-active" data-fault="Замена дисплейного модуля" data-base="80">Экран / стекло</button>
+                <button type="button" class="grp-btn" data-fault="Замена аккумулятора" data-base="45">Батарея</button>
+                <button type="button" class="grp-btn" data-fault="Замена разъёма зарядки" data-base="35">Разъём зарядки</button>
+                <button type="button" class="grp-btn" data-fault="Чистка после влаги" data-base="50">После влаги</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="wb-result">
+            <div>
+              <span class="ctrl-k">ОРИЕНТИРОВОЧНАЯ ЦЕНА</span>
+              <strong id="lcdTotal">от 80 BYN</strong>
+            </div>
+            <button type="button" class="btn-amber" id="transferBtn">Оформить заявку →</button>
+          </div>
+        </div>
+
+        <aside class="wb-side">
+          <div class="photo-box">
+            <img src="assets/hero.jpg" alt="Ремонт дисплеев и электроники Lcd1 в Слуцке" loading="eager">
+          </div>
+          <div class="price-box" id="rates">
+            <h2>Частые позиции в BYN</h2>
+            <dl class="rate-dl">
+              <div><dt>Замена дисплея (LCD / OLED)</dt><dd>от 80 BYN</dd></div>
+              <div><dt>Разъём зарядки / шлейф</dt><dd>от 35 BYN</dd></div>
+              <div><dt>Защитное стекло + чехол</dt><dd>от 15 BYN</dd></div>
+              <div><dt>Телефон пункта</dt><dd><a href="tel:+375445900969">+375 (44) 590-09-69</a></dd></div>
+            </dl>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="booking" class="wb-lower">
+      <div class="container lower-grid">
+        <div class="dark-note">
+          <span class="tag-amber">УДОБНЫЙ ГРАФИК · ТЦ «МАЯК»</span>
+          <h2>Принимаем технику каждый день до 22:00</h2>
+          <p class="scroll-fill-text" data-scroll-fill>
+            Удобно занести телефон вечером после работы или в выходной — диагностика занимает от 20 минут, цену согласуем до начала ремонта.
+          </p>
+        </div>
+
+        <form class="lcd-form" id="lcdForm" novalidate>
+          <h3>Заявка на ремонт</h3>
+          <div class="f-row">
+            <label for="lcdName">Ваше имя</label>
+            <input type="text" id="lcdName" placeholder="Например, Дмитрий" required>
+          </div>
+          <div class="f-row">
+            <label for="lcdPhone">Телефон (+375)</label>
+            <input type="tel" id="lcdPhone" placeholder="+375 (44) 000-00-00" required autocomplete="tel">
+          </div>
+          <div class="f-row">
+            <label for="lcdNote">Модель и поломка</label>
+            <input type="text" id="lcdNote" placeholder="Смартфон — Замена дисплейного модуля (от 80 BYN)">
+          </div>
+          <label class="consent-line">
+            <input type="checkbox" id="lcdConsent" required>
+            <span>Соглашаюсь на обработку данных согласно <button type="button" class="link-btn" id="openLegalBtn">Закону РБ № 99-З</button></span>
+          </label>
+          <p class="lcd-err" id="lcdErr" role="alert" hidden></p>
+          <button type="submit" class="btn-amber full-w">Отправить заявку</button>
+          <div class="lcd-ok" id="lcdOk" hidden>
+            <strong>Демо-заявка принята!</strong> Звоните в ТЦ «Маяк»: <a href="tel:+375445900969">+375 (44) 590-09-69</a>.
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wb-footer">
+    <div class="container wb-footer-row">
+      <span>Lcd1 · г. Слуцк, ул. Парижской Коммуны, 2 (ТЦ «Маяк»)</span>
+      <button type="button" class="link-btn" id="footerLegalBtn">Политика (Закон РБ № 99-З)</button>
+    </div>
+  </footer>
+
+  <nav class="floating-dock" aria-label="Навигация">
+    <a href="#workbench" class="dock-item">Оценка</a>
+    <a href="#rates" class="dock-item">Цены</a>
+    <a href="#booking" class="dock-item">Заявка</a>
+    <a href="tel:+375445900969" class="dock-item dock-cta">Позвонить</a>
+  </nav>
+
+  <div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle">Обработка персональных данных</h3>
+        <button type="button" class="modal-x" id="closeLegalBtn" aria-label="Закрыть">&times;</button>
+      </div>
+      <p>Демонстрационная страница Lcd1 соблюдает Закон Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных». Введённые поля не передаются третьим лицам.</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="site.config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
