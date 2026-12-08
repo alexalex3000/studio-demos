@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ремонт техники и аксессуары в Малиновке — Минск, ул. Космонавтов, 29</title>
+  <meta name="description" content="Ремонт телефонов, цифровой и портативной техники, продажа аккумуляторов, зарядок и аксессуаров в Минске, ул. Космонавтов, 29 (1 этаж, Малиновка)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <header class="hdr"><div class="container row"><a href="#top" class="brand">МАЛИНОВКА СЕРВИС <span class="mono">КОСМОНАВТОВ, 29</span></a><nav class="nav"><a href="#directory">Прайс и товары</a><a href="#booking">Заявка</a><a href="#faq">FAQ</a></nav><a href="tel:+375293232282" class="mono">+375 (29) 323-22-82</a></div></header>
+
+  <main id="top">
+    <section class="hero-embed">
+      <div class="container embed-grid">
+        <div>
+          <span class="mono indigo">МИНСК · МАЛИНОВКА · 1 ЭТАЖ</span>
+          <h1 class="h1"><span class="w-mask"><span class="w-in">Ремонт</span></span> <span class="w-mask"><span class="w-in">техники</span></span> <span class="w-mask"><span class="w-in indigo">и аксессуары</span></span> <span class="w-mask"><span class="w-in">рядом с домом</span></span></h1>
+          <p class="lead">Срочный ремонт смартфонов и портативной электроники, подбор аккумуляторов, кабелей и зарядных устройств на ул. Космонавтов, 29.</p>
+          <div class="mini-pic morph-frame" data-parallax><img src="./assets/hero.jpg" alt="Мастерская на Космонавтов 29 в Минске" class="hero-img" /></div>
+        </div>
+
+        <aside class="hero-estimator">
+          <div class="mono indigo">БЫСТРАЯ ОЦЕНКА НА ЭКРАНЕ</div>
+          <h2>Что нужно сделать?</h2>
+          <div class="est-pills" id="mn-t">
+            <button type="button" class="e-pill active" data-p="20" data-n="Защитное стекло / кабель / блок">Стекло / зарядка (от 20 BYN)</button>
+            <button type="button" class="e-pill" data-p="55" data-n="Замена аккумулятора">Замена АКБ (от 55 BYN)</button>
+            <button type="button" class="e-pill" data-p="95" data-n="Замена дисплея телефона">Замена экрана (от 95 BYN)</button>
+            <button type="button" class="e-pill" data-p="45" data-n="Ремонт разъёма / портативной техники">Разъём / портатив (от 45 BYN)</button>
+          </div>
+          <div class="est-price">от <span id="mn-tot">20</span> BYN</div>
+          <p id="mn-desc" class="est-desc">Защитное стекло / кабель / блок</p>
+          <a href="#booking" class="btn-indigo btn-full magnetic">Забронировать визит</a>
+        </aside>
+      </div>
+    </section>
+
+    <section id="directory" class="sec sec-alt">
+      <div class="container">
+        <div class="dir-head"><h2>Два направления на 1-м этаже</h2><p class="scroll-fill">Чиним гаджеты и сразу подбираем проверенные зарядки и батареи.</p></div>
+        <div class="dir-2">
+          <div class="dir-col">
+            <span class="mono indigo">01 // СЕРВИС</span>
+            <h3>Ремонт смартфонов и портативной техники</h3>
+            <ul>
+              <li><span>Замена экранов и тачскринов</span><strong>от 95 BYN</strong></li>
+              <li><span>Замена аккумуляторов и шлейфов</span><strong>от 55 BYN</strong></li>
+              <li><span>Ремонт разъёмов зарядки Type-C / Lightning</span><strong>от 45 BYN</strong></li>
+            </ul>
+          </div>
+          <div class="dir-col">
+            <span class="mono indigo">02 // МАГАЗИН</span>
+            <h3>Аксессуары, АКБ и зарядные устройства</h3>
+            <ul>
+              <li><span>Сетевые и авто-зарядки быстрой зарядки</span><strong>от 25 BYN</strong></li>
+              <li><span>Кабели, наушники и держатели</span><strong>от 15 BYN</strong></li>
+              <li><span>Защитные стёкла с поклейкой</span><strong>от 20 BYN</strong></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="sec">
+      <div class="container b-grid">
+        <div><span class="mono indigo">ЗАПИСЬ</span><h2>Приходите на ул. Космонавтов, 29</h2><p>Минск, Малиновка, 1-й этаж · <a href="tel:+375293232282"><strong>+375 (29) 323-22-82</strong></a></p></div>
+        <form class="form" id="lead-form" novalidate>
+          <input type="text" id="lead-name" placeholder="Ваше имя" required />
+          <input type="tel" id="lead-phone" placeholder="+375 (29) 323-22-82" required />
+          <input type="text" id="lead-note" value="Защитное стекло / кабель / блок" />
+          <label class="cons"><input type="checkbox" checked required /><span>Согласие на обработку данных (<button type="button" class="link-btn" id="open-privacy">Закон РБ № 99-З</button>)</span></label>
+          <button type="submit" class="btn-indigo btn-lg btn-full">Отправить</button>
+          <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="faq" class="sec sec-alt">
+      <div class="container faq-w">
+        <h2>Вопросы</h2>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Где вы находитесь в Малиновке?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">г. Минск, ул. Космонавтов, 29, 1-й этаж.</div></div></div>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Можно ли купить только зарядку или аккумулятор?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">Да, в наличии аксессуары, АКБ и зарядные устройства.</div></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container f-row"><span>© Мастерская «Ремонт и аксессуары», Минск, ул. Космонавтов, 29</span><button type="button" class="link-btn" id="footer-privacy">Политика (Закон РБ № 99-З)</button></div></footer>
+  <div class="mobile-bar"><a href="tel:+375293232282">Позвонить</a><a href="https://t.me/+375293232282" target="_blank" rel="noopener">Telegram</a><a href="viber://chat?number=%2B375293232282">Viber</a></div>
+  <div class="modal-backdrop" id="privacy-modal" hidden><div class="modal-box" role="dialog" aria-modal="true"><div class="modal-head"><h3>Персональные данные</h3><button type="button" class="modal-close" id="close-privacy">✕</button></div><p>Данные используются для консультации и приёма техники (г. Минск, ул. Космонавтов, 29) по Закону РБ № 99-З.</p></div></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="./site.config.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
