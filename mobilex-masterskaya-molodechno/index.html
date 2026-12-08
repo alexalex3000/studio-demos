@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobilex мастерская — Ремонт телефонов, ноутбуков и GPS в Молодечно</title>
+  <meta name="description" content="Сервисный центр Mobilex (ИП Карпицкий А.А.) в Молодечно: ремонт смартфонов, планшетов, ноутбуков, GPS-навигаторов, пайка BGA и восстановление после влаги.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-progress" aria-hidden="true"></div>
+
+  <header class="mx-header">
+    <div class="container mx-header-row">
+      <a href="#top" class="mx-brand">
+        <span class="mx-dot" aria-hidden="true"></span>
+        <span>MOBILEX<small>Молодечно · Скорины, 10А</small></span>
+      </a>
+      <nav class="mx-nav" aria-label="Навигация">
+        <a href="#bento">Модули</a>
+        <a href="#selector">Подбор</a>
+        <a href="#faq">FAQ</a>
+        <a href="#request">Заявка</a>
+      </nav>
+      <div class="mx-phones">
+        <a href="tel:+375292724007">+375 (29) 272-40-07</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Asymmetric Bento Mosaic Hero & Lab -->
+    <section id="bento" class="bento-hero">
+      <div class="container">
+        <div class="bento-grid">
+          <!-- 2x2 Main Hero Tile -->
+          <article class="bento-tile tile-2x2 tile-hero">
+            <div class="tile-meta">
+              <span class="code-chip">ИП КАРПИЦКИЙ А.А. · МОЛОДЕЧНО</span>
+              <span class="status-chip">ДИАГНОСТИКА В ДЕНЬ ОБРАЩЕНИЯ</span>
+            </div>
+            <h1 class="hero-title" data-split-words>
+              Компонентный ремонт смартфонов, ноутбуков и навигации
+            </h1>
+            <p class="hero-desc">
+              Восстанавливаем платы под микроскопом, меняем дисплейные модули и разъёмы Type-C, спасаем технику после влаги без лишней переплаты за замену блока целиком.
+            </p>
+            <div class="hero-cta-row">
+              <a href="#selector" class="btn-cyan">Рассчитать ремонт</a>
+              <a href="tel:+375292724007" class="btn-ghost">+375 (29) 272-40-07</a>
+            </div>
+          </article>
+
+          <!-- 1x1 Photo Tile -->
+          <article class="bento-tile tile-1x1 tile-photo" data-tilt>
+            <img src="assets/hero.jpg" alt="Пайка и диагностика плат в Mobilex Молодечно" loading="eager">
+            <div class="photo-badge">
+              <span>ЛАБОРАТОРИЯ · КОМ. 3</span>
+              <strong>Микропайка BGA и шлейфов</strong>
+            </div>
+          </article>
+
+          <!-- 1x1 Telemetry Tile -->
+          <article class="bento-tile tile-1x1 tile-stats" data-tilt>
+            <span class="code-chip">02 / СКОРОСТЬ И КОНТРОЛЬ</span>
+            <div class="stat-stack">
+              <div>
+                <strong>30 мин</strong>
+                <span>первичная диагностика питания и АКБ</span>
+              </div>
+              <div>
+                <strong>от 25 BYN</strong>
+                <span>замена разъёмов, шлейфов и динамиков</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Wide Tile -->
+          <article class="bento-tile tile-wide tile-capabilities" data-tilt>
+            <div class="cap-head">
+              <span class="code-chip">03 / СПЕКТР УСТРОЙСТВ</span>
+              <p class="scroll-fill-line" data-scroll-fill>
+                Смартфоны · Планшеты · Ноутбуки · GPS-навигаторы · Восстановление после влаги
+              </p>
+            </div>
+            <div class="cap-tags">
+              <span>Reballing и пайка контроллеров</span>
+              <span>Чистка систем охлаждения</span>
+              <span>Прошивка и обновление карт GPS</span>
+              <span>Замена стёкол и матриц</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Fault / Device Selector -->
+    <section id="selector" class="selector-section">
+      <div class="container">
+        <div class="section-head">
+          <span class="code-chip">ИНТЕРАКТИВНЫЙ ПОДБОР</span>
+          <h2>Выберите устройство и неисправность</h2>
+        </div>
+
+        <div class="device-tabs" role="tablist" aria-label="Тип устройства">
+          <button type="button" class="dev-tab is-active" data-device="phone" role="tab" aria-selected="true">Смартфоны</button>
+          <button type="button" class="dev-tab" data-device="laptop" role="tab" aria-selected="false">Ноутбуки</button>
+          <button type="button" class="dev-tab" data-device="tablet" role="tab" aria-selected="false">Планшеты</button>
+          <button type="button" class="dev-tab" data-device="gps" role="tab" aria-selected="false">GPS-навигаторы</button>
+        </div>
+
+        <div class="selector-layout">
+          <div class="fault-list" id="faultList" data-batch-group>
+            <!-- Rendered by JS -->
+          </div>
+          <aside class="quote-console">
+            <span class="code-chip">ВЫБРАННАЯ ПОЗИЦИЯ</span>
+            <h3 id="selectedFaultTitle">Замена дисплейного модуля</h3>
+            <p id="selectedFaultNote">Проверка матрицы, датчиков приближения и влагозащитной проклейки.</p>
+            <div class="quote-price-box">
+              <span>Ориентировочная цена</span>
+              <strong id="selectedFaultPrice">от 75 BYN</strong>
+            </div>
+            <button type="button" class="btn-cyan full-w" id="copyToFormBtn">Перенести в заявку</button>
+            <div class="alt-phones">
+              <span>МТС: <a href="tel:+375292724007">+375 (29) 272-40-07</a></span>
+              <span>A1: <a href="tel:+375445824007">+375 (44) 582-40-07</a></span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="mx-faq-section">
+      <div class="container narrow">
+        <span class="code-chip">ОТВЕТЫ МАСТЕРА</span>
+        <h2>Частые вопросы перед сдачей техники</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>Можно ли принести залитый телефон без записи?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body">
+              <p>Да, технику после попадания влаги принимаем в приоритетном порядке. Не ставьте устройство на зарядку и приносите в ком. 3 на Скорины, 10А.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>Сколько времени занимает замена разъёма зарядки?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body">
+              <p>На большинстве смартфонов и GPS-навигаторов замена разъёма занимает от 1 до 3 часов при наличии детали на месте.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-btn" aria-expanded="false">
+              <span>Обновляете ли карты и ПО в автонавигаторах?</span>
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-body">
+              <p>Да, восстанавливаем загрузчик, обновляем карты Беларуси и СНГ, меняем изношенные аккумуляторы и тачскрины.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Request Form -->
+    <section id="request" class="mx-form-section">
+      <div class="container">
+        <div class="mx-form-grid">
+          <div class="mx-form-info">
+            <span class="code-chip">СВЯЗЬ С МАСТЕРСКОЙ</span>
+            <h2>Оставьте заявку на диагностику в Молодечно</h2>
+            <p>ул. Франтишка Скорины, 10А, ком. 3 · Пн–Пт 10:00–19:00, Сб 10:00–16:00</p>
+            <ul class="info-bullets">
+              <li>Тел. МТС: +375 (29) 272-40-07</li>
+              <li>Тел. A1: +375 (44) 582-40-07</li>
+              <li>Согласование точной цены в BYN до начала пайки</li>
+            </ul>
+          </div>
+          <form class="mx-form" id="mxForm" novalidate>
+            <div class="field-group">
+              <label for="mxName">Имя</label>
+              <input type="text" id="mxName" placeholder="Ваше имя" required>
+            </div>
+            <div class="field-group">
+              <label for="mxPhone">Телефон (+375)</label>
+              <input type="tel" id="mxPhone" placeholder="+375 (29) 000-00-00" required autocomplete="tel">
+            </div>
+            <div class="field-group">
+              <label for="mxIssue">Модель и неисправность</label>
+              <textarea id="mxIssue" rows="3" placeholder="Например: ноутбук греется, нужна чистка"></textarea>
+            </div>
+            <label class="consent-row">
+              <input type="checkbox" id="mxConsent" required>
+              <span>Соглашаюсь на обработку данных согласно <button type="button" class="text-link" id="openModalBtn">Закону РБ № 99-З</button></span>
+            </label>
+            <p class="mx-error" id="mxError" role="alert" hidden></p>
+            <button type="submit" class="btn-cyan full-w">Отправить заявку</button>
+            <div class="mx-success" id="mxSuccess" hidden>
+              <strong>Демо-заявка принята!</strong>
+              <p>Для срочного обращения звоните <a href="tel:+375292724007">+375 (29) 272-40-07</a>.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="mx-footer">
+    <div class="container mx-footer-row">
+      <span>Mobilex мастерская (ИП Карпицкий А.А.) · Молодечно</span>
+      <span>ул. Франтишка Скорины, 10А, ком. 3</span>
+      <button type="button" class="text-link" id="footerModalBtn">Закон РБ № 99-З</button>
+    </div>
+  </footer>
+
+  <div class="mobile-bottom-bar">
+    <a href="tel:+375292724007" class="mb-link">Позвонить</a>
+    <a href="#request" class="mb-link mb-primary">Заявка</a>
+  </div>
+
+  <div class="legal-modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <div class="modal-top">
+        <h3 id="modalTitle">Персональные данные (№ 99-З)</h3>
+        <button type="button" class="modal-x" id="closeModalBtn" aria-label="Закрыть">&times;</button>
+      </div>
+      <p>Демонстрационная страница Mobilex мастерской соблюдает Закон Республики Беларусь от 07.05.2021 № 99-З «О защите персональных данных». Введённые поля не отправляются на внешние серверы.</p>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="site.config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
