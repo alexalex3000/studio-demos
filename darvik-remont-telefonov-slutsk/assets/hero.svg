@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 260" fill="none">
+  <rect width="420" height="260" rx="18" fill="#0F172A"/>
+  <rect x="16" y="16" width="388" height="228" rx="12" stroke="#38BDF8" stroke-opacity="0.3" stroke-width="1.5"/>
+  <!-- Smartphone & Circuit Trace -->
+  <rect x="64" y="46" width="104" height="168" rx="14" fill="#1E293B" stroke="#38BDF8" stroke-width="2"/>
+  <rect x="76" y="64" width="80" height="122" rx="6" fill="#0F172A"/>
+  <path d="M96 122 L112 138 L138 106" stroke="#38BDF8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Circuit lines -->
+  <path d="M188 86 H286 L312 112 H356" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.7"/>
+  <path d="M188 130 H340" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="5 5"/>
+  <path d="M188 174 H260 L284 150 H356" stroke="#38BDF8" stroke-width="2" stroke-opacity="0.7"/>
+  <circle cx="356" cy="112" r="5" fill="#38BDF8"/>
+  <circle cx="356" cy="150" r="5" fill="#38BDF8"/>
+  <text x="272" y="218" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="13" letter-spacing="1">ДАРВИК · СЛУЦК</text>
+</svg>
