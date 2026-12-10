@@ -76,9 +76,28 @@ document.addEventListener('DOMContentLoaded', () => {
     if (d.length > 8) out += '-' + d.slice(8, 10); if (d.length > 10) out += '-' + d.slice(10, 12); ph.value = out;
   });
   const form = document.getElementById('lead-form'), fb = document.getElementById('form-feedback');
-  form.addEventListener('submit', (e) => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
+    const nm = document.getElementById('lead-name').value.trim();
+    const consent = document.getElementById('lead-consent');
+    if (!nm) { fb.textContent = 'Укажите ваше имя.'; fb.style.color = '#b91c1c'; return; }
     if (ph.value.replace(/\D/g, '').length < 12) { fb.textContent = 'Введите номер +375 (XX) XXX-XX-XX.'; fb.style.color = '#b91c1c'; return; }
+    if (consent && !consent.checked) { fb.textContent = 'Подтвердите согласие по Закону РБ № 99-З.'; fb.style.color = '#b91c1c'; return; }
+    if (window.SITE_CONFIG && window.SITE_CONFIG.demoMode === false) {
+      try {
+        const res = await fetch('./lead.php', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ name: nm, phone: ph.value, note: note ? note.value : '' })
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) throw new Error(data.error || 'Ошибка отправки');
+        fb.textContent = 'Заявка отправлена! Ожидайте звонка.'; fb.style.color = '#15803d'; form.reset(); upd();
+      } catch (err) {
+        fb.textContent = 'Не удалось отправить форму. Позвоните +375 (25) 508-07-96.'; fb.style.color = '#b91c1c';
+      }
+      return;
+    }
     fb.textContent = 'Запрос принят (демо-режим). Для уточнения графика звоните +375 (25) 508-07-96.'; fb.style.color = '#15803d'; form.reset(); upd();
   });
   const modal = document.getElementById('privacy-modal');

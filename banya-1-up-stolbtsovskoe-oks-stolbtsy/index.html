@@ -3,8 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Баня № 1 в Столбцах — Парная на ул. Пушкина, 6</title>
-  <meta name="description" content="Баня № 1 УП «Столбцовское ОКС» в Столбцах, ул. Пушкина, 6. Традиционная парная, помывочное отделение и отдых. Тел. +375 (25) 508-07-96." />
+  <title>Баня № 1 в Столбцах — Парная на ул. Пушкина, 6 | УП «Столбцовское ОКС»</title>
+  <meta name="description" content="Баня № 1 УП «Столбцовское ОКС» в Столбцах, ул. Пушкина, 6. График женских и мужских дней (Ср, Сб, Вс), традиционная парная, помывочное отделение. Тел. +375 (25) 508-07-96." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Баня № 1 в Столбцах — ул. Пушкина, 6" />
+  <meta property="og:description" content="Расписание банных дней (Ср, Сб, Вс), условия парной, расчёт посещения и телефон для справок +375 (25) 508-07-96." />
+  <meta property="og:image" content="./assets/hero.jpg" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -12,7 +17,7 @@
 </head>
 <body>
   <div id="scroll-progress" aria-hidden="true"></div>
-  <header class="hdr"><div class="container row"><a href="#top" class="brand">БАНЯ № 1 <span>СТОЛБЦЫ</span></a><nav class="nav"><a href="#hall">Парная</a><a href="#calc">Калькулятор</a><a href="#faq">Вопросы</a></nav><a href="#booking" class="btn-cedar magnetic">Уточнить график</a></div></header>
+  <header class="hdr"><div class="container row"><a href="#top" class="brand">БАНЯ № 1 <span>СТОЛБЦЫ</span></a><nav class="nav"><a href="#schedule">График</a><a href="#hall">Парная</a><a href="#calc">Калькулятор</a><a href="#faq">Вопросы</a></nav><a href="#booking" class="btn-cedar magnetic">Уточнить график</a></div></header>
 
   <main id="top">
     <section class="hero">
@@ -41,6 +46,30 @@
         </div>
         <div class="divider-line"></div>
         <p class="scroll-fill">Настоящая городская баня: мягкий жар, берёзовый веник и ощущение лёгкости на всю неделю.</p>
+      </div>
+    </section>
+
+    <section id="schedule" class="sec">
+      <div class="container">
+        <div class="head reveal-head"><h2>Расписание банных дней</h2></div>
+        <div class="schedule-grid">
+          <article class="sched-card">
+            <span class="sched-day">Среда</span>
+            <strong>15:00 – 21:00</strong>
+            <p>Мужское отделение</p>
+          </article>
+          <article class="sched-card">
+            <span class="sched-day">Суббота</span>
+            <strong>10:00 – 14:00 · 15:00 – 21:00</strong>
+            <p>Утром — женский день, с 15:00 — мужской день</p>
+          </article>
+          <article class="sched-card">
+            <span class="sched-day">Воскресенье</span>
+            <strong>08:00 – 21:00</strong>
+            <p>Мужской день (перерывы 12:00–13:00 и 14:00–15:00)</p>
+          </article>
+        </div>
+        <p class="sched-note">Актуальный график в праздничные дни и тарифы уточняйте по телефону <a href="tel:+375255080796">+375 (25) 508-07-96</a>.</p>
       </div>
     </section>
 
@@ -75,18 +104,23 @@
       <div class="container faq-w">
         <div class="head reveal-head"><h2>Вопросы</h2></div>
         <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Где находится Баня № 1 в Столбцах?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">г. Столбцы, ул. Пушкина, 6.</div></div></div>
-        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Как узнать расписание женских и мужских дней?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">Позвоните по номеру +375 (25) 508-07-96 перед визитом.</div></div></div>
+        <div class="faq-item"><button type="button" class="faq-trigger" aria-expanded="false"><span>Как узнать расписание женских и мужских дней?</span><span>+</span></button><div class="faq-panel"><div class="faq-inner">Женские часы: суббота 10:00–14:00. Мужские: среда 15:00–21:00, суббота 15:00–21:00, воскресенье 08:00–21:00. Уточнить график перед визитом можно по тел. +375 (25) 508-07-96.</div></div></div>
       </div>
     </section>
 
     <section id="booking" class="sec sec-dark">
       <div class="container b-grid">
-        <div><h2>Запрос расписания и записи</h2><p>г. Столбцы, ул. Пушкина, 6 · <a href="tel:+375255080796"><strong>+375 (25) 508-07-96</strong></a></p></div>
+        <div>
+          <h2>Запрос расписания и записи</h2>
+          <p>г. Столбцы, ул. Пушкина, 6 · <a href="tel:+375255080796"><strong>+375 (25) 508-07-96</strong></a></p>
+          <p class="office-note">УП «Столбцовское ОКС» · УНП 600022536 · Приёмная: +375 (1717) 7-40-28</p>
+          <a href="https://yandex.by/maps/?text=%D0%A1%D1%82%D0%BE%D0%BB%D0%B1%D1%86%D1%8B%2C+%D1%83%D0%BB%D0%B8%D1%86%D0%B0+%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0%2C+6" target="_blank" rel="noopener" class="route-link">Построить маршрут на Яндекс.Картах →</a>
+        </div>
         <form class="form" id="lead-form" novalidate>
           <input type="text" id="lead-name" placeholder="Ваше имя" required />
           <input type="tel" id="lead-phone" placeholder="+375 (25) 508-07-96" required />
           <input type="text" id="lead-note" value="2 чел. · общий сеанс" />
-          <label class="cons"><input type="checkbox" checked required /><span>Согласие на обработку данных (<button type="button" class="link-btn" id="open-privacy">Закон РБ № 99-З</button>)</span></label>
+          <label class="cons"><input type="checkbox" id="lead-consent" required /><span>Согласие на обработку данных (<button type="button" class="link-btn" id="open-privacy">Закон РБ № 99-З</button>)</span></label>
           <button type="submit" class="btn-cedar btn-lg btn-full">Отправить</button>
           <div class="form-feedback" id="form-feedback" role="status" aria-live="polite"></div>
         </form>
@@ -94,9 +128,9 @@
     </section>
   </main>
 
-  <footer class="footer"><div class="container f-row"><span>© Баня № 1 УП «Столбцовское ОКС», ул. Пушкина, 6</span><button type="button" class="link-btn" id="footer-privacy">Политика (Закон РБ № 99-З)</button></div></footer>
+  <footer class="footer"><div class="container f-row"><span>© Баня № 1 · УП «Столбцовское ОКС» (УНП 600022536), г. Столбцы, ул. Пушкина, 6</span><button type="button" class="link-btn" id="footer-privacy">Политика (Закон РБ № 99-З)</button></div></footer>
   <div class="mobile-bar"><a href="tel:+375255080796">Позвонить</a><a href="https://t.me/+375255080796" target="_blank" rel="noopener">Telegram</a><a href="viber://chat?number=%2B375255080796">Viber</a></div>
-  <div class="modal-backdrop" id="privacy-modal" hidden><div class="modal-box" role="dialog" aria-modal="true"><div class="modal-head"><h3>Персональные данные</h3><button type="button" class="modal-close" id="close-privacy">✕</button></div><p>Данные используются для консультации по расписанию Бани № 1 (г. Столбцы, ул. Пушкина, 6) по Закону РБ № 99-З.</p></div></div>
+  <div class="modal-backdrop" id="privacy-modal" hidden><div class="modal-box" role="dialog" aria-modal="true"><div class="modal-head"><h3>Персональные данные</h3><button type="button" class="modal-close" id="close-privacy">✕</button></div><p>Обработка контактных данных осуществляется УП «Столбцовское ОКС» (УНП 600022536, 222666, Минская обл., г. Столбцы, ул. Якуба Коласа, 94) исключительно для обратной связи по графику Бани № 1 (г. Столбцы, ул. Пушкина, 6) в соответствии с Законом Республики Беларусь от 07.05.2021 № 99-З.</p></div></div>
 
   <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
